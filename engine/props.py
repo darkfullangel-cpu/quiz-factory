@@ -103,15 +103,131 @@ def goal_mesh():
     return np.concatenate(V), np.concatenate(F)
 
 
+
+# ------------------------------------------------------------------ miami (GTA / Vice City... decor original)
+def _frond_pts(k, n=7):
+    """points le long d'une palme k (arc qui part du sommet et retombe)."""
+    a = 2 * math.pi * k / n + 0.35 * (k % 2)
+    out = []
+    for i in range(5):
+        u = (i + 1) / 5.0
+        r = 0.95 * u
+        y = 0.18 * math.sin(u * math.pi * 0.9) - 0.55 * u * u
+        out.append((r * math.cos(a), y, r * math.sin(a), 0.11 * (1 - 0.55 * u) + 0.02))
+    return out
+
+
+def palm_crown_sdf(p):
+    d = sphere(p, (0, 0, 0), 0.11)
+    for k in range(7):
+        prev = (0.0, 0.0, 0.0)
+        for (x, y, z, w) in _frond_pts(k):
+            mid = ((prev[0] + x) / 2, (prev[1] + y) / 2, (prev[2] + z) / 2)
+            L = math.dist(prev, (x, y, z)) / 2 + 0.03
+            # ellipsoide aplatie orientee le long du segment (approchee par capsule large + aplatissement)
+            q = p.copy()
+            q[:, 1] = (q[:, 1] - mid[1]) * 2.6 + mid[1]
+            d = smin(d, capsule(q, prev, (x, y * 1.0 + (y - mid[1]) * 1.6, z), w * 0.9, w * 0.6) / 2.6, 0.03)
+            prev = (x, y, z)
+    for c in ((0.05, -0.08, 0.04), (-0.06, -0.09, -0.02), (0.0, -0.1, -0.06)):   # noix de coco
+        d = smin(d, sphere(p, c, 0.055), 0.01)
+    return d
+
+
+def palm_crown_color(p, n):
+    N = len(p)
+    col = np.tile(np.array([0.12, 0.75, 0.42], np.float32), (N, 1))
+    r = np.linalg.norm(p[:, [0, 2]], axis=1)
+    col[:, 1] = 0.55 + 0.35 * np.clip(r, 0, 1)
+    nut = (r < 0.13) & (p[:, 1] < -0.03)
+    col[nut] = (0.35, 0.2, 0.08)
+    emi = np.full(N, 0.12, np.float32); emi[nut] = 0
+    return col, emi, np.full(N, 0.35, np.float32)
+
+
+def palm_trunk_sdf(p):
+    d = None
+    prev = (0.0, 0.0, 0.0)
+    for i in range(1, 9):
+        u = i / 8
+        cur = (0.32 * u * u, 2.3 * u, 0.0)
+        r0 = 0.1 - 0.035 * (u - 1 / 8); r1 = 0.1 - 0.035 * u
+        c = capsule(p, prev, cur, r0, r1)
+        d = c if d is None else smin(d, c, 0.03)
+        prev = cur
+    return d
+
+
+def palm_trunk_color(p, n):
+    N = len(p)
+    band = (np.sin(p[:, 1] * 38) > 0.55)
+    col = np.tile(np.array([0.55, 0.36, 0.2], np.float32), (N, 1))
+    col[band] = (0.4, 0.25, 0.13)
+    return col, np.zeros(N, np.float32), np.full(N, 0.15, np.float32)
+
+
+def sun_mesh(R=1.0, seg=96, rows=40):
+    """disque de coucher de soleil synthwave : degrade jaune -> rose, bandes vides en bas."""
+    verts, faces = [], []
+    gaps = [(-0.05, 0.03), (-0.25, 0.06), (-0.45, 0.085), (-0.65, 0.11), (-0.85, 0.13)]
+    def inside_gap(y):
+        return any(abs(y - c) < h / 2 for c, h in gaps)
+    for j in range(rows):
+        y0 = -R + 2 * R * j / rows; y1 = -R + 2 * R * (j + 1) / rows
+        ym = (y0 + y1) / 2
+        if inside_gap(ym / R):
+            continue
+        w0 = math.sqrt(max(R * R - y0 * y0, 0)); w1 = math.sqrt(max(R * R - y1 * y1, 0))
+        k = (ym / R + 1) / 2
+        col = (1.0, 0.25 + 0.6 * k, 0.55 - 0.45 * k)
+        base = len(verts)
+        for (x, y) in ((-w0, y0), (w0, y0), (-w1, y1), (w1, y1)):
+            verts.append([x, y, 0, 0, 0, 1, *col, 1.3, 0.0])
+        faces += [(base, base + 1, base + 2), (base + 2, base + 1, base + 3)]
+    return np.array(verts, np.float32), np.array(faces, np.uint32)
+
+
+def car_sdf(p):
+    d = box(p, (0, 0.085, 0), (0.30, 0.045, 0.13), 0.035)                  # caisse basse
+    d = smin(d, box(p, (-0.03, 0.15, 0), (0.15, 0.04, 0.11), 0.04), 0.03)    # habitacle
+    d = smax(d, -box(p, (0.1, 0.18, 0), (0.06, 0.03, 0.2), 0.01), 0.01)      # pare-brise creuse
+    for x in (-0.19, 0.19):                                                  # roues
+        for z in (-0.13, 0.13):
+            d = smin(d, capsule(p, (x, 0.055, z - 0.025), (x, 0.055, z + 0.025), 0.055), 0.004)
+    return d
+
+
+def car_color(p, n):
+    N = len(p)
+    col = np.tile(np.array([1.0, 0.25, 0.65], np.float32), (N, 1))          # rose neon
+    emi = np.full(N, 0.25, np.float32); spec = np.full(N, 0.45, np.float32)
+    wheel = (p[:, 1] < 0.11) & (np.abs(np.abs(p[:, 2]) - 0.13) < 0.035) & (np.abs(np.abs(p[:, 0]) - 0.19) < 0.06)
+    col[wheel] = (0.08, 0.08, 0.1); spec[wheel] = 0.3; emi[wheel] = 0
+    glass = (p[:, 1] > 0.16) & ~wheel
+    col[glass] = (0.2, 0.7, 1.0); emi[glass] = 0.5
+    head = (p[:, 0] > 0.3) & (p[:, 1] > 0.07) & (p[:, 1] < 0.11)
+    col[head] = (1.0, 1.0, 0.8); emi[head] = 3.0
+    stripe = (np.abs(p[:, 1] - 0.09) < 0.008) & ~head & ~wheel
+    col[stripe] = (0.3, 0.95, 1.0); emi[stripe] = 2.5
+    return col, emi, spec
+
+
 THEMES = {
     "football": {
         "ball": (ball_sdf, (-0.12, -0.12, -0.12), (0.12, 0.12, 0.12), 0.004, ball_color),
         "trophy": (trophy_sdf, (-0.22, -0.01, -0.14), (0.22, 0.46, 0.14), 0.005, trophy_color),
         "goal": "procedural",
     },
+    "miami": {
+        "trunk": (palm_trunk_sdf, (-0.15, -0.05, -0.15), (0.48, 2.36, 0.15), 0.012, palm_trunk_color),
+        "crown": (palm_crown_sdf, (-1.08, -0.72, -1.08), (1.08, 0.3, 1.08), 0.014, palm_crown_color),
+        "sun": "procedural_sun",
+        "car": (car_sdf, (-0.36, -0.01, -0.2), (0.36, 0.22, 0.2), 0.006, car_color),
+    },
 }
 
-ALIASES = {"foot": "football", "football": "football", "soccer": "football"}
+ALIASES = {"foot": "football", "football": "football", "soccer": "football",
+           "miami": "miami", "gta": "miami", "gta 6": "miami", "gta6": "miami", "vice city": "miami"}
 
 
 def theme_of(quiz):
@@ -129,6 +245,8 @@ def build_props(cache_dir):
                 z = np.load(path); out[key] = (z["v"], z["f"]); continue
             if spec == "procedural":
                 v, f = goal_mesh()
+            elif spec == "procedural_sun":
+                v, f = sun_mesh()
             else:
                 fn, lo, hi, step, cf = spec
                 v, f = mesh_from_sdf(fn, lo, hi, step, cf)
@@ -167,4 +285,32 @@ def football_frame(t, tl):
     return items
 
 
-FRAMES = {"football": football_frame}
+CAR_HOME = (-0.62, 0.12)
+
+
+def miami_frame(t, tl):
+    items = []
+    # soleil synthwave derriere le plateau
+    items.append(("miami_sun", T(0, 2.2, -3.9) @ S(1.1, 1.1, 1.0)))
+    # deux palmiers qui se balancent
+    for sx, ph, yaw in ((-1.55, 0.0, 180), (1.5, 1.7, 0)):
+        sway = 2.5 * math.sin(t * 0.9 + ph)
+        base = T(sx, FLOOR_Y - 0.12, -2.5) @ Ry(yaw) @ Rz(sway)
+        items.append(("miami_trunk", base))
+        items.append(("miami_crown", base @ T(0.32, 2.3, 0) @ Rz(1.5 * math.sin(t * 1.3 + ph)) @ Ry(t * 3)))
+    # petite voiture retro : arrive en roulant, tourne sur elle-meme a chaque bonne reponse
+    cx, cz = CAR_HOME
+    x, yaw, hop = cx, 30.0, 0.0
+    if t < 3.2:
+        k = min(1.0, max(0.0, (t - 1.4) / 1.8)); e = 1 - (1 - k) ** 3
+        x = cx - 1.8 * (1 - e); yaw = 0.0 + 30 * e
+    for b in tl.blocks:
+        d = t - (b["R"] + 0.05)
+        if 0 <= d < 1.2:
+            yaw = 30 + 360 * (1 - (1 - d / 1.2) ** 2)
+            hop = 0.12 * math.sin(min(d / 0.5, 1) * math.pi)
+    items.append(("miami_car", T(x, FLOOR_Y + hop, cz) @ Ry(yaw) @ S(0.95, 0.95, 0.95)))
+    return items
+
+
+FRAMES = {"football": football_frame, "miami": miami_frame}

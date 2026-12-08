@@ -1,0 +1,748 @@
+{
+ "title": "Quiz GTA 6 : 5 questions",
+ "hook": [
+  "TU CONNAIS GTA 6 ?",
+  "VÉRIFIONS ÇA !"
+ ],
+ "theme": "gta 6",
+ "logo_sub": "JEUX VIDÉO",
+ "questions": [
+  {
+   "q": "Dans quelle ville se déroule GTA 6 ?",
+   "choices": [
+    "Los Santos",
+    "Liberty City",
+    "Vice City",
+    "San Fierro"
+   ],
+   "answer": 2,
+   "explain": "Vice City : le grand retour sous les palmiers !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Comment s'appelle l'héroïne de GTA 6 ?",
+   "choices": [
+    "Lucia",
+    "Maria",
+    "Elena",
+    "Sofia"
+   ],
+   "answer": 0,
+   "explain": "Lucia, en duo avec Jason !",
+   "palette": "vice"
+  },
+  {
+   "q": "L'État de Leonida est inspiré de quel État américain ?",
+   "choices": [
+    "Californie",
+    "Texas",
+    "Louisiane",
+    "Floride"
+   ],
+   "answer": 3,
+   "explain": "La Floride : plages, marécages… et alligators !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Combien de vues pour le 1er trailer en 24 h ?",
+   "choices": [
+    "30 millions",
+    "+90 millions",
+    "250 millions",
+    "500 millions"
+   ],
+   "answer": 1,
+   "explain": "Plus de 90 millions : record du monde !",
+   "palette": "neon"
+  },
+  {
+   "q": "Combien GTA 6 a-t-il rapporté le jour de sa sortie ?",
+   "choices": [
+    "1 milliard $",
+    "2 milliards $",
+    "3,8 Mds $",
+    "10 milliards $"
+   ],
+   "answer": 2,
+   "explain": "Près de 3,8 milliards de dollars en une journée !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 4,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Tu connais GTA 6 ? Vérifions ça !",
+    "file": "voice_gta6/00_intro.mp3",
+    "dur": 2.48,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Tu"
+     ],
+     [
+      0.24,
+      0.4,
+      "connais"
+     ],
+     [
+      0.48,
+      0.8,
+      "GTA"
+     ],
+     [
+      0.88,
+      1.12,
+      "6"
+     ],
+     [
+      1.6,
+      2.0,
+      "Vérifions"
+     ],
+     [
+      2.12,
+      2.24,
+      "ça"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Dans quelle ville se passe GTA 6 ?",
+    "file": "voice_gta6/01_q1.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "une"
+     ],
+     [
+      1.387,
+      1.44,
+      "Dans"
+     ],
+     [
+      1.52,
+      1.68,
+      "quelle"
+     ],
+     [
+      1.76,
+      2.0,
+      "ville"
+     ],
+     [
+      2.08,
+      2.16,
+      "se"
+     ],
+     [
+      2.24,
+      2.48,
+      "passe"
+     ],
+     [
+      2.64,
+      3.04,
+      "GTA"
+     ],
+     [
+      3.24,
+      3.44,
+      "6"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Vice City ! Le grand retour sous les palmiers !",
+    "file": "voice_gta6/02_r1.mp3",
+    "dur": 3.04,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Vice"
+     ],
+     [
+      0.64,
+      0.88,
+      "City"
+     ],
+     [
+      1.253,
+      1.28,
+      "Le"
+     ],
+     [
+      1.44,
+      1.68,
+      "grand"
+     ],
+     [
+      1.8,
+      2.08,
+      "retour"
+     ],
+     [
+      2.16,
+      2.24,
+      "sous"
+     ],
+     [
+      2.32,
+      2.4,
+      "les"
+     ],
+     [
+      2.48,
+      2.8,
+      "palmiers"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Comment s'appelle l'héroïne du jeu ?",
+    "file": "voice_gta6/03_q2.mp3",
+    "dur": 3.04,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "deux"
+     ],
+     [
+      1.2,
+      1.36,
+      "Comment"
+     ],
+     [
+      1.44,
+      1.84,
+      "s'appelle"
+     ],
+     [
+      2.0,
+      2.4,
+      "l'héroïne"
+     ],
+     [
+      2.48,
+      2.56,
+      "du"
+     ],
+     [
+      2.64,
+      2.8,
+      "jeu"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Lucia ! Le duo avec Jason, c'est le cœur de l'histoire !",
+    "file": "voice_gta6/04_r2.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Lucia"
+     ],
+     [
+      1.013,
+      1.04,
+      "Le"
+     ],
+     [
+      1.12,
+      1.36,
+      "duo"
+     ],
+     [
+      1.48,
+      1.6,
+      "avec"
+     ],
+     [
+      1.84,
+      2.24,
+      "Jason,"
+     ],
+     [
+      2.267,
+      2.32,
+      "c'est"
+     ],
+     [
+      2.4,
+      2.56,
+      "le"
+     ],
+     [
+      2.6,
+      2.8,
+      "cœur"
+     ],
+     [
+      2.84,
+      2.88,
+      "de"
+     ],
+     [
+      2.96,
+      3.44,
+      "l'histoire"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois, attention ! L'État de Leonida, il est inspiré de quel État américain ?",
+    "file": "voice_gta6/05_q3.mp3",
+    "dur": 5.2,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.8,
+      "trois,"
+     ],
+     [
+      1.08,
+      1.36,
+      "attention"
+     ],
+     [
+      1.92,
+      2.24,
+      "L'État"
+     ],
+     [
+      2.28,
+      2.32,
+      "de"
+     ],
+     [
+      2.4,
+      3.12,
+      "Leonida,"
+     ],
+     [
+      3.16,
+      3.2,
+      "il"
+     ],
+     [
+      3.28,
+      3.36,
+      "est"
+     ],
+     [
+      3.44,
+      3.76,
+      "inspiré"
+     ],
+     [
+      3.88,
+      4.0,
+      "de"
+     ],
+     [
+      4.12,
+      4.24,
+      "quel"
+     ],
+     [
+      4.36,
+      4.48,
+      "État"
+     ],
+     [
+      4.56,
+      4.96,
+      "américain"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "La Floride ! Plages, marécages… et alligators !",
+    "file": "voice_gta6/06_r3.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "La"
+     ],
+     [
+      0.24,
+      0.8,
+      "Floride"
+     ],
+     [
+      1.2,
+      1.84,
+      "Plages,"
+     ],
+     [
+      1.92,
+      2.96,
+      "marécages…"
+     ],
+     [
+      3.04,
+      3.12,
+      "et"
+     ],
+     [
+      3.28,
+      4.0,
+      "alligators"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Combien de vues pour le premier trailer, en vingt-quatre heures ?",
+    "file": "voice_gta6/07_q4.mp3",
+    "dur": 4.0,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.64,
+      "quatre"
+     ],
+     [
+      1.2,
+      1.44,
+      "Combien"
+     ],
+     [
+      1.52,
+      1.6,
+      "de"
+     ],
+     [
+      1.68,
+      1.84,
+      "vues"
+     ],
+     [
+      1.92,
+      2.0,
+      "pour"
+     ],
+     [
+      2.08,
+      2.16,
+      "le"
+     ],
+     [
+      2.24,
+      2.4,
+      "premier"
+     ],
+     [
+      2.48,
+      3.04,
+      "trailer,"
+     ],
+     [
+      3.08,
+      3.12,
+      "en"
+     ],
+     [
+      3.2,
+      3.52,
+      "vingt-quatre"
+     ],
+     [
+      3.6,
+      3.76,
+      "heures"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Plus de quatre-vingt-dix millions ! Record du monde !",
+    "file": "voice_gta6/08_r4.mp3",
+    "dur": 3.44,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Plus"
+     ],
+     [
+      0.36,
+      0.48,
+      "de"
+     ],
+     [
+      0.56,
+      1.32,
+      "quatre-vingt-dix"
+     ],
+     [
+      1.44,
+      1.92,
+      "millions"
+     ],
+     [
+      2.56,
+      2.72,
+      "Record"
+     ],
+     [
+      2.76,
+      2.8,
+      "du"
+     ],
+     [
+      2.88,
+      3.2,
+      "monde"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Combien GTA 6 a rapporté le jour de sa sortie ?",
+    "file": "voice_gta6/09_q5.mp3",
+    "dur": 5.44,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.12,
+      1.2,
+      "la"
+     ],
+     [
+      1.28,
+      1.36,
+      "plus"
+     ],
+     [
+      1.44,
+      1.76,
+      "dure"
+     ],
+     [
+      2.32,
+      2.72,
+      "Combien"
+     ],
+     [
+      2.8,
+      3.2,
+      "GTA"
+     ],
+     [
+      3.28,
+      3.52,
+      "6"
+     ],
+     [
+      3.6,
+      3.68,
+      "a"
+     ],
+     [
+      3.76,
+      4.16,
+      "rapporté"
+     ],
+     [
+      4.24,
+      4.32,
+      "le"
+     ],
+     [
+      4.4,
+      4.56,
+      "jour"
+     ],
+     [
+      4.64,
+      4.72,
+      "de"
+     ],
+     [
+      4.76,
+      4.8,
+      "sa"
+     ],
+     [
+      4.88,
+      5.2,
+      "sortie"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Trois virgule huit milliards de dollars ! En une seule journée !",
+    "file": "voice_gta6/10_r5.mp3",
+    "dur": 4.48,
+    "words": [
+     [
+      0.0,
+      0.36,
+      "Trois"
+     ],
+     [
+      0.48,
+      0.8,
+      "virgule"
+     ],
+     [
+      0.96,
+      1.12,
+      "huit"
+     ],
+     [
+      1.36,
+      2.0,
+      "milliards"
+     ],
+     [
+      2.04,
+      2.08,
+      "de"
+     ],
+     [
+      2.24,
+      2.72,
+      "dollars"
+     ],
+     [
+      3.28,
+      3.36,
+      "En"
+     ],
+     [
+      3.44,
+      3.6,
+      "une"
+     ],
+     [
+      3.68,
+      3.84,
+      "seule"
+     ],
+     [
+      3.92,
+      4.24,
+      "journée"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

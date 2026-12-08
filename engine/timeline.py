@@ -35,6 +35,15 @@ PALETTES = {
     "gold": dict(wall_a=(1.0, 0.6, 0.15), wall_b=(0.9, 0.25, 0.5), ring1=(1.0, 0.7, 0.25), ring2=(1.0, 0.35, 0.55),
                  beams=[(1.0, 0.65, 0.25), (1.0, 0.4, 0.5), (1.0, 0.8, 0.4), (0.9, 0.4, 0.2), (1.0, 0.6, 0.6), (0.8, 0.5, 1.0)],
                  rim1=(1.7, 0.9, 0.4), rim2=(1.3, 0.4, 1.2)),
+    "sunset": dict(wall_a=(1.0, 0.35, 0.55), wall_b=(1.0, 0.6, 0.2), ring1=(1.0, 0.4, 0.6), ring2=(1.0, 0.7, 0.3),
+                   beams=[(1.0, 0.4, 0.6), (1.0, 0.65, 0.25), (1.0, 0.3, 0.8), (0.9, 0.5, 1.0), (1.0, 0.8, 0.4), (1.0, 0.45, 0.45)],
+                   rim1=(1.8, 0.6, 0.9), rim2=(1.7, 1.0, 0.4)),
+    "vice": dict(wall_a=(1.0, 0.2, 0.7), wall_b=(0.1, 0.9, 1.0), ring1=(1.0, 0.3, 0.75), ring2=(0.2, 0.95, 1.0),
+                 beams=[(1.0, 0.3, 0.75), (0.2, 0.95, 1.0), (0.9, 0.4, 1.0), (0.3, 1.0, 0.85), (1.0, 0.5, 0.8), (0.4, 0.8, 1.0)],
+                 rim1=(1.8, 0.4, 1.2), rim2=(0.3, 1.6, 1.8)),
+    "lagoon": dict(wall_a=(0.1, 1.0, 0.85), wall_b=(1.0, 0.35, 0.6), ring1=(0.2, 1.0, 0.85), ring2=(1.0, 0.4, 0.65),
+                   beams=[(0.2, 1.0, 0.85), (1.0, 0.4, 0.65), (0.4, 0.9, 1.0), (0.2, 0.8, 0.7), (1.0, 0.6, 0.8), (0.3, 1.0, 1.0)],
+                   rim1=(0.3, 1.7, 1.4), rim2=(1.7, 0.5, 0.9)),
 }
 
 # --------------------------------------------------------------- poses du presentateur
@@ -154,7 +163,7 @@ class Timeline:
             self.intro_end = 8.4
         S = self.intro_end
         qstart_word = {0: 3, 1: 5, 2: 5, 3: 5}
-        sides = [(-1.0, 1.0), (1.0, 1.0), (0.0, 0.6), (-0.7, 1.0)]
+        sides = [(-1.0, 1.0), (1.0, 1.0), (0.0, 0.6), (-0.7, 1.0), (0.8, 0.8)]
         for i, qq in enumerate(self.q["questions"]):
             qk, rk = f"q{i + 1}", f"r{i + 1}"
             qd, rd = V[qk]["dur"], V[rk]["dur"]
@@ -199,7 +208,7 @@ class Timeline:
                            (E - 0.4, "idle", 0.4)]
             if new_x >= -0.02 and E - R > 3.4:
                 self.ball_windows.append((R + 2.4, E - 0.45))
-            sx, h = sides[i]
+            sx, h = sides[i % len(sides)]
             self.cams += [(S, (sx * 2.2, 2.3, 4.2), (0, 1.5, 0), 48),
                           (S + 0.9, (sx * 0.5, 1.62, 3.1), (0, 1.53, 0), 46),
                           (C, (sx * 0.25, 1.6, 2.9), (0, 1.53, 0), 46),
@@ -249,7 +258,7 @@ class Timeline:
         kinds = ["q", "q", "bars", "lines", "q", "bars"]
         for k in range(6):
             r.texture(f"scr{k}", ui.screen_tex(kinds[k], cols[k]))
-        sub = self.q.get("logo_sub") or {"football": "FOOTBALL", "foot": "FOOTBALL", "soccer": "FOOTBALL"}.get(str(self.q.get("theme", "")).lower(), "CULTURE G")
+        sub = self.q.get("logo_sub") or {"football": "FOOTBALL", "foot": "FOOTBALL", "soccer": "FOOTBALL", "gta 6": "JEUX VIDÉO", "gta": "JEUX VIDÉO", "miami": "JEUX VIDÉO"}.get(str(self.q.get("theme", "")).lower(), "CULTURE G")
         r.texture("logo", ui.logo(sub))
         h1, h2 = self.q["hook"]
         r.texture("hook1", ui.big_text(h1, 100, fill=(255, 255, 255), glow=(255, 40, 60), h=220))
