@@ -1,0 +1,616 @@
+{
+ "title": "Quiz foot : 4 questions",
+ "hook": [
+  "SI TU RATES LA 1…",
+  "ARRÊTE LE FOOT !"
+ ],
+ "theme": "football",
+ "questions": [
+  {
+   "q": "Qui a remporté la Coupe du monde 2018 ?",
+   "choices": [
+    "Croatie",
+    "France",
+    "Belgique",
+    "Brésil"
+   ],
+   "answer": 1,
+   "explain": "La France, championne du monde 2018 en Russie !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Combien de Ballons d'or Zinédine Zidane a-t-il gagnés ?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Un seul : en 1998, l'année du sacre mondial !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel club a gagné le plus de Ligues des champions ?",
+   "choices": [
+    "AC Milan",
+    "Bayern Munich",
+    "Real Madrid",
+    "Liverpool"
+   ],
+   "answer": 2,
+   "explain": "Le Real Madrid : 15 titres, loin devant tout le monde !",
+   "palette": "royal"
+  },
+  {
+   "q": "En quelle année a eu lieu la toute première Coupe du monde ?",
+   "choices": [
+    "1924",
+    "1934",
+    "1950",
+    "1930"
+   ],
+   "answer": 3,
+   "explain": "1930, en Uruguay… qui l'a d'ailleurs remportée !",
+   "palette": "sky"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 4 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Si tu rates la première… arrête le foot !",
+    "file": "voice_foot/00_intro.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.16,
+      0.24,
+      "Si"
+     ],
+     [
+      0.32,
+      0.48,
+      "tu"
+     ],
+     [
+      0.6,
+      0.72,
+      "rates"
+     ],
+     [
+      0.8,
+      0.88,
+      "la"
+     ],
+     [
+      0.96,
+      1.6,
+      "première"
+     ],
+     [
+      1.84,
+      2.08,
+      "arrête"
+     ],
+     [
+      2.16,
+      2.24,
+      "le"
+     ],
+     [
+      2.32,
+      2.64,
+      "foot"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question un ! Qui a gagné la Coupe du monde deux mille dix-huit ?",
+    "file": "voice_foot/01_q1.mp3",
+    "dur": 3.52,
+    "words": [
+     [
+      0.08,
+      0.48,
+      "Question"
+     ],
+     [
+      0.56,
+      0.72,
+      "un"
+     ],
+     [
+      1.28,
+      1.36,
+      "Qui"
+     ],
+     [
+      1.44,
+      1.52,
+      "a"
+     ],
+     [
+      1.573,
+      1.76,
+      "gagné"
+     ],
+     [
+      1.84,
+      1.92,
+      "la"
+     ],
+     [
+      1.96,
+      2.08,
+      "Coupe"
+     ],
+     [
+      2.16,
+      2.2,
+      "du"
+     ],
+     [
+      2.24,
+      2.48,
+      "monde"
+     ],
+     [
+      2.52,
+      2.6,
+      "deux"
+     ],
+     [
+      2.64,
+      2.747,
+      "mille"
+     ],
+     [
+      2.8,
+      3.2,
+      "dix-huit"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "La France, bien sûr ! Championne du monde en Russie !",
+    "file": "voice_foot/02_r1.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.08,
+      0.16,
+      "La"
+     ],
+     [
+      0.24,
+      0.68,
+      "France"
+     ],
+     [
+      0.72,
+      0.88,
+      "bien"
+     ],
+     [
+      0.96,
+      1.28,
+      "sûr"
+     ],
+     [
+      1.68,
+      2.08,
+      "Championne"
+     ],
+     [
+      2.12,
+      2.16,
+      "du"
+     ],
+     [
+      2.24,
+      2.4,
+      "monde"
+     ],
+     [
+      2.44,
+      2.48,
+      "en"
+     ],
+     [
+      2.6,
+      2.88,
+      "Russie"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux, attention ! Combien de Ballons d'or pour Zinédine Zidane ?",
+    "file": "voice_foot/03_q2.mp3",
+    "dur": 4.64,
+    "words": [
+     [
+      0.08,
+      0.48,
+      "Question"
+     ],
+     [
+      0.56,
+      0.84,
+      "deux"
+     ],
+     [
+      0.96,
+      1.52,
+      "attention"
+     ],
+     [
+      2.0,
+      2.4,
+      "Combien"
+     ],
+     [
+      2.48,
+      2.56,
+      "de"
+     ],
+     [
+      2.64,
+      2.8,
+      "Ballons"
+     ],
+     [
+      2.88,
+      3.2,
+      "d'or"
+     ],
+     [
+      3.28,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.84,
+      "Zinédine"
+     ],
+     [
+      3.92,
+      4.32,
+      "Zidane"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Un seul ! En mille neuf cent quatre-vingt-dix-huit !",
+    "file": "voice_foot/04_r2.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.16,
+      0.24,
+      "Un"
+     ],
+     [
+      0.32,
+      0.64,
+      "seul"
+     ],
+     [
+      1.12,
+      1.2,
+      "En"
+     ],
+     [
+      1.24,
+      1.36,
+      "mille"
+     ],
+     [
+      1.4,
+      1.52,
+      "neuf"
+     ],
+     [
+      1.6,
+      1.76,
+      "cent"
+     ],
+     [
+      1.84,
+      2.56,
+      "quatre-vingt-dix-huit"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quel club a gagné le plus de Ligues des champions ?",
+    "file": "voice_foot/05_q3.mp3",
+    "dur": 3.84,
+    "words": [
+     [
+      0.08,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "trois"
+     ],
+     [
+      1.253,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.6,
+      1.76,
+      "club"
+     ],
+     [
+      1.8,
+      1.84,
+      "a"
+     ],
+     [
+      1.92,
+      2.16,
+      "gagné"
+     ],
+     [
+      2.28,
+      2.4,
+      "le"
+     ],
+     [
+      2.56,
+      2.72,
+      "plus"
+     ],
+     [
+      2.76,
+      2.8,
+      "de"
+     ],
+     [
+      2.88,
+      2.96,
+      "Ligues"
+     ],
+     [
+      3.04,
+      3.08,
+      "des"
+     ],
+     [
+      3.12,
+      3.52,
+      "champions"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Le Real Madrid, quinze fois champion d'Europe !",
+    "file": "voice_foot/06_r3.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.08,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.48,
+      "Real"
+     ],
+     [
+      0.56,
+      1.12,
+      "Madrid"
+     ],
+     [
+      1.28,
+      1.6,
+      "quinze"
+     ],
+     [
+      1.68,
+      1.76,
+      "fois"
+     ],
+     [
+      1.84,
+      2.16,
+      "champion"
+     ],
+     [
+      2.187,
+      2.64,
+      "d'Europe"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Mille neuf cent trente, en Uruguay !",
+    "file": "voice_foot/08_r4.mp3",
+    "dur": 2.32,
+    "words": [
+     [
+      0.08,
+      0.24,
+      "Mille"
+     ],
+     [
+      0.28,
+      0.4,
+      "neuf"
+     ],
+     [
+      0.48,
+      0.56,
+      "cent"
+     ],
+     [
+      0.64,
+      1.16,
+      "trente"
+     ],
+     [
+      1.28,
+      1.36,
+      "en"
+     ],
+     [
+      1.44,
+      1.92,
+      "Uruguay"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Dernière question, la plus dure ! L'année de la toute première Coupe du monde ?",
+    "file": "voice_foot/07_q4.mp3",
+    "dur": 4.96,
+    "words": [
+     [
+      0.24,
+      0.64,
+      "Dernière"
+     ],
+     [
+      0.88,
+      1.36,
+      "question"
+     ],
+     [
+      1.44,
+      1.52,
+      "la"
+     ],
+     [
+      1.6,
+      1.68,
+      "plus"
+     ],
+     [
+      1.76,
+      2.16,
+      "dure"
+     ],
+     [
+      2.72,
+      3.12,
+      "L'année"
+     ],
+     [
+      3.16,
+      3.2,
+      "de"
+     ],
+     [
+      3.24,
+      3.28,
+      "la"
+     ],
+     [
+      3.44,
+      3.68,
+      "toute"
+     ],
+     [
+      3.76,
+      4.0,
+      "première"
+     ],
+     [
+      4.08,
+      4.24,
+      "Coupe"
+     ],
+     [
+      4.28,
+      4.32,
+      "du"
+     ],
+     [
+      4.4,
+      4.64,
+      "monde"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur quatre ? Dis-moi ton score en commentaire, et abonne-toi !",
+    "file": "voice/09_outro.mp3",
+    "dur": 4.16,
+    "words": [
+     [
+      0.08,
+      0.52,
+      "Alors"
+     ],
+     [
+      0.64,
+      0.88,
+      "combien"
+     ],
+     [
+      0.96,
+      1.04,
+      "sur"
+     ],
+     [
+      1.08,
+      1.36,
+      "quatre"
+     ],
+     [
+      1.76,
+      2.0,
+      "Dis-moi"
+     ],
+     [
+      2.08,
+      2.16,
+      "ton"
+     ],
+     [
+      2.28,
+      2.4,
+      "score"
+     ],
+     [
+      2.44,
+      2.48,
+      "en"
+     ],
+     [
+      2.64,
+      3.2,
+      "commentaire"
+     ],
+     [
+      3.24,
+      3.28,
+      "et"
+     ],
+     [
+      3.36,
+      3.76,
+      "abonne-toi"
+     ]
+    ]
+   }
+  }
+ },
+ "hook2_word": 5
+}

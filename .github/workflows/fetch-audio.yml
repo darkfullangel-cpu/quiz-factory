@@ -1,0 +1,58 @@
+name: fetch-audio
+
+# Télécharge les fichiers listés dans jobs/fetch/*.json (par exemple les MP3 ElevenLabs)
+# et les enregistre dans le dépôt, car l'espace de travail de Claude ne peut pas y accéder.
+on:
+  push:
+    paths:
+      - "jobs/fetch/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-audio
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Télécharger les fichiers demandés
+        shell: python
+        run: |
+          import json, os, pathlib, urllib.request, datetime
+          done_dir = pathlib.Path("jobs/done"); done_dir.mkdir(parents=True, exist_ok=True)
+          for job in sorted(pathlib.Path("jobs/fetch").glob("*.json")):
+              report = done_dir / (job.stem + ".txt")
+              if report.exists():
+                  continue
+              spec = json.loads(job.read_text(encoding="utf-8"))
+              out = pathlib.Path(spec["out_dir"]); out.mkdir(parents=True, exist_ok=True)
+              lines = [f"job {job.name} — {datetime.datetime.utcnow().isoformat()}Z"]
+              for f in spec["files"]:
+                  name = os.path.basename(f["name"])
+                  try:
+                      req = urllib.request.Request(f["url"], headers={"User-Agent": "Mozilla/5.0 quiz-factory"})
+                      with urllib.request.urlopen(req, timeout=120) as r:
+                          data = r.read()
+                          ctype = r.headers.get("Content-Type", "?")
+                      (out / name).write_bytes(data)
+                      lines.append(f"OK   {name}  {len(data)} octets  {ctype}")
+                  except Exception as e:
+                      lines.append(f"ERR  {name}  {type(e).__name__}: {e}")
+              report.write_text("\n".join(lines) + "\n", encoding="utf-8")
+              print("\n".join(lines))
+
+      - name: Enregistrer dans le dépôt
+        run: |
+          git config user.name "quiz-factory-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Rien à enregistrer"; exit 0; fi
+          git commit -m "fetch-audio: fichiers téléchargés"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

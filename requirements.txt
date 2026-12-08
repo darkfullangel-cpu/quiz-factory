@@ -1,0 +1,7 @@
+moderngl
+numpy
+scipy
+scikit-image
+pillow
+soundfile
+pyloudnorm

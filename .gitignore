@@ -1,0 +1,5 @@
+sortie/
+controle/
+*.wav
+*.log
+__pycache__/

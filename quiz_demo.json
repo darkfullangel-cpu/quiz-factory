@@ -1,0 +1,580 @@
+{
+ "title": "3 questions pour tester ta culture G !",
+ "hook": [
+  "TU VAS RATER",
+  "LA QUESTION 2…"
+ ],
+ "theme": "culture_generale",
+ "questions": [
+  {
+   "q": "Combien de cœurs possède une pieuvre ?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "3 cœurs : 2 pour les branchies, 1 pour le reste du corps !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quelle est la capitale de l'Australie ?",
+   "choices": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "answer": 1,
+   "explain": "Canberra, créée exprès pour départager Sydney et Melbourne !",
+   "palette": "ocean"
+  },
+  {
+   "q": "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+   "choices": [
+    "1878",
+    "1900",
+    "1914",
+    "1889"
+   ],
+   "answer": 3,
+   "explain": "1889, pour l'Exposition universelle de Paris !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel est le plus grand désert du monde ?",
+   "choices": [
+    "Antarctique",
+    "Sahara",
+    "Gobi",
+    "Kalahari"
+   ],
+   "answer": 0,
+   "explain": "L'Antarctique : 14 millions de km², bien plus que le Sahara !",
+   "palette": "ice"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 4 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Tu vas rater la question deux… Prouve-moi le contraire !",
+    "file": "voice/00_intro.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.08,
+      0.16,
+      "Tu"
+     ],
+     [
+      0.24,
+      0.32,
+      "vas"
+     ],
+     [
+      0.4,
+      0.64,
+      "rater"
+     ],
+     [
+      0.72,
+      0.8,
+      "la"
+     ],
+     [
+      1.0,
+      1.2,
+      "question"
+     ],
+     [
+      1.28,
+      1.76,
+      "deux"
+     ],
+     [
+      2.0,
+      2.4,
+      "Prouve-moi"
+     ],
+     [
+      2.44,
+      2.48,
+      "le"
+     ],
+     [
+      2.64,
+      3.04,
+      "contraire"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question un ! Combien de cœurs possède une pieuvre ?",
+    "file": "voice/01_q1.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.08,
+      0.48,
+      "Question"
+     ],
+     [
+      0.64,
+      0.72,
+      "un"
+     ],
+     [
+      1.44,
+      1.6,
+      "Combien"
+     ],
+     [
+      1.68,
+      1.76,
+      "de"
+     ],
+     [
+      1.8,
+      2.16,
+      "cœurs"
+     ],
+     [
+      2.28,
+      2.48,
+      "possède"
+     ],
+     [
+      2.56,
+      2.64,
+      "une"
+     ],
+     [
+      2.72,
+      3.12,
+      "pieuvre"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Réponse C : trois cœurs ! Deux pour les branchies, un pour le corps.",
+    "file": "voice/02_r1.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.16,
+      0.56,
+      "Réponse"
+     ],
+     [
+      0.64,
+      0.88,
+      "C"
+     ],
+     [
+      1.227,
+      1.36,
+      "trois"
+     ],
+     [
+      1.44,
+      1.76,
+      "cœurs"
+     ],
+     [
+      2.24,
+      2.32,
+      "Deux"
+     ],
+     [
+      2.4,
+      2.48,
+      "pour"
+     ],
+     [
+      2.56,
+      2.64,
+      "les"
+     ],
+     [
+      2.8,
+      3.28,
+      "branchies"
+     ],
+     [
+      3.36,
+      3.44,
+      "un"
+     ],
+     [
+      3.48,
+      3.52,
+      "pour"
+     ],
+     [
+      3.6,
+      3.68,
+      "le"
+     ],
+     [
+      3.76,
+      4.32,
+      "corps"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux, attention, piège ! La capitale de l'Australie ?",
+    "file": "voice/03_q2.mp3",
+    "dur": 4.24,
+    "words": [
+     [
+      0.08,
+      0.48,
+      "Question"
+     ],
+     [
+      0.56,
+      0.92,
+      "deux"
+     ],
+     [
+      1.04,
+      1.64,
+      "attention"
+     ],
+     [
+      1.76,
+      2.24,
+      "piège"
+     ],
+     [
+      2.827,
+      2.88,
+      "La"
+     ],
+     [
+      2.96,
+      3.36,
+      "capitale"
+     ],
+     [
+      3.44,
+      3.48,
+      "de"
+     ],
+     [
+      3.52,
+      3.92,
+      "l'Australie"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Canberra ! Ni Sydney, ni Melbourne !",
+    "file": "voice/04_r2.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.08,
+      0.64,
+      "Canberra"
+     ],
+     [
+      1.067,
+      1.12,
+      "Ni"
+     ],
+     [
+      1.2,
+      1.84,
+      "Sydney"
+     ],
+     [
+      1.92,
+      2.0,
+      "ni"
+     ],
+     [
+      2.12,
+      2.64,
+      "Melbourne"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+    "file": "voice/05_q3.mp3",
+    "dur": 4.16,
+    "words": [
+     [
+      0.08,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "trois"
+     ],
+     [
+      1.36,
+      1.44,
+      "En"
+     ],
+     [
+      1.52,
+      1.6,
+      "quelle"
+     ],
+     [
+      1.68,
+      1.92,
+      "année"
+     ],
+     [
+      2.0,
+      2.08,
+      "la"
+     ],
+     [
+      2.16,
+      2.32,
+      "tour"
+     ],
+     [
+      2.4,
+      2.72,
+      "Eiffel"
+     ],
+     [
+      2.76,
+      2.96,
+      "a-t-elle"
+     ],
+     [
+      3.04,
+      3.28,
+      "été"
+     ],
+     [
+      3.36,
+      3.84,
+      "inaugurée"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Mille huit cent quatre-vingt-neuf, pour l'Exposition universelle !",
+    "file": "voice/06_r3.mp3",
+    "dur": 3.44,
+    "words": [
+     [
+      0.16,
+      0.32,
+      "Mille"
+     ],
+     [
+      0.4,
+      0.48,
+      "huit"
+     ],
+     [
+      0.56,
+      0.64,
+      "cent"
+     ],
+     [
+      0.72,
+      1.68,
+      "quatre-vingt-neuf"
+     ],
+     [
+      1.76,
+      1.84,
+      "pour"
+     ],
+     [
+      1.88,
+      2.4,
+      "l'Exposition"
+     ],
+     [
+      2.48,
+      3.04,
+      "universelle"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Dernière question, la plus dure ! Le plus grand désert du monde ?",
+    "file": "voice/07_q4.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.16,
+      0.56,
+      "Dernière"
+     ],
+     [
+      0.76,
+      1.2,
+      "question"
+     ],
+     [
+      1.28,
+      1.36,
+      "la"
+     ],
+     [
+      1.44,
+      1.6,
+      "plus"
+     ],
+     [
+      1.64,
+      2.0,
+      "dure"
+     ],
+     [
+      2.56,
+      2.72,
+      "Le"
+     ],
+     [
+      2.8,
+      2.88,
+      "plus"
+     ],
+     [
+      2.96,
+      3.2,
+      "grand"
+     ],
+     [
+      3.24,
+      3.52,
+      "désert"
+     ],
+     [
+      3.56,
+      3.6,
+      "du"
+     ],
+     [
+      3.68,
+      3.92,
+      "monde"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "L'Antarctique ! Quatorze millions de kilomètres carrés !",
+    "file": "voice/08_r4.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.133,
+      0.88,
+      "L'Antarctique"
+     ],
+     [
+      1.28,
+      1.68,
+      "Quatorze"
+     ],
+     [
+      1.84,
+      2.24,
+      "millions"
+     ],
+     [
+      2.32,
+      2.4,
+      "de"
+     ],
+     [
+      2.48,
+      2.88,
+      "kilomètres"
+     ],
+     [
+      2.96,
+      3.28,
+      "carrés"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur quatre ? Dis-moi ton score en commentaire, et abonne-toi !",
+    "file": "voice/09_outro.mp3",
+    "dur": 4.16,
+    "words": [
+     [
+      0.08,
+      0.52,
+      "Alors"
+     ],
+     [
+      0.64,
+      0.88,
+      "combien"
+     ],
+     [
+      0.96,
+      1.04,
+      "sur"
+     ],
+     [
+      1.08,
+      1.36,
+      "quatre"
+     ],
+     [
+      1.76,
+      2.0,
+      "Dis-moi"
+     ],
+     [
+      2.08,
+      2.16,
+      "ton"
+     ],
+     [
+      2.28,
+      2.4,
+      "score"
+     ],
+     [
+      2.44,
+      2.48,
+      "en"
+     ],
+     [
+      2.64,
+      3.2,
+      "commentaire"
+     ],
+     [
+      3.24,
+      3.28,
+      "et"
+     ],
+     [
+      3.36,
+      3.76,
+      "abonne-toi"
+     ]
+    ]
+   }
+  }
+ }
+}
