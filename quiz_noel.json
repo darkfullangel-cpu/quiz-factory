@@ -1,0 +1,698 @@
+{
+ "title": "Tu connais Noël ? Prouve-le 🎄 Quiz de Noël",
+ "hook": [
+  "TU CONNAIS NOËL ?",
+  "PROUVE-LE !"
+ ],
+ "theme": "noel",
+ "logo_sub": "NOËL",
+ "questions": [
+  {
+   "q": "Combien de rennes tirent le traîneau du Père Noël (avec Rudolph) ?",
+   "choices": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "8 rennes + Rudolph = 9 !",
+   "palette": "ice"
+  },
+  {
+   "q": "Dans quel pays le Père Noël s'appelle « Babbo Natale » ?",
+   "choices": [
+    "Espagne",
+    "Italie",
+    "Portugal",
+    "Grèce"
+   ],
+   "answer": 1,
+   "explain": "En Italie : Buon Natale !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle ville se dit « village officiel du Père Noël » ?",
+   "choices": [
+    "Oslo",
+    "Reykjavik",
+    "Stockholm",
+    "Rovaniemi"
+   ],
+   "answer": 3,
+   "explain": "Rovaniemi, en Laponie finlandaise !",
+   "palette": "gold"
+  },
+  {
+   "q": "Qui a composé la musique de « Casse-Noisette » ?",
+   "choices": [
+    "Tchaïkovski",
+    "Mozart",
+    "Beethoven",
+    "Chopin"
+   ],
+   "answer": 0,
+   "explain": "Piotr Ilitch Tchaïkovski, en 1892 !",
+   "palette": "sky"
+  },
+  {
+   "q": "En quelle année est sorti « Maman, j'ai raté l'avion » ?",
+   "choices": [
+    "1986",
+    "1988",
+    "1990",
+    "1994"
+   ],
+   "answer": 2,
+   "explain": "1990 : un classique de Noël !",
+   "palette": "sunset"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 4,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Tu connais vraiment Noël ? Prouve-le !",
+    "file": "voice_noel/00_intro.mp3",
+    "dur": 2.48,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Tu"
+     ],
+     [
+      0.24,
+      0.48,
+      "connais"
+     ],
+     [
+      0.52,
+      0.88,
+      "vraiment"
+     ],
+     [
+      0.96,
+      1.28,
+      "Noël"
+     ],
+     [
+      1.733,
+      2.16,
+      "Prouve-le"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Combien de rennes tirent le traîneau du Père Noël, avec Rudolph ?",
+    "file": "voice_noel/01_q1.mp3",
+    "dur": 4.88,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "une"
+     ],
+     [
+      1.44,
+      1.6,
+      "Combien"
+     ],
+     [
+      1.68,
+      1.76,
+      "de"
+     ],
+     [
+      1.84,
+      2.16,
+      "rennes"
+     ],
+     [
+      2.32,
+      2.52,
+      "tirent"
+     ],
+     [
+      2.56,
+      2.64,
+      "le"
+     ],
+     [
+      2.72,
+      2.96,
+      "traîneau"
+     ],
+     [
+      3.0,
+      3.04,
+      "du"
+     ],
+     [
+      3.12,
+      3.28,
+      "Père"
+     ],
+     [
+      3.36,
+      3.8,
+      "Noël,"
+     ],
+     [
+      3.92,
+      4.16,
+      "avec"
+     ],
+     [
+      4.2,
+      4.64,
+      "Rudolph"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Neuf ! Les huit rennes, plus Rudolph !",
+    "file": "voice_noel/02_r1.mp3",
+    "dur": 2.64,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Neuf"
+     ],
+     [
+      0.907,
+      0.96,
+      "Les"
+     ],
+     [
+      1.04,
+      1.2,
+      "huit"
+     ],
+     [
+      1.28,
+      1.68,
+      "rennes,"
+     ],
+     [
+      1.8,
+      1.92,
+      "plus"
+     ],
+     [
+      1.96,
+      2.4,
+      "Rudolph"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Dans quel pays le Père Noël s'appelle Babbo Natale ?",
+    "file": "voice_noel/03_q2.mp3",
+    "dur": 4.56,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.72,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Dans"
+     ],
+     [
+      1.52,
+      1.68,
+      "quel"
+     ],
+     [
+      1.76,
+      2.0,
+      "pays"
+     ],
+     [
+      2.16,
+      2.32,
+      "le"
+     ],
+     [
+      2.4,
+      2.48,
+      "Père"
+     ],
+     [
+      2.56,
+      2.88,
+      "Noël"
+     ],
+     [
+      2.92,
+      3.28,
+      "s'appelle"
+     ],
+     [
+      3.52,
+      3.84,
+      "Babbo"
+     ],
+     [
+      3.88,
+      4.32,
+      "Natale"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "L'Italie ! Buon Natale !",
+    "file": "voice_noel/04_r2.mp3",
+    "dur": 2.16,
+    "words": [
+     [
+      0.0,
+      0.64,
+      "L'Italie"
+     ],
+     [
+      1.04,
+      1.28,
+      "Buon"
+     ],
+     [
+      1.32,
+      1.84,
+      "Natale"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quelle ville se dit le village officiel du Père Noël ?",
+    "file": "voice_noel/05_q3.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "trois"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quelle"
+     ],
+     [
+      1.52,
+      1.68,
+      "ville"
+     ],
+     [
+      1.76,
+      1.84,
+      "se"
+     ],
+     [
+      1.92,
+      2.08,
+      "dit"
+     ],
+     [
+      2.24,
+      2.32,
+      "le"
+     ],
+     [
+      2.48,
+      2.8,
+      "village"
+     ],
+     [
+      2.88,
+      3.44,
+      "officiel"
+     ],
+     [
+      3.48,
+      3.52,
+      "du"
+     ],
+     [
+      3.6,
+      3.76,
+      "Père"
+     ],
+     [
+      3.84,
+      4.16,
+      "Noël"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Rovaniemi, en Finlande ! Juste sur le cercle polaire !",
+    "file": "voice_noel/06_r3.mp3",
+    "dur": 3.84,
+    "words": [
+     [
+      0.0,
+      0.96,
+      "Rovaniemi,"
+     ],
+     [
+      1.04,
+      1.12,
+      "en"
+     ],
+     [
+      1.2,
+      1.84,
+      "Finlande"
+     ],
+     [
+      2.16,
+      2.48,
+      "Juste"
+     ],
+     [
+      2.56,
+      2.64,
+      "sur"
+     ],
+     [
+      2.72,
+      2.8,
+      "le"
+     ],
+     [
+      2.88,
+      3.2,
+      "cercle"
+     ],
+     [
+      3.24,
+      3.6,
+      "polaire"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Qui a composé la musique de Casse-Noisette ?",
+    "file": "voice_noel/07_q4.mp3",
+    "dur": 3.76,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "quatre"
+     ],
+     [
+      1.44,
+      1.52,
+      "Qui"
+     ],
+     [
+      1.6,
+      1.68,
+      "a"
+     ],
+     [
+      1.76,
+      2.16,
+      "composé"
+     ],
+     [
+      2.2,
+      2.24,
+      "la"
+     ],
+     [
+      2.32,
+      2.64,
+      "musique"
+     ],
+     [
+      2.72,
+      2.8,
+      "de"
+     ],
+     [
+      2.88,
+      3.52,
+      "Casse-Noisette"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Tchaïkovski ! Le ballet star de Noël !",
+    "file": "voice_noel/08_r4.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.0,
+      0.8,
+      "Tchaïkovski"
+     ],
+     [
+      1.173,
+      1.2,
+      "Le"
+     ],
+     [
+      1.36,
+      1.6,
+      "ballet"
+     ],
+     [
+      1.68,
+      2.0,
+      "star"
+     ],
+     [
+      2.04,
+      2.08,
+      "de"
+     ],
+     [
+      2.16,
+      2.56,
+      "Noël"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année est sorti Maman, j'ai raté l'avion ?",
+    "file": "voice_noel/09_q5.mp3",
+    "dur": 5.12,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.12,
+      1.2,
+      "la"
+     ],
+     [
+      1.28,
+      1.36,
+      "plus"
+     ],
+     [
+      1.4,
+      1.76,
+      "dure"
+     ],
+     [
+      2.32,
+      2.48,
+      "En"
+     ],
+     [
+      2.56,
+      2.64,
+      "quelle"
+     ],
+     [
+      2.72,
+      2.96,
+      "année"
+     ],
+     [
+      3.04,
+      3.12,
+      "est"
+     ],
+     [
+      3.28,
+      3.52,
+      "sorti"
+     ],
+     [
+      3.76,
+      4.16,
+      "Maman,"
+     ],
+     [
+      4.2,
+      4.32,
+      "j'ai"
+     ],
+     [
+      4.4,
+      4.56,
+      "raté"
+     ],
+     [
+      4.6,
+      4.88,
+      "l'avion"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Mille neuf cent quatre-vingt-dix ! Un classique !",
+    "file": "voice_noel/10_r5.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Mille"
+     ],
+     [
+      0.24,
+      0.4,
+      "neuf"
+     ],
+     [
+      0.48,
+      0.56,
+      "cent"
+     ],
+     [
+      0.64,
+      1.28,
+      "quatre-vingt-dix"
+     ],
+     [
+      1.733,
+      1.76,
+      "Un"
+     ],
+     [
+      1.92,
+      2.48,
+      "classique"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
