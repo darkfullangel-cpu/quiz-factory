@@ -1,0 +1,17 @@
+{
+ "out_dir": "voice_monde",
+ "files": [
+  {
+   "name": "07_q4.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/iMNXl6Pu4eWrMv4NI03s/FsFVj6YBGatmGOy02RLy/content.mp3?Expires=1796929200&KeyName=assets-cdn-key-1&Signature=s8UmwZ6GsUU7kpRWEi7WB3GnWdM="
+  },
+  {
+   "name": "09_q5.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/lFFDobrOjJzfA7DG6QAe/gljmJAGSNCdvmGwVlJjs/content.mp3?Expires=1796929200&KeyName=assets-cdn-key-1&Signature=If0BK63tNGN2jI0wGiWlHzSg9bI="
+  },
+  {
+   "name": "10_r5.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/oHtnK4HBtPi9EWoi4rfT/LvS5nKhUwlw4qcW5KXt1/content.mp3?Expires=1796929200&KeyName=assets-cdn-key-1&Signature=gJptoiK51n6QjOdRWrbtD_GAVhc="
+  }
+ ]
+}
