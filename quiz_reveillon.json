@@ -1,0 +1,758 @@
+{
+ "title": "Spécial réveillon : joue en famille 🎉 Quiz culture G",
+ "hook": [
+  "SPÉCIAL RÉVEILLON",
+  "JOUE EN FAMILLE !"
+ ],
+ "theme": "fete",
+ "logo_sub": "CULTURE G",
+ "questions": [
+  {
+   "q": "Combien de minutes dans une journée ?",
+   "choices": [
+    "1 000",
+    "1 240",
+    "1 440",
+    "2 400"
+   ],
+   "answer": 2,
+   "explain": "24 × 60 = 1 440 !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quelle planète est la plus proche du Soleil ?",
+   "choices": [
+    "Mercure",
+    "Vénus",
+    "Mars",
+    "Terre"
+   ],
+   "answer": 0,
+   "explain": "Mercure, la plus rapide !",
+   "palette": "royal"
+  },
+  {
+   "q": "Combien d'os dans le corps d'un adulte ?",
+   "choices": [
+    "186",
+    "206",
+    "226",
+    "306"
+   ],
+   "answer": 1,
+   "explain": "206 os, dont plus de la moitié dans mains et pieds !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Quel est le plus grand océan du monde ?",
+   "choices": [
+    "Atlantique",
+    "Indien",
+    "Arctique",
+    "Pacifique"
+   ],
+   "answer": 3,
+   "explain": "Le Pacifique !",
+   "palette": "ice"
+  },
+  {
+   "q": "Qui a peint « La Jeune Fille à la perle » ?",
+   "choices": [
+    "Rembrandt",
+    "Van Gogh",
+    "Vermeer",
+    "Monet"
+   ],
+   "answer": 2,
+   "explain": "Johannes Vermeer, vers 1665 !",
+   "palette": "vice"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 2,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Spécial réveillon ! Joue en famille, et que le meilleur gagne !",
+    "file": "voice_reveillon/00_intro.mp3",
+    "dur": 3.84,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Spécial"
+     ],
+     [
+      0.64,
+      1.2,
+      "réveillon"
+     ],
+     [
+      1.573,
+      1.72,
+      "Joue"
+     ],
+     [
+      1.76,
+      1.84,
+      "en"
+     ],
+     [
+      1.893,
+      2.48,
+      "famille,"
+     ],
+     [
+      2.56,
+      2.64,
+      "et"
+     ],
+     [
+      2.68,
+      2.72,
+      "que"
+     ],
+     [
+      2.76,
+      2.8,
+      "le"
+     ],
+     [
+      2.96,
+      3.28,
+      "meilleur"
+     ],
+     [
+      3.413,
+      3.68,
+      "gagne"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Combien de minutes y a-t-il dans une journée ?",
+    "file": "voice_reveillon/01_q1.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.8,
+      "une"
+     ],
+     [
+      1.36,
+      1.6,
+      "Combien"
+     ],
+     [
+      1.68,
+      1.76,
+      "de"
+     ],
+     [
+      1.84,
+      2.24,
+      "minutes"
+     ],
+     [
+      2.32,
+      2.36,
+      "y"
+     ],
+     [
+      2.4,
+      2.72,
+      "a-t-il"
+     ],
+     [
+      2.76,
+      2.88,
+      "dans"
+     ],
+     [
+      2.96,
+      3.04,
+      "une"
+     ],
+     [
+      3.08,
+      3.36,
+      "journée"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Mille quatre cent quarante ! Vingt-quatre fois soixante !",
+    "file": "voice_reveillon/02_r1.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Mille"
+     ],
+     [
+      0.4,
+      0.56,
+      "quatre"
+     ],
+     [
+      0.6,
+      0.64,
+      "cent"
+     ],
+     [
+      0.8,
+      1.28,
+      "quarante"
+     ],
+     [
+      1.76,
+      2.16,
+      "Vingt-quatre"
+     ],
+     [
+      2.24,
+      2.4,
+      "fois"
+     ],
+     [
+      2.48,
+      3.04,
+      "soixante"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quelle planète est la plus proche du Soleil ?",
+    "file": "voice_reveillon/03_q2.mp3",
+    "dur": 3.44,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quelle"
+     ],
+     [
+      1.52,
+      1.92,
+      "planète"
+     ],
+     [
+      2.0,
+      2.08,
+      "est"
+     ],
+     [
+      2.12,
+      2.16,
+      "la"
+     ],
+     [
+      2.24,
+      2.4,
+      "plus"
+     ],
+     [
+      2.48,
+      2.72,
+      "proche"
+     ],
+     [
+      2.76,
+      2.8,
+      "du"
+     ],
+     [
+      2.88,
+      3.28,
+      "Soleil"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Mercure ! La plus petite, et la plus rapide !",
+    "file": "voice_reveillon/04_r2.mp3",
+    "dur": 3.04,
+    "words": [
+     [
+      0.0,
+      0.64,
+      "Mercure"
+     ],
+     [
+      1.067,
+      1.12,
+      "La"
+     ],
+     [
+      1.2,
+      1.28,
+      "plus"
+     ],
+     [
+      1.4,
+      2.0,
+      "petite,"
+     ],
+     [
+      2.04,
+      2.08,
+      "et"
+     ],
+     [
+      2.16,
+      2.24,
+      "la"
+     ],
+     [
+      2.28,
+      2.32,
+      "plus"
+     ],
+     [
+      2.4,
+      2.8,
+      "rapide"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Combien d'os dans le corps d'un adulte ?",
+    "file": "voice_reveillon/05_q3.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "trois"
+     ],
+     [
+      1.28,
+      1.6,
+      "Combien"
+     ],
+     [
+      1.68,
+      2.0,
+      "d'os"
+     ],
+     [
+      2.08,
+      2.16,
+      "dans"
+     ],
+     [
+      2.2,
+      2.24,
+      "le"
+     ],
+     [
+      2.32,
+      2.48,
+      "corps"
+     ],
+     [
+      2.52,
+      2.64,
+      "d'un"
+     ],
+     [
+      2.72,
+      3.12,
+      "adulte"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Deux cent six ! Et plus de la moitié dans les mains et les pieds !",
+    "file": "voice_reveillon/06_r3.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Deux"
+     ],
+     [
+      0.32,
+      0.4,
+      "cent"
+     ],
+     [
+      0.56,
+      0.88,
+      "six"
+     ],
+     [
+      1.387,
+      1.44,
+      "Et"
+     ],
+     [
+      1.52,
+      1.6,
+      "plus"
+     ],
+     [
+      1.64,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      1.84,
+      "la"
+     ],
+     [
+      1.92,
+      2.32,
+      "moitié"
+     ],
+     [
+      2.347,
+      2.4,
+      "dans"
+     ],
+     [
+      2.48,
+      2.56,
+      "les"
+     ],
+     [
+      2.64,
+      2.8,
+      "mains"
+     ],
+     [
+      2.84,
+      2.88,
+      "et"
+     ],
+     [
+      2.96,
+      3.04,
+      "les"
+     ],
+     [
+      3.08,
+      3.36,
+      "pieds"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel est le plus grand océan du monde ?",
+    "file": "voice_reveillon/07_q4.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.28,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.44,
+      1.52,
+      "est"
+     ],
+     [
+      1.6,
+      1.68,
+      "le"
+     ],
+     [
+      1.76,
+      1.84,
+      "plus"
+     ],
+     [
+      1.92,
+      2.16,
+      "grand"
+     ],
+     [
+      2.28,
+      2.56,
+      "océan"
+     ],
+     [
+      2.64,
+      2.72,
+      "du"
+     ],
+     [
+      2.8,
+      3.04,
+      "monde"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Le Pacifique ! Plus grand que toutes les terres réunies !",
+    "file": "voice_reveillon/08_r4.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.32,
+      1.04,
+      "Pacifique"
+     ],
+     [
+      1.52,
+      1.6,
+      "Plus"
+     ],
+     [
+      1.68,
+      1.92,
+      "grand"
+     ],
+     [
+      2.04,
+      2.16,
+      "que"
+     ],
+     [
+      2.24,
+      2.48,
+      "toutes"
+     ],
+     [
+      2.52,
+      2.56,
+      "les"
+     ],
+     [
+      2.64,
+      2.88,
+      "terres"
+     ],
+     [
+      3.0,
+      3.36,
+      "réunies"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Qui a peint La Jeune Fille à la perle ?",
+    "file": "voice_reveillon/09_q5.mp3",
+    "dur": 4.4,
+    "words": [
+     [
+      0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      0.96,
+      "question,"
+     ],
+     [
+      1.04,
+      1.12,
+      "la"
+     ],
+     [
+      1.2,
+      1.28,
+      "plus"
+     ],
+     [
+      1.36,
+      1.68,
+      "dure"
+     ],
+     [
+      2.24,
+      2.4,
+      "Qui"
+     ],
+     [
+      2.56,
+      2.64,
+      "a"
+     ],
+     [
+      2.72,
+      3.04,
+      "peint"
+     ],
+     [
+      3.12,
+      3.2,
+      "La"
+     ],
+     [
+      3.28,
+      3.44,
+      "Jeune"
+     ],
+     [
+      3.52,
+      3.68,
+      "Fille"
+     ],
+     [
+      3.72,
+      3.76,
+      "à"
+     ],
+     [
+      3.8,
+      3.84,
+      "la"
+     ],
+     [
+      3.92,
+      4.24,
+      "perle"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Vermeer ! Un chef-d'œuvre hollandais !",
+    "file": "voice_reveillon/10_r5.mp3",
+    "dur": 2.48,
+    "words": [
+     [
+      0,
+      0.72,
+      "Vermeer"
+     ],
+     [
+      1.013,
+      1.04,
+      "Un"
+     ],
+     [
+      1.2,
+      1.68,
+      "chef-d'œuvre"
+     ],
+     [
+      1.76,
+      2.24,
+      "hollandais"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

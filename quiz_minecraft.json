@@ -1,0 +1,683 @@
+{
+ "title": "Tu connais Minecraft par cœur ? ⛏️ Quiz Minecraft",
+ "hook": [
+  "TU CONNAIS MINECRAFT",
+  "PAR CŒUR ?"
+ ],
+ "theme": "voxel",
+ "logo_sub": "MINECRAFT",
+ "questions": [
+  {
+   "q": "Quel monstre explose quand il s'approche ?",
+   "choices": [
+    "Zombie",
+    "Creeper",
+    "Squelette",
+    "Enderman"
+   ],
+   "answer": 1,
+   "explain": "Le Creeper : sssss… boum !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel est le boss final de Minecraft ?",
+   "choices": [
+    "Ender Dragon",
+    "Wither",
+    "Warden",
+    "Ghast"
+   ],
+   "answer": 0,
+   "explain": "L'Ender Dragon, dans l'End !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien d'obsidienne au minimum pour un portail du Nether ?",
+   "choices": [
+    "8",
+    "12",
+    "14",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "10 : les coins sont inutiles !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Qui a créé Minecraft ?",
+   "choices": [
+    "Herobrine",
+    "Steve",
+    "Notch",
+    "Jeb"
+   ],
+   "answer": 2,
+   "explain": "Notch, alias Markus Persson !",
+   "palette": "gold"
+  },
+  {
+   "q": "En quelle année Microsoft a racheté Mojang ?",
+   "choices": [
+    "2014",
+    "2011",
+    "2016",
+    "2019"
+   ],
+   "answer": 0,
+   "explain": "2014, pour 2,5 milliards de dollars !",
+   "palette": "neon"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 5,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Tu connais Minecraft par cœur ? Prouve-le !",
+    "file": "voice_minecraft/00_intro.mp3",
+    "dur": 2.4,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Tu"
+     ],
+     [
+      0.24,
+      0.4,
+      "connais"
+     ],
+     [
+      0.56,
+      0.88,
+      "Minecraft"
+     ],
+     [
+      0.96,
+      1.12,
+      "par"
+     ],
+     [
+      1.16,
+      1.44,
+      "cœur"
+     ],
+     [
+      1.813,
+      2.24,
+      "Prouve-le"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel monstre explose quand il s'approche de toi ?",
+    "file": "voice_minecraft/01_q1.mp3",
+    "dur": 3.84,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.8,
+      "une"
+     ],
+     [
+      1.36,
+      1.52,
+      "Quel"
+     ],
+     [
+      1.6,
+      1.92,
+      "monstre"
+     ],
+     [
+      2.0,
+      2.56,
+      "explose"
+     ],
+     [
+      2.6,
+      2.72,
+      "quand"
+     ],
+     [
+      2.8,
+      2.88,
+      "il"
+     ],
+     [
+      2.907,
+      3.28,
+      "s'approche"
+     ],
+     [
+      3.32,
+      3.36,
+      "de"
+     ],
+     [
+      3.44,
+      3.6,
+      "toi"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le Creeper ! Sssss… boum !",
+    "file": "voice_minecraft/02_r1.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.88,
+      "Creeper"
+     ],
+     [
+      1.333,
+      2.16,
+      "Sssss…"
+     ],
+     [
+      2.2,
+      2.56,
+      "boum"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel est le boss final de Minecraft ?",
+    "file": "voice_minecraft/03_q2.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.64,
+      "deux"
+     ],
+     [
+      1.28,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.44,
+      1.52,
+      "est"
+     ],
+     [
+      1.56,
+      1.6,
+      "le"
+     ],
+     [
+      1.68,
+      1.92,
+      "boss"
+     ],
+     [
+      2.0,
+      2.32,
+      "final"
+     ],
+     [
+      2.4,
+      2.44,
+      "de"
+     ],
+     [
+      2.48,
+      3.04,
+      "Minecraft"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "L'Ender Dragon ! Le boss de l'End !",
+    "file": "voice_minecraft/04_r2.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "L'Ender"
+     ],
+     [
+      0.56,
+      1.04,
+      "Dragon"
+     ],
+     [
+      1.467,
+      1.52,
+      "Le"
+     ],
+     [
+      1.68,
+      1.92,
+      "boss"
+     ],
+     [
+      2.0,
+      2.08,
+      "de"
+     ],
+     [
+      2.12,
+      2.48,
+      "l'End"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Combien de blocs d'obsidienne, au minimum, pour un portail du Nether ?",
+    "file": "voice_minecraft/05_q3.mp3",
+    "dur": 4.8,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.56,
+      "trois"
+     ],
+     [
+      1.2,
+      1.44,
+      "Combien"
+     ],
+     [
+      1.52,
+      1.6,
+      "de"
+     ],
+     [
+      1.64,
+      1.84,
+      "blocs"
+     ],
+     [
+      1.88,
+      2.64,
+      "d'obsidienne,"
+     ],
+     [
+      2.68,
+      2.72,
+      "au"
+     ],
+     [
+      2.8,
+      3.44,
+      "minimum,"
+     ],
+     [
+      3.52,
+      3.6,
+      "pour"
+     ],
+     [
+      3.64,
+      3.68,
+      "un"
+     ],
+     [
+      3.76,
+      4.08,
+      "portail"
+     ],
+     [
+      4.12,
+      4.16,
+      "du"
+     ],
+     [
+      4.2,
+      4.56,
+      "Nether"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Dix ! Les coins ne servent à rien !",
+    "file": "voice_minecraft/06_r3.mp3",
+    "dur": 2.64,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Dix"
+     ],
+     [
+      0.88,
+      1.04,
+      "Les"
+     ],
+     [
+      1.12,
+      1.36,
+      "coins"
+     ],
+     [
+      1.44,
+      1.52,
+      "ne"
+     ],
+     [
+      1.6,
+      1.84,
+      "servent"
+     ],
+     [
+      1.92,
+      2.0,
+      "à"
+     ],
+     [
+      2.2,
+      2.4,
+      "rien"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Qui a créé Minecraft ?",
+    "file": "voice_minecraft/07_q4.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.28,
+      1.36,
+      "Qui"
+     ],
+     [
+      1.52,
+      1.6,
+      "a"
+     ],
+     [
+      1.68,
+      1.92,
+      "créé"
+     ],
+     [
+      2.0,
+      2.56,
+      "Minecraft"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Notch ! Markus Persson, de son vrai nom !",
+    "file": "voice_minecraft/08_r4.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Notch"
+     ],
+     [
+      1.013,
+      1.2,
+      "Markus"
+     ],
+     [
+      1.28,
+      1.92,
+      "Persson,"
+     ],
+     [
+      1.96,
+      2.0,
+      "de"
+     ],
+     [
+      2.08,
+      2.16,
+      "son"
+     ],
+     [
+      2.2,
+      2.32,
+      "vrai"
+     ],
+     [
+      2.4,
+      2.56,
+      "nom"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année Microsoft a racheté Mojang ?",
+    "file": "voice_minecraft/09_q5.mp3",
+    "dur": 4.96,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      0.96,
+      "question,"
+     ],
+     [
+      1.04,
+      1.12,
+      "la"
+     ],
+     [
+      1.2,
+      1.28,
+      "plus"
+     ],
+     [
+      1.36,
+      1.76,
+      "dure"
+     ],
+     [
+      2.24,
+      2.4,
+      "En"
+     ],
+     [
+      2.48,
+      2.56,
+      "quelle"
+     ],
+     [
+      2.64,
+      2.88,
+      "année"
+     ],
+     [
+      3.04,
+      3.68,
+      "Microsoft"
+     ],
+     [
+      3.72,
+      3.76,
+      "a"
+     ],
+     [
+      3.84,
+      4.16,
+      "racheté"
+     ],
+     [
+      4.24,
+      4.72,
+      "Mojang"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Deux mille quatorze ! Pour deux milliards et demi de dollars !",
+    "file": "voice_minecraft/10_r5.mp3",
+    "dur": 3.76,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Deux"
+     ],
+     [
+      0.24,
+      0.32,
+      "mille"
+     ],
+     [
+      0.48,
+      1.04,
+      "quatorze"
+     ],
+     [
+      1.6,
+      1.68,
+      "Pour"
+     ],
+     [
+      1.84,
+      2.0,
+      "deux"
+     ],
+     [
+      2.08,
+      2.48,
+      "milliards"
+     ],
+     [
+      2.52,
+      2.56,
+      "et"
+     ],
+     [
+      2.6,
+      2.72,
+      "demi"
+     ],
+     [
+      2.8,
+      2.88,
+      "de"
+     ],
+     [
+      3.04,
+      3.52,
+      "dollars"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

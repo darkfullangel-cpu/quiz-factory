@@ -1,0 +1,693 @@
+{
+ "title": "T'es un vrai fan de rap FR ? 🎤 Quiz rap français",
+ "hook": [
+  "T'ES UN VRAI",
+  "FAN DE RAP FR ?"
+ ],
+ "theme": "rap",
+ "logo_sub": "RAP FR",
+ "questions": [
+  {
+   "q": "Jul vient de quelle ville ?",
+   "choices": [
+    "Paris",
+    "Lyon",
+    "Marseille",
+    "Toulouse"
+   ],
+   "answer": 2,
+   "explain": "Marseille, évidemment !",
+   "palette": "gold"
+  },
+  {
+   "q": "Qui a sorti l'album « Civilisation » (2021) ?",
+   "choices": [
+    "Orelsan",
+    "Nekfeu",
+    "Damso",
+    "Ninho"
+   ],
+   "answer": 0,
+   "explain": "Orelsan, l'enfant de Caen !",
+   "palette": "neon"
+  },
+  {
+   "q": "Qui a créé le label 92i ?",
+   "choices": [
+    "Kaaris",
+    "Rohff",
+    "Niska",
+    "Booba"
+   ],
+   "answer": 3,
+   "explain": "Booba, le Duc de Boulogne !",
+   "palette": "vice"
+  },
+  {
+   "q": "Dans quel pays est né Damso ?",
+   "choices": [
+    "Belgique",
+    "RD Congo",
+    "Cameroun",
+    "Sénégal"
+   ],
+   "answer": 1,
+   "explain": "À Kinshasa, en RD Congo !",
+   "palette": "royal"
+  },
+  {
+   "q": "En quelle année IAM sort « L'École du micro d'argent » ?",
+   "choices": [
+    "1993",
+    "1995",
+    "1997",
+    "2001"
+   ],
+   "answer": 2,
+   "explain": "1997 : un album culte !",
+   "palette": "sunset"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 7,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "T'es un vrai fan de rap français ? On va voir ça !",
+    "file": "voice_rap/00_intro.mp3",
+    "dur": 2.64,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "T'es"
+     ],
+     [
+      0.2,
+      0.24,
+      "un"
+     ],
+     [
+      0.32,
+      0.48,
+      "vrai"
+     ],
+     [
+      0.56,
+      0.72,
+      "fan"
+     ],
+     [
+      0.76,
+      0.8,
+      "de"
+     ],
+     [
+      0.88,
+      0.96,
+      "rap"
+     ],
+     [
+      1.0,
+      1.36,
+      "français"
+     ],
+     [
+      1.813,
+      1.84,
+      "On"
+     ],
+     [
+      1.92,
+      2.0,
+      "va"
+     ],
+     [
+      2.08,
+      2.16,
+      "voir"
+     ],
+     [
+      2.24,
+      2.4,
+      "ça"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Jul vient de quelle ville ?",
+    "file": "voice_rap/01_q1.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.8,
+      "une"
+     ],
+     [
+      1.36,
+      1.68,
+      "Jul"
+     ],
+     [
+      1.84,
+      2.0,
+      "vient"
+     ],
+     [
+      2.08,
+      2.16,
+      "de"
+     ],
+     [
+      2.28,
+      2.4,
+      "quelle"
+     ],
+     [
+      2.48,
+      2.72,
+      "ville"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Marseille ! La capitale du sud !",
+    "file": "voice_rap/02_r1.mp3",
+    "dur": 2.4,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "Marseille"
+     ],
+     [
+      1.013,
+      1.04,
+      "La"
+     ],
+     [
+      1.2,
+      1.68,
+      "capitale"
+     ],
+     [
+      1.72,
+      1.76,
+      "du"
+     ],
+     [
+      1.84,
+      2.16,
+      "sud"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel rappeur a sorti l'album Civilisation, en deux mille vingt et un ?",
+    "file": "voice_rap/03_q2.mp3",
+    "dur": 4.96,
+    "words": [
+     [
+      0.0,
+      0.375,
+      "Question"
+     ],
+     [
+      0.4,
+      0.6,
+      "deux"
+     ],
+     [
+      0.8,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.56,
+      1.92,
+      "rappeur"
+     ],
+     [
+      2.0,
+      2.08,
+      "a"
+     ],
+     [
+      2.16,
+      2.4,
+      "sorti"
+     ],
+     [
+      2.44,
+      2.8,
+      "l'album"
+     ],
+     [
+      2.96,
+      3.84,
+      "Civilisation,"
+     ],
+     [
+      3.88,
+      3.92,
+      "en"
+     ],
+     [
+      4.0,
+      4.053,
+      "deux"
+     ],
+     [
+      4.08,
+      4.16,
+      "mille"
+     ],
+     [
+      4.24,
+      4.4,
+      "vingt"
+     ],
+     [
+      4.44,
+      4.48,
+      "et"
+     ],
+     [
+      4.56,
+      4.64,
+      "un"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Orelsan ! L'enfant de Caen !",
+    "file": "voice_rap/04_r2.mp3",
+    "dur": 2.24,
+    "words": [
+     [
+      0.0,
+      0.8,
+      "Orelsan"
+     ],
+     [
+      1.04,
+      1.52,
+      "L'enfant"
+     ],
+     [
+      1.56,
+      1.6,
+      "de"
+     ],
+     [
+      1.76,
+      2.0,
+      "Caen"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Qui a créé le label quatre-vingt-douze i ?",
+    "file": "voice_rap/05_q3.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.56,
+      "trois"
+     ],
+     [
+      1.227,
+      1.28,
+      "Qui"
+     ],
+     [
+      1.44,
+      1.52,
+      "a"
+     ],
+     [
+      1.6,
+      1.84,
+      "créé"
+     ],
+     [
+      1.88,
+      1.92,
+      "le"
+     ],
+     [
+      2.0,
+      2.32,
+      "label"
+     ],
+     [
+      2.48,
+      3.04,
+      "quatre-vingt-douze"
+     ],
+     [
+      3.28,
+      3.36,
+      "i"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Booba ! Le Duc de Boulogne !",
+    "file": "voice_rap/06_r3.mp3",
+    "dur": 2.24,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Booba"
+     ],
+     [
+      0.933,
+      0.96,
+      "Le"
+     ],
+     [
+      1.12,
+      1.28,
+      "Duc"
+     ],
+     [
+      1.36,
+      1.44,
+      "de"
+     ],
+     [
+      1.52,
+      2.0,
+      "Boulogne"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Dans quel pays est né Damso ?",
+    "file": "voice_rap/07_q4.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.28,
+      1.44,
+      "Dans"
+     ],
+     [
+      1.52,
+      1.68,
+      "quel"
+     ],
+     [
+      1.76,
+      2.08,
+      "pays"
+     ],
+     [
+      2.16,
+      2.32,
+      "est"
+     ],
+     [
+      2.4,
+      2.48,
+      "né"
+     ],
+     [
+      2.56,
+      3.04,
+      "Damso"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "En République démocratique du Congo ! À Kinshasa !",
+    "file": "voice_rap/08_r4.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "En"
+     ],
+     [
+      0.24,
+      0.64,
+      "République"
+     ],
+     [
+      0.72,
+      1.28,
+      "démocratique"
+     ],
+     [
+      1.36,
+      1.44,
+      "du"
+     ],
+     [
+      1.52,
+      1.92,
+      "Congo"
+     ],
+     [
+      2.373,
+      2.4,
+      "À"
+     ],
+     [
+      2.48,
+      3.12,
+      "Kinshasa"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année IAM a sorti L'École du micro d'argent ?",
+    "file": "voice_rap/09_q5.mp3",
+    "dur": 5.76,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.08,
+      1.12,
+      "la"
+     ],
+     [
+      1.2,
+      1.36,
+      "plus"
+     ],
+     [
+      1.4,
+      1.76,
+      "dure"
+     ],
+     [
+      2.347,
+      2.4,
+      "En"
+     ],
+     [
+      2.48,
+      2.64,
+      "quelle"
+     ],
+     [
+      2.8,
+      2.96,
+      "année"
+     ],
+     [
+      3.12,
+      3.68,
+      "IAM"
+     ],
+     [
+      3.76,
+      3.84,
+      "a"
+     ],
+     [
+      3.92,
+      4.24,
+      "sorti"
+     ],
+     [
+      4.4,
+      4.72,
+      "L'École"
+     ],
+     [
+      4.8,
+      4.84,
+      "du"
+     ],
+     [
+      4.88,
+      5.12,
+      "micro"
+     ],
+     [
+      5.16,
+      5.52,
+      "d'argent"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Mille neuf cent quatre-vingt-dix-sept ! Un album culte !",
+    "file": "voice_rap/10_r5.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Mille"
+     ],
+     [
+      0.32,
+      0.48,
+      "neuf"
+     ],
+     [
+      0.56,
+      0.64,
+      "cent"
+     ],
+     [
+      0.8,
+      1.76,
+      "quatre-vingt-dix-sept"
+     ],
+     [
+      2.187,
+      2.24,
+      "Un"
+     ],
+     [
+      2.4,
+      2.56,
+      "album"
+     ],
+     [
+      2.72,
+      3.12,
+      "culte"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

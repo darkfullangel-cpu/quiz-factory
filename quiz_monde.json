@@ -73,7 +73,7 @@
   "Ton score en commentaire !",
   "Abonne-toi pour le prochain quiz"
  ],
- "hook2_word": 8,
+ "hook2_word": 7,
  "voice": {
   "engine": "ElevenLabs eleven_v4",
   "voice_name": "Grégory - Dynamic",

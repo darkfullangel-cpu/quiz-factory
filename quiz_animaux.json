@@ -1,0 +1,743 @@
+{
+ "title": "Ces animaux vont te surprendre 🦁 Quiz animaux",
+ "hook": [
+  "CES ANIMAUX VONT",
+  "TE SURPRENDRE !"
+ ],
+ "theme": "jungle",
+ "logo_sub": "ANIMAUX",
+ "questions": [
+  {
+   "q": "Quel est l'animal terrestre le plus rapide ?",
+   "choices": [
+    "Lion",
+    "Guépard",
+    "Gazelle",
+    "Lévrier"
+   ],
+   "answer": 1,
+   "explain": "Le guépard : plus de 100 km/h !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel est le plus grand animal du monde ?",
+   "choices": [
+    "Baleine bleue",
+    "Éléphant",
+    "Requin-baleine",
+    "Girafe"
+   ],
+   "answer": 0,
+   "explain": "La baleine bleue : jusqu'à 30 m !",
+   "palette": "sunset"
+  },
+  {
+   "q": "De quelle couleur est la peau d'un ours polaire ?",
+   "choices": [
+    "Blanche",
+    "Rose",
+    "Grise",
+    "Noire"
+   ],
+   "answer": 3,
+   "explain": "Noire, sous sa fourrure !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Combien d'yeux a une abeille ?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "5 : 2 yeux composés + 3 ocelles !",
+   "palette": "gold"
+  },
+  {
+   "q": "Combien de temps peut vivre le requin du Groenland ?",
+   "choices": [
+    "+ de 250 ans",
+    "50 ans",
+    "100 ans",
+    "150 ans"
+   ],
+   "answer": 0,
+   "explain": "Plus de 250 ans : record des vertébrés !",
+   "palette": "pitch"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 5,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Ces animaux vont te surprendre. C'est parti !",
+    "file": "voice_animaux/00_intro.mp3",
+    "dur": 2.64,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Ces"
+     ],
+     [
+      0.24,
+      0.56,
+      "animaux"
+     ],
+     [
+      0.64,
+      0.72,
+      "vont"
+     ],
+     [
+      0.8,
+      0.96,
+      "te"
+     ],
+     [
+      1.08,
+      1.76,
+      "surprendre."
+     ],
+     [
+      1.92,
+      2.08,
+      "C'est"
+     ],
+     [
+      2.2,
+      2.4,
+      "parti"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel est l'animal terrestre le plus rapide ?",
+    "file": "voice_animaux/01_q1.mp3",
+    "dur": 3.68,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "une"
+     ],
+     [
+      1.36,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.52,
+      1.6,
+      "est"
+     ],
+     [
+      1.627,
+      2.0,
+      "l'animal"
+     ],
+     [
+      2.08,
+      2.56,
+      "terrestre"
+     ],
+     [
+      2.64,
+      2.72,
+      "le"
+     ],
+     [
+      2.8,
+      2.96,
+      "plus"
+     ],
+     [
+      3.08,
+      3.44,
+      "rapide"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le guépard ! Plus de cent kilomètres heure !",
+    "file": "voice_animaux/02_r1.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.88,
+      "guépard"
+     ],
+     [
+      1.28,
+      1.36,
+      "Plus"
+     ],
+     [
+      1.48,
+      1.6,
+      "de"
+     ],
+     [
+      1.68,
+      1.76,
+      "cent"
+     ],
+     [
+      1.84,
+      2.24,
+      "kilomètres"
+     ],
+     [
+      2.32,
+      2.56,
+      "heure"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel est le plus grand animal du monde ?",
+    "file": "voice_animaux/03_q2.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.92,
+      "deux"
+     ],
+     [
+      1.28,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.44,
+      1.52,
+      "est"
+     ],
+     [
+      1.6,
+      1.68,
+      "le"
+     ],
+     [
+      1.76,
+      1.84,
+      "plus"
+     ],
+     [
+      1.92,
+      2.16,
+      "grand"
+     ],
+     [
+      2.24,
+      2.56,
+      "animal"
+     ],
+     [
+      2.64,
+      2.72,
+      "du"
+     ],
+     [
+      2.8,
+      3.04,
+      "monde"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "La baleine bleue ! Plus grosse qu'un dinosaure !",
+    "file": "voice_animaux/04_r2.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "La"
+     ],
+     [
+      0.4,
+      0.72,
+      "baleine"
+     ],
+     [
+      0.8,
+      1.2,
+      "bleue"
+     ],
+     [
+      1.76,
+      1.84,
+      "Plus"
+     ],
+     [
+      1.92,
+      2.32,
+      "grosse"
+     ],
+     [
+      2.36,
+      2.48,
+      "qu'un"
+     ],
+     [
+      2.6,
+      3.12,
+      "dinosaure"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois, attention ! De quelle couleur est la peau d'un ours polaire ?",
+    "file": "voice_animaux/05_q3.mp3",
+    "dur": 4.48,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.8,
+      "trois,"
+     ],
+     [
+      1.08,
+      1.36,
+      "attention"
+     ],
+     [
+      1.84,
+      2.0,
+      "De"
+     ],
+     [
+      2.12,
+      2.24,
+      "quelle"
+     ],
+     [
+      2.32,
+      2.72,
+      "couleur"
+     ],
+     [
+      2.8,
+      2.88,
+      "est"
+     ],
+     [
+      2.96,
+      3.04,
+      "la"
+     ],
+     [
+      3.12,
+      3.28,
+      "peau"
+     ],
+     [
+      3.32,
+      3.52,
+      "d'un"
+     ],
+     [
+      3.64,
+      3.76,
+      "ours"
+     ],
+     [
+      3.84,
+      4.24,
+      "polaire"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Noire ! Sous sa fourrure blanche, sa peau est noire !",
+    "file": "voice_animaux/06_r3.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Noire"
+     ],
+     [
+      1.04,
+      1.12,
+      "Sous"
+     ],
+     [
+      1.2,
+      1.28,
+      "sa"
+     ],
+     [
+      1.36,
+      1.6,
+      "fourrure"
+     ],
+     [
+      1.68,
+      2.24,
+      "blanche,"
+     ],
+     [
+      2.28,
+      2.32,
+      "sa"
+     ],
+     [
+      2.48,
+      2.56,
+      "peau"
+     ],
+     [
+      2.64,
+      2.72,
+      "est"
+     ],
+     [
+      2.8,
+      3.2,
+      "noire"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Combien d'yeux a une abeille ?",
+    "file": "voice_animaux/07_q4.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.2,
+      1.52,
+      "Combien"
+     ],
+     [
+      1.68,
+      1.92,
+      "d'yeux"
+     ],
+     [
+      2.08,
+      2.16,
+      "a"
+     ],
+     [
+      2.24,
+      2.32,
+      "une"
+     ],
+     [
+      2.44,
+      2.72,
+      "abeille"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Cinq ! Deux grands yeux, et trois petits sur la tête !",
+    "file": "voice_animaux/08_r4.mp3",
+    "dur": 3.44,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Cinq"
+     ],
+     [
+      0.96,
+      1.08,
+      "Deux"
+     ],
+     [
+      1.12,
+      1.36,
+      "grands"
+     ],
+     [
+      1.44,
+      1.8,
+      "yeux,"
+     ],
+     [
+      1.92,
+      2.08,
+      "et"
+     ],
+     [
+      2.16,
+      2.36,
+      "trois"
+     ],
+     [
+      2.4,
+      2.72,
+      "petits"
+     ],
+     [
+      2.76,
+      2.8,
+      "sur"
+     ],
+     [
+      2.88,
+      2.96,
+      "la"
+     ],
+     [
+      3.04,
+      3.28,
+      "tête"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Combien de temps peut vivre le requin du Groenland ?",
+    "file": "voice_animaux/09_q5.mp3",
+    "dur": 5.04,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.08,
+      1.12,
+      "la"
+     ],
+     [
+      1.2,
+      1.36,
+      "plus"
+     ],
+     [
+      1.4,
+      1.76,
+      "dure"
+     ],
+     [
+      2.32,
+      2.64,
+      "Combien"
+     ],
+     [
+      2.72,
+      2.8,
+      "de"
+     ],
+     [
+      2.88,
+      3.04,
+      "temps"
+     ],
+     [
+      3.12,
+      3.28,
+      "peut"
+     ],
+     [
+      3.32,
+      3.6,
+      "vivre"
+     ],
+     [
+      3.64,
+      3.68,
+      "le"
+     ],
+     [
+      3.76,
+      4.08,
+      "requin"
+     ],
+     [
+      4.12,
+      4.16,
+      "du"
+     ],
+     [
+      4.24,
+      4.8,
+      "Groenland"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Plus de deux cent cinquante ans ! Le record des vertébrés !",
+    "file": "voice_animaux/10_r5.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Plus"
+     ],
+     [
+      0.28,
+      0.32,
+      "de"
+     ],
+     [
+      0.56,
+      0.72,
+      "deux"
+     ],
+     [
+      0.8,
+      0.88,
+      "cent"
+     ],
+     [
+      1.04,
+      1.36,
+      "cinquante"
+     ],
+     [
+      1.44,
+      1.6,
+      "ans"
+     ],
+     [
+      2.107,
+      2.16,
+      "Le"
+     ],
+     [
+      2.24,
+      2.64,
+      "record"
+     ],
+     [
+      2.68,
+      2.72,
+      "des"
+     ],
+     [
+      2.8,
+      3.28,
+      "vertébrés"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
