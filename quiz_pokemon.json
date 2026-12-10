@@ -1,0 +1,668 @@
+{
+ "title": "T'es un vrai dresseur ? On vérifie ⚡ Quiz Pokémon",
+ "hook": [
+  "T'ES UN VRAI DRESSEUR ?",
+  "ON VÉRIFIE !"
+ ],
+ "theme": "electrique",
+ "logo_sub": "POKÉMON",
+ "questions": [
+  {
+   "q": "Quel est le type de Pikachu ?",
+   "choices": [
+    "Feu",
+    "Eau",
+    "Électrik",
+    "Plante"
+   ],
+   "answer": 2,
+   "explain": "Électrik, évidemment !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel Pokémon porte le n°1 du Pokédex ?",
+   "choices": [
+    "Bulbizarre",
+    "Salamèche",
+    "Carapuce",
+    "Pikachu"
+   ],
+   "answer": 0,
+   "explain": "Bulbizarre ouvre le Pokédex !",
+   "palette": "neon"
+  },
+  {
+   "q": "Comment s'appelle la ville natale de Sacha ?",
+   "choices": [
+    "Jadielle",
+    "Azuria",
+    "Céladopole",
+    "Bourg Palette"
+   ],
+   "answer": 3,
+   "explain": "Bourg Palette, là où tout commence !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de Pokémon dans la 1re génération ?",
+   "choices": [
+    "100",
+    "151",
+    "150",
+    "251"
+   ],
+   "answer": 1,
+   "explain": "151, en comptant Mew !",
+   "palette": "sunset"
+  },
+  {
+   "q": "En quelle année est sorti le 1er jeu Pokémon au Japon ?",
+   "choices": [
+    "1994",
+    "1998",
+    "1996",
+    "1999"
+   ],
+   "answer": 2,
+   "explain": "1996 : Pokémon Rouge et Vert !",
+   "palette": "royal"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 5,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "T'es un vrai dresseur Pokémon ? On vérifie !",
+    "file": "voice_pokemon/00_intro.mp3",
+    "dur": 2.4,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "T'es"
+     ],
+     [
+      0.2,
+      0.24,
+      "un"
+     ],
+     [
+      0.32,
+      0.48,
+      "vrai"
+     ],
+     [
+      0.52,
+      0.8,
+      "dresseur"
+     ],
+     [
+      0.88,
+      1.28,
+      "Pokémon"
+     ],
+     [
+      1.707,
+      1.76,
+      "On"
+     ],
+     [
+      1.8,
+      2.24,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel est le type de Pikachu ?",
+    "file": "voice_pokemon/01_q1.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "une"
+     ],
+     [
+      1.253,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.44,
+      1.48,
+      "est"
+     ],
+     [
+      1.52,
+      1.6,
+      "le"
+     ],
+     [
+      1.68,
+      1.92,
+      "type"
+     ],
+     [
+      2.0,
+      2.08,
+      "de"
+     ],
+     [
+      2.12,
+      2.56,
+      "Pikachu"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Électrik ! Évidemment !",
+    "file": "voice_pokemon/02_r1.mp3",
+    "dur": 2.0,
+    "words": [
+     [
+      0.0,
+      0.8,
+      "Électrik"
+     ],
+     [
+      1.04,
+      1.68,
+      "Évidemment"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel Pokémon porte le numéro un du Pokédex ?",
+    "file": "voice_pokemon/03_q2.mp3",
+    "dur": 4.08,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.72,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.52,
+      1.92,
+      "Pokémon"
+     ],
+     [
+      2.08,
+      2.32,
+      "porte"
+     ],
+     [
+      2.4,
+      2.48,
+      "le"
+     ],
+     [
+      2.56,
+      2.8,
+      "numéro"
+     ],
+     [
+      2.96,
+      3.12,
+      "un"
+     ],
+     [
+      3.2,
+      3.28,
+      "du"
+     ],
+     [
+      3.36,
+      3.92,
+      "Pokédex"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Bulbizarre ! Le tout premier !",
+    "file": "voice_pokemon/04_r2.mp3",
+    "dur": 2.24,
+    "words": [
+     [
+      0.0,
+      0.88,
+      "Bulbizarre"
+     ],
+     [
+      1.173,
+      1.2,
+      "Le"
+     ],
+     [
+      1.36,
+      1.52,
+      "tout"
+     ],
+     [
+      1.64,
+      2.0,
+      "premier"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Comment s'appelle la ville natale de Sacha ?",
+    "file": "voice_pokemon/05_q3.mp3",
+    "dur": 3.36,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.56,
+      "trois"
+     ],
+     [
+      1.12,
+      1.36,
+      "Comment"
+     ],
+     [
+      1.4,
+      1.76,
+      "s'appelle"
+     ],
+     [
+      1.8,
+      1.84,
+      "la"
+     ],
+     [
+      1.92,
+      2.08,
+      "ville"
+     ],
+     [
+      2.16,
+      2.48,
+      "natale"
+     ],
+     [
+      2.56,
+      2.64,
+      "de"
+     ],
+     [
+      2.72,
+      3.04,
+      "Sacha"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Bourg Palette ! Là où tout commence !",
+    "file": "voice_pokemon/06_r3.mp3",
+    "dur": 2.56,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Bourg"
+     ],
+     [
+      0.32,
+      0.8,
+      "Palette"
+     ],
+     [
+      1.173,
+      1.28,
+      "Là"
+     ],
+     [
+      1.44,
+      1.52,
+      "où"
+     ],
+     [
+      1.68,
+      1.84,
+      "tout"
+     ],
+     [
+      1.92,
+      2.4,
+      "commence"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Combien de Pokémon dans la toute première génération ?",
+    "file": "voice_pokemon/07_q4.mp3",
+    "dur": 4.0,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.28,
+      1.52,
+      "Combien"
+     ],
+     [
+      1.6,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      2.24,
+      "Pokémon"
+     ],
+     [
+      2.32,
+      2.48,
+      "dans"
+     ],
+     [
+      2.52,
+      2.56,
+      "la"
+     ],
+     [
+      2.72,
+      2.88,
+      "toute"
+     ],
+     [
+      2.96,
+      3.2,
+      "première"
+     ],
+     [
+      3.28,
+      3.76,
+      "génération"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Cent cinquante et un ! Avec Mew !",
+    "file": "voice_pokemon/08_r4.mp3",
+    "dur": 2.32,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Cent"
+     ],
+     [
+      0.4,
+      0.64,
+      "cinquante"
+     ],
+     [
+      0.72,
+      0.8,
+      "et"
+     ],
+     [
+      0.88,
+      0.96,
+      "un"
+     ],
+     [
+      1.413,
+      1.6,
+      "Avec"
+     ],
+     [
+      1.68,
+      2.0,
+      "Mew"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année est sorti le premier jeu Pokémon au Japon ?",
+    "file": "voice_pokemon/09_q5.mp3",
+    "dur": 5.52,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.08,
+      1.12,
+      "la"
+     ],
+     [
+      1.28,
+      1.36,
+      "plus"
+     ],
+     [
+      1.44,
+      1.84,
+      "dure"
+     ],
+     [
+      2.48,
+      2.56,
+      "En"
+     ],
+     [
+      2.64,
+      2.72,
+      "quelle"
+     ],
+     [
+      2.8,
+      3.12,
+      "année"
+     ],
+     [
+      3.2,
+      3.28,
+      "est"
+     ],
+     [
+      3.4,
+      3.6,
+      "sorti"
+     ],
+     [
+      3.68,
+      3.76,
+      "le"
+     ],
+     [
+      3.84,
+      4.16,
+      "premier"
+     ],
+     [
+      4.2,
+      4.28,
+      "jeu"
+     ],
+     [
+      4.32,
+      4.8,
+      "Pokémon"
+     ],
+     [
+      4.88,
+      4.92,
+      "au"
+     ],
+     [
+      4.96,
+      5.28,
+      "Japon"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Mille neuf cent quatre-vingt-seize ! Avec Pokémon Rouge et Vert !",
+    "file": "voice_pokemon/10_r5.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Mille"
+     ],
+     [
+      0.28,
+      0.4,
+      "neuf"
+     ],
+     [
+      0.48,
+      0.56,
+      "cent"
+     ],
+     [
+      0.64,
+      1.36,
+      "quatre-vingt-seize"
+     ],
+     [
+      1.813,
+      2.0,
+      "Avec"
+     ],
+     [
+      2.08,
+      2.48,
+      "Pokémon"
+     ],
+     [
+      2.56,
+      2.8,
+      "Rouge"
+     ],
+     [
+      2.84,
+      2.88,
+      "et"
+     ],
+     [
+      3.08,
+      3.28,
+      "Vert"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

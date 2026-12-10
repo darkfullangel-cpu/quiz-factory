@@ -1,0 +1,703 @@
+{
+ "title": "Un tour du monde en 5 questions 🌍 Quiz drapeaux et capitales",
+ "hook": [
+  "UN TOUR DU MONDE",
+  "EN 5 QUESTIONS !"
+ ],
+ "theme": "monde",
+ "logo_sub": "GÉOGRAPHIE",
+ "questions": [
+  {
+   "q": "Quelle est la capitale du Canada ?",
+   "choices": [
+    "Toronto",
+    "Ottawa",
+    "Montréal",
+    "Vancouver"
+   ],
+   "answer": 1,
+   "explain": "Ottawa, en Ontario !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel pays a un drapeau blanc avec un cercle rouge ?",
+   "choices": [
+    "Japon",
+    "Chine",
+    "Corée du Sud",
+    "Vietnam"
+   ],
+   "answer": 0,
+   "explain": "Le Japon, pays du soleil levant !",
+   "palette": "sky"
+  },
+  {
+   "q": "Quelle est la capitale de la Turquie ?",
+   "choices": [
+    "Istanbul",
+    "Izmir",
+    "Antalya",
+    "Ankara"
+   ],
+   "answer": 3,
+   "explain": "Ankara, depuis 1923 !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel pays a un drapeau qui n'a pas 4 côtés ?",
+   "choices": [
+    "Bhoutan",
+    "Suisse",
+    "Népal",
+    "Vatican"
+   ],
+   "answer": 2,
+   "explain": "Le Népal : deux triangles superposés !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "choices": [
+    "Wellington",
+    "Auckland",
+    "Christchurch",
+    "Sydney"
+   ],
+   "answer": 0,
+   "explain": "Wellington, tout au sud de l'île du Nord !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 8,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Un tour du monde en cinq questions. Accroche-toi !",
+    "file": "voice_monde/00_intro.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Un"
+     ],
+     [
+      0.24,
+      0.4,
+      "tour"
+     ],
+     [
+      0.44,
+      0.48,
+      "du"
+     ],
+     [
+      0.56,
+      0.8,
+      "monde"
+     ],
+     [
+      0.88,
+      1.04,
+      "en"
+     ],
+     [
+      1.12,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.36,
+      2.08,
+      "questions."
+     ],
+     [
+      2.16,
+      2.64,
+      "Accroche-toi"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quelle est la capitale du Canada ?",
+    "file": "voice_monde/01_q1.mp3",
+    "dur": 3.04,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.48,
+      0.72,
+      "une"
+     ],
+     [
+      1.28,
+      1.36,
+      "Quelle"
+     ],
+     [
+      1.44,
+      1.48,
+      "est"
+     ],
+     [
+      1.52,
+      1.6,
+      "la"
+     ],
+     [
+      1.68,
+      2.16,
+      "capitale"
+     ],
+     [
+      2.24,
+      2.32,
+      "du"
+     ],
+     [
+      2.4,
+      2.8,
+      "Canada"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Ottawa ! Pas Toronto, ni Montréal !",
+    "file": "voice_monde/02_r1.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Ottawa"
+     ],
+     [
+      0.88,
+      1.04,
+      "Pas"
+     ],
+     [
+      1.32,
+      1.84,
+      "Toronto,"
+     ],
+     [
+      1.92,
+      2.0,
+      "ni"
+     ],
+     [
+      2.08,
+      2.56,
+      "Montréal"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel pays a un drapeau blanc, avec un cercle rouge au milieu ?",
+    "file": "voice_monde/03_q2.mp3",
+    "dur": 4.8,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.92,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.52,
+      1.84,
+      "pays"
+     ],
+     [
+      1.92,
+      2.0,
+      "a"
+     ],
+     [
+      2.04,
+      2.08,
+      "un"
+     ],
+     [
+      2.12,
+      2.48,
+      "drapeau"
+     ],
+     [
+      2.56,
+      2.96,
+      "blanc,"
+     ],
+     [
+      3.08,
+      3.2,
+      "avec"
+     ],
+     [
+      3.24,
+      3.28,
+      "un"
+     ],
+     [
+      3.36,
+      3.76,
+      "cercle"
+     ],
+     [
+      3.84,
+      4.16,
+      "rouge"
+     ],
+     [
+      4.2,
+      4.24,
+      "au"
+     ],
+     [
+      4.32,
+      4.56,
+      "milieu"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Le Japon ! Le pays du soleil levant !",
+    "file": "voice_monde/04_r2.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.72,
+      "Japon"
+     ],
+     [
+      1.093,
+      1.12,
+      "Le"
+     ],
+     [
+      1.28,
+      1.52,
+      "pays"
+     ],
+     [
+      1.6,
+      1.68,
+      "du"
+     ],
+     [
+      1.84,
+      2.08,
+      "soleil"
+     ],
+     [
+      2.16,
+      2.56,
+      "levant"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quelle est la capitale de la Turquie ?",
+    "file": "voice_monde/05_q3.mp3",
+    "dur": 3.2,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "trois"
+     ],
+     [
+      1.253,
+      1.36,
+      "Quelle"
+     ],
+     [
+      1.4,
+      1.44,
+      "est"
+     ],
+     [
+      1.52,
+      1.6,
+      "la"
+     ],
+     [
+      1.72,
+      2.16,
+      "capitale"
+     ],
+     [
+      2.2,
+      2.24,
+      "de"
+     ],
+     [
+      2.28,
+      2.32,
+      "la"
+     ],
+     [
+      2.48,
+      2.88,
+      "Turquie"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Ankara ! Et pas Istanbul !",
+    "file": "voice_monde/06_r3.mp3",
+    "dur": 2.4,
+    "words": [
+     [
+      0.0,
+      0.64,
+      "Ankara"
+     ],
+     [
+      1.04,
+      1.12,
+      "Et"
+     ],
+     [
+      1.2,
+      1.28,
+      "pas"
+     ],
+     [
+      1.36,
+      2.08,
+      "Istanbul"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel pays a un drapeau qui n'a pas quatre côtés ?",
+    "file": "voice_monde/07_q4.mp3",
+    "dur": 4.16,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.36,
+      1.52,
+      "Quel"
+     ],
+     [
+      1.6,
+      1.92,
+      "pays"
+     ],
+     [
+      2.0,
+      2.08,
+      "a"
+     ],
+     [
+      2.12,
+      2.16,
+      "un"
+     ],
+     [
+      2.24,
+      2.56,
+      "drapeau"
+     ],
+     [
+      2.64,
+      2.72,
+      "qui"
+     ],
+     [
+      2.8,
+      2.96,
+      "n'a"
+     ],
+     [
+      3.04,
+      3.12,
+      "pas"
+     ],
+     [
+      3.28,
+      3.52,
+      "quatre"
+     ],
+     [
+      3.6,
+      3.92,
+      "côtés"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Le Népal ! Deux triangles l'un sur l'autre !",
+    "file": "voice_monde/08_r4.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.72,
+      "Népal"
+     ],
+     [
+      1.173,
+      1.24,
+      "Deux"
+     ],
+     [
+      1.28,
+      1.84,
+      "triangles"
+     ],
+     [
+      1.92,
+      2.08,
+      "l'un"
+     ],
+     [
+      2.16,
+      2.24,
+      "sur"
+     ],
+     [
+      2.32,
+      2.64,
+      "l'autre"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quelle est la capitale de la Nouvelle-Zélande ?",
+    "file": "voice_monde/09_q5.mp3",
+    "dur": 4.56,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.12,
+      1.2,
+      "la"
+     ],
+     [
+      1.28,
+      1.44,
+      "plus"
+     ],
+     [
+      1.48,
+      1.84,
+      "dure"
+     ],
+     [
+      2.373,
+      2.48,
+      "Quelle"
+     ],
+     [
+      2.56,
+      2.64,
+      "est"
+     ],
+     [
+      2.72,
+      2.8,
+      "la"
+     ],
+     [
+      2.92,
+      3.36,
+      "capitale"
+     ],
+     [
+      3.44,
+      3.48,
+      "de"
+     ],
+     [
+      3.52,
+      3.6,
+      "la"
+     ],
+     [
+      3.68,
+      4.4,
+      "Nouvelle-Zélande"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Wellington ! Auckland est plus grande, mais c'est Wellington !",
+    "file": "voice_monde/10_r5.mp3",
+    "dur": 3.68,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "Wellington"
+     ],
+     [
+      1.093,
+      1.44,
+      "Auckland"
+     ],
+     [
+      1.48,
+      1.52,
+      "est"
+     ],
+     [
+      1.6,
+      1.68,
+      "plus"
+     ],
+     [
+      1.76,
+      2.32,
+      "grande,"
+     ],
+     [
+      2.36,
+      2.48,
+      "mais"
+     ],
+     [
+      2.533,
+      2.64,
+      "c'est"
+     ],
+     [
+      2.76,
+      3.36,
+      "Wellington"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -32,11 +32,16 @@ def hook2(mm):
     for w in mm["words"]:
         t = w["text"].strip()
         if re.fullmatch(r"[?!.]+", t): return n
-        if re.search(r"\w", t): n += 1
+        if re.search(r"\w", t):
+            n += 1
+            if re.search(r"[?!.]$", t): return n
     return 1
 
 def build_quiz(key):
     q = QUIZZES[key]; m = media()[key]
+    for i, k in enumerate(KEYS):
+        f = os.path.join(ROOT, f"voice_{key}/{i:02d}_{k}.mp3")
+        if not os.path.exists(f): raise SystemExit(f"voix manquante : {f}")
     gta = json.load(open(os.path.join(ROOT, "quiz_gta6.json")))
     lines = {}
     for i, k in enumerate(KEYS):
