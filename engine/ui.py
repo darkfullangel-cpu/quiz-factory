@@ -18,7 +18,8 @@ def font(size, weight=800):
 
 
 def wrap(draw, text, fnt, maxw):
-    text = text.replace(" ?", "\u00a0?").replace(" !", "\u00a0!").replace(" :", "\u00a0:")
+    text = (text.replace(" ?", "\u00a0?").replace(" !", "\u00a0!").replace(" :", "\u00a0:")
+            .replace("« ", "«\u00a0").replace(" »", "\u00a0»"))
     words, lines, cur = text.split(" "), [], ""
     for w in words:
         t = (cur + " " + w).strip()
