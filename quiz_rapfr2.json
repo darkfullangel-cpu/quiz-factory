@@ -1,0 +1,678 @@
+{
+ "title": "Tu connais vraiment le rap FR ? 🎤 Quiz rap français",
+ "hook": [
+  "LE RAP FR ?",
+  "ON VÉRIFIE !"
+ ],
+ "theme": "rap",
+ "logo_sub": "RAP FR",
+ "questions": [
+  {
+   "q": "Qui chante « Caroline » (1991) ?",
+   "choices": [
+    "MC Solaar",
+    "Doc Gynéco",
+    "Oxmo Puccino",
+    "Akhenaton"
+   ],
+   "answer": 0,
+   "explain": "MC Solaar, un classique !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel groupe a sorti « Au DD » ?",
+   "choices": [
+    "113",
+    "Sniper",
+    "PNL",
+    "Bigflo & Oli"
+   ],
+   "answer": 2,
+   "explain": "PNL, de Corbeil-Essonnes !",
+   "palette": "gold"
+  },
+  {
+   "q": "Qui a sorti l'album « Feu » en 2015 ?",
+   "choices": [
+    "Lomepal",
+    "Nekfeu",
+    "Vald",
+    "Alpha Wann"
+   ],
+   "answer": 1,
+   "explain": "Nekfeu, premier album !",
+   "palette": "royal"
+  },
+  {
+   "q": "Qui a sorti la saga d'albums « JVLIVS » ?",
+   "choices": [
+    "Ninho",
+    "Gims",
+    "Kaaris",
+    "SCH"
+   ],
+   "answer": 3,
+   "explain": "SCH, le rappeur d'Aubagne !",
+   "palette": "vice"
+  },
+  {
+   "q": "Quel duo a sorti « Mauvais œil » en 2000 ?",
+   "choices": [
+    "NTM",
+    "Bigflo & Oli",
+    "Lunatic",
+    "IAM"
+   ],
+   "answer": 2,
+   "explain": "Lunatic : Booba et Ali !",
+   "palette": "sunset"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Tu connais vraiment le rap français ? On vérifie !",
+    "file": "voice_rapfr2/00_intro.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Tu"
+     ],
+     [
+      0.24,
+      0.48,
+      "connais"
+     ],
+     [
+      0.52,
+      0.88,
+      "vraiment"
+     ],
+     [
+      0.92,
+      0.96,
+      "le"
+     ],
+     [
+      1.04,
+      1.12,
+      "rap"
+     ],
+     [
+      1.2,
+      1.52,
+      "français"
+     ],
+     [
+      1.973,
+      2.0,
+      "On"
+     ],
+     [
+      2.08,
+      2.48,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Qui chante Caroline, en mille neuf cent quatre-vingt-onze ?",
+    "file": "voice_rapfr2/01_q1.mp3",
+    "dur": 4.16,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "une"
+     ],
+     [
+      1.387,
+      1.44,
+      "Qui"
+     ],
+     [
+      1.52,
+      1.76,
+      "chante"
+     ],
+     [
+      1.84,
+      2.48,
+      "Caroline,"
+     ],
+     [
+      2.56,
+      2.64,
+      "en"
+     ],
+     [
+      2.72,
+      2.8,
+      "mille"
+     ],
+     [
+      2.84,
+      2.96,
+      "neuf"
+     ],
+     [
+      3.04,
+      3.12,
+      "cent"
+     ],
+     [
+      3.2,
+      3.88,
+      "quatre-vingt-onze"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "MC Solaar ! Un classique absolu !",
+    "file": "voice_rapfr2/02_r1.mp3",
+    "dur": 3.2,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "MC"
+     ],
+     [
+      0.64,
+      1.28,
+      "Solaar"
+     ],
+     [
+      1.573,
+      1.6,
+      "Un"
+     ],
+     [
+      1.76,
+      2.24,
+      "classique"
+     ],
+     [
+      2.4,
+      2.88,
+      "absolu"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel groupe a sorti Au Dédé ?",
+    "file": "voice_rapfr2/03_q2.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.92,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.52,
+      1.76,
+      "groupe"
+     ],
+     [
+      1.84,
+      1.92,
+      "a"
+     ],
+     [
+      2.0,
+      2.32,
+      "sorti"
+     ],
+     [
+      2.56,
+      2.64,
+      "Au"
+     ],
+     [
+      2.68,
+      2.96,
+      "Dédé"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "PNL ! Les frères de Corbeil-Essonnes !",
+    "file": "voice_rapfr2/04_r2.mp3",
+    "dur": 2.8,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "PNL"
+     ],
+     [
+      1.147,
+      1.2,
+      "Les"
+     ],
+     [
+      1.28,
+      1.52,
+      "frères"
+     ],
+     [
+      1.6,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      2.56,
+      "Corbeil-Essonnes"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quel rappeur a sorti l'album Feu, en deux mille quinze ?",
+    "file": "voice_rapfr2/05_q3.mp3",
+    "dur": 4.24,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.64,
+      "trois"
+     ],
+     [
+      1.2,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.44,
+      1.76,
+      "rappeur"
+     ],
+     [
+      1.84,
+      1.92,
+      "a"
+     ],
+     [
+      2.0,
+      2.16,
+      "sorti"
+     ],
+     [
+      2.2,
+      2.56,
+      "l'album"
+     ],
+     [
+      2.8,
+      3.2,
+      "Feu,"
+     ],
+     [
+      3.28,
+      3.36,
+      "en"
+     ],
+     [
+      3.4,
+      3.48,
+      "deux"
+     ],
+     [
+      3.52,
+      3.627,
+      "mille"
+     ],
+     [
+      3.68,
+      3.92,
+      "quinze"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Nekfeu ! Un premier album énorme !",
+    "file": "voice_rapfr2/06_r3.mp3",
+    "dur": 2.96,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "Nekfeu"
+     ],
+     [
+      1.067,
+      1.12,
+      "Un"
+     ],
+     [
+      1.24,
+      1.52,
+      "premier"
+     ],
+     [
+      1.72,
+      1.92,
+      "album"
+     ],
+     [
+      2.16,
+      2.72,
+      "énorme"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel rappeur a sorti la saga d'albums Julius ?",
+    "file": "voice_rapfr2/07_q4.mp3",
+    "dur": 4.24,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quel"
+     ],
+     [
+      1.56,
+      1.92,
+      "rappeur"
+     ],
+     [
+      2.0,
+      2.08,
+      "a"
+     ],
+     [
+      2.16,
+      2.4,
+      "sorti"
+     ],
+     [
+      2.44,
+      2.48,
+      "la"
+     ],
+     [
+      2.56,
+      2.8,
+      "saga"
+     ],
+     [
+      2.84,
+      3.28,
+      "d'albums"
+     ],
+     [
+      3.52,
+      4.08,
+      "Julius"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "SCH ! Le rappeur d'Aubagne !",
+    "file": "voice_rapfr2/08_r4.mp3",
+    "dur": 2.4,
+    "words": [
+     [
+      0.0,
+      0.8,
+      "SCH"
+     ],
+     [
+      1.173,
+      1.2,
+      "Le"
+     ],
+     [
+      1.28,
+      1.6,
+      "rappeur"
+     ],
+     [
+      1.64,
+      2.16,
+      "d'Aubagne"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quel duo a sorti Mauvais œil, en l'an deux mille ?",
+    "file": "voice_rapfr2/09_q5.mp3",
+    "dur": 4.96,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      0.96,
+      "question,"
+     ],
+     [
+      1.04,
+      1.12,
+      "la"
+     ],
+     [
+      1.2,
+      1.28,
+      "plus"
+     ],
+     [
+      1.36,
+      1.68,
+      "dure"
+     ],
+     [
+      2.24,
+      2.4,
+      "Quel"
+     ],
+     [
+      2.48,
+      2.72,
+      "duo"
+     ],
+     [
+      2.8,
+      2.96,
+      "a"
+     ],
+     [
+      3.08,
+      3.28,
+      "sorti"
+     ],
+     [
+      3.36,
+      3.68,
+      "Mauvais"
+     ],
+     [
+      3.76,
+      4.08,
+      "œil,"
+     ],
+     [
+      4.12,
+      4.16,
+      "en"
+     ],
+     [
+      4.24,
+      4.32,
+      "l'an"
+     ],
+     [
+      4.4,
+      4.48,
+      "deux"
+     ],
+     [
+      4.56,
+      4.72,
+      "mille"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Lunatic ! Booba et Ali, un album culte !",
+    "file": "voice_rapfr2/10_r5.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "Lunatic"
+     ],
+     [
+      1.04,
+      1.36,
+      "Booba"
+     ],
+     [
+      1.4,
+      1.44,
+      "et"
+     ],
+     [
+      1.52,
+      2.0,
+      "Ali,"
+     ],
+     [
+      2.04,
+      2.08,
+      "un"
+     ],
+     [
+      2.16,
+      2.48,
+      "album"
+     ],
+     [
+      2.64,
+      3.04,
+      "culte"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

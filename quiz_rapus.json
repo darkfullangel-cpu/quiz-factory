@@ -1,0 +1,673 @@
+{
+ "title": "Le rap US, tu maîtrises ? 🇺🇸 Quiz rap américain",
+ "hook": [
+  "LE RAP US ?",
+  "PROUVE-LE !"
+ ],
+ "theme": "rap",
+ "logo_sub": "RAP US",
+ "questions": [
+  {
+   "q": "Quel rappeur s'appelle Marshall Mathers ?",
+   "choices": [
+    "50 Cent",
+    "Eminem",
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "answer": 1,
+   "explain": "Eminem, de Détroit !",
+   "palette": "vice"
+  },
+  {
+   "q": "« Sicko Mode » est un titre de quel rappeur ?",
+   "choices": [
+    "Drake",
+    "Future",
+    "Lil Baby",
+    "Travis Scott"
+   ],
+   "answer": 3,
+   "explain": "Travis Scott, 2018 !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quel rappeur a fondé le label OVO ?",
+   "choices": [
+    "Drake",
+    "Kanye West",
+    "J. Cole",
+    "Jay-Z"
+   ],
+   "answer": 0,
+   "explain": "Drake, de Toronto !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel rappeur a reçu le prix Pulitzer de musique ?",
+   "choices": [
+    "Jay-Z",
+    "Kanye West",
+    "Kendrick",
+    "Nas"
+   ],
+   "answer": 2,
+   "explain": "Kendrick Lamar, en 2018 !",
+   "palette": "sunset"
+  },
+  {
+   "q": "En quelle année 2Pac est-il mort ?",
+   "choices": [
+    "1994",
+    "1997",
+    "1999",
+    "1996"
+   ],
+   "answer": 3,
+   "explain": "En 1996, à 25 ans !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 5,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "Le rap américain, tu maîtrises ? Prouve-le !",
+    "file": "voice_rapus/00_intro.mp3",
+    "dur": 2.56,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.24,
+      0.32,
+      "rap"
+     ],
+     [
+      0.4,
+      1.04,
+      "américain,"
+     ],
+     [
+      1.08,
+      1.12,
+      "tu"
+     ],
+     [
+      1.16,
+      1.6,
+      "maîtrises"
+     ],
+     [
+      1.92,
+      2.4,
+      "Prouve-le"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel rappeur s'appelle Marshall Mathers ?",
+    "file": "voice_rapus/01_q1.mp3",
+    "dur": 3.68,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.8,
+      "une"
+     ],
+     [
+      1.36,
+      1.52,
+      "Quel"
+     ],
+     [
+      1.64,
+      1.92,
+      "rappeur"
+     ],
+     [
+      2.0,
+      2.4,
+      "s'appelle"
+     ],
+     [
+      2.56,
+      2.88,
+      "Marshall"
+     ],
+     [
+      2.96,
+      3.52,
+      "Mathers"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Eminem ! Le rappeur de Détroit !",
+    "file": "voice_rapus/02_r1.mp3",
+    "dur": 2.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Eminem"
+     ],
+     [
+      0.96,
+      1.04,
+      "Le"
+     ],
+     [
+      1.12,
+      1.44,
+      "rappeur"
+     ],
+     [
+      1.48,
+      1.52,
+      "de"
+     ],
+     [
+      1.6,
+      2.0,
+      "Détroit"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Sicko Mode, c'est un titre de quel rappeur ?",
+    "file": "voice_rapus/03_q2.mp3",
+    "dur": 3.68,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "deux"
+     ],
+     [
+      1.2,
+      1.52,
+      "Sicko"
+     ],
+     [
+      1.68,
+      2.08,
+      "Mode,"
+     ],
+     [
+      2.133,
+      2.24,
+      "c'est"
+     ],
+     [
+      2.28,
+      2.32,
+      "un"
+     ],
+     [
+      2.4,
+      2.64,
+      "titre"
+     ],
+     [
+      2.72,
+      2.8,
+      "de"
+     ],
+     [
+      2.88,
+      3.04,
+      "quel"
+     ],
+     [
+      3.16,
+      3.52,
+      "rappeur"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Travis Scott ! Un énorme tube de deux mille dix-huit !",
+    "file": "voice_rapus/04_r2.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Travis"
+     ],
+     [
+      0.48,
+      0.96,
+      "Scott"
+     ],
+     [
+      1.36,
+      1.44,
+      "Un"
+     ],
+     [
+      1.52,
+      2.08,
+      "énorme"
+     ],
+     [
+      2.16,
+      2.4,
+      "tube"
+     ],
+     [
+      2.48,
+      2.64,
+      "de"
+     ],
+     [
+      2.68,
+      2.76,
+      "deux"
+     ],
+     [
+      2.8,
+      2.88,
+      "mille"
+     ],
+     [
+      2.96,
+      3.36,
+      "dix-huit"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quel rappeur a fondé le label OVO ?",
+    "file": "voice_rapus/05_q3.mp3",
+    "dur": 3.76,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.56,
+      "trois"
+     ],
+     [
+      1.2,
+      1.36,
+      "Quel"
+     ],
+     [
+      1.48,
+      1.84,
+      "rappeur"
+     ],
+     [
+      1.92,
+      2.0,
+      "a"
+     ],
+     [
+      2.08,
+      2.32,
+      "fondé"
+     ],
+     [
+      2.36,
+      2.4,
+      "le"
+     ],
+     [
+      2.48,
+      2.8,
+      "label"
+     ],
+     [
+      2.96,
+      3.44,
+      "OVO"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Drake ! Le rappeur de Toronto !",
+    "file": "voice_rapus/06_r3.mp3",
+    "dur": 2.24,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Drake"
+     ],
+     [
+      0.853,
+      0.88,
+      "Le"
+     ],
+     [
+      0.96,
+      1.28,
+      "rappeur"
+     ],
+     [
+      1.32,
+      1.36,
+      "de"
+     ],
+     [
+      1.44,
+      1.92,
+      "Toronto"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel rappeur a reçu le prix Pulitzer de musique ?",
+    "file": "voice_rapus/07_q4.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.48,
+      0.8,
+      "quatre"
+     ],
+     [
+      1.36,
+      1.52,
+      "Quel"
+     ],
+     [
+      1.64,
+      2.0,
+      "rappeur"
+     ],
+     [
+      2.16,
+      2.24,
+      "a"
+     ],
+     [
+      2.32,
+      2.56,
+      "reçu"
+     ],
+     [
+      2.6,
+      2.64,
+      "le"
+     ],
+     [
+      2.72,
+      2.88,
+      "prix"
+     ],
+     [
+      2.96,
+      3.52,
+      "Pulitzer"
+     ],
+     [
+      3.56,
+      3.6,
+      "de"
+     ],
+     [
+      3.68,
+      4.08,
+      "musique"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Kendrick Lamar ! Une première pour un rappeur !",
+    "file": "voice_rapus/08_r4.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Kendrick"
+     ],
+     [
+      0.44,
+      0.96,
+      "Lamar"
+     ],
+     [
+      1.28,
+      1.36,
+      "Une"
+     ],
+     [
+      1.48,
+      1.84,
+      "première"
+     ],
+     [
+      1.92,
+      2.08,
+      "pour"
+     ],
+     [
+      2.12,
+      2.16,
+      "un"
+     ],
+     [
+      2.28,
+      2.64,
+      "rappeur"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année Tupac est-il mort ?",
+    "file": "voice_rapus/09_q5.mp3",
+    "dur": 4.4,
+    "words": [
+     [
+      0,
+      0.4,
+      "Dernière"
+     ],
+     [
+      0.6,
+      1.04,
+      "question,"
+     ],
+     [
+      1.12,
+      1.2,
+      "la"
+     ],
+     [
+      1.28,
+      1.36,
+      "plus"
+     ],
+     [
+      1.44,
+      1.76,
+      "dure"
+     ],
+     [
+      2.4,
+      2.48,
+      "En"
+     ],
+     [
+      2.56,
+      2.64,
+      "quelle"
+     ],
+     [
+      2.72,
+      2.96,
+      "année"
+     ],
+     [
+      3.12,
+      3.52,
+      "Tupac"
+     ],
+     [
+      3.6,
+      3.92,
+      "est-il"
+     ],
+     [
+      4.08,
+      4.24,
+      "mort"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Mille neuf cent quatre-vingt-seize ! À seulement vingt-cinq ans !",
+    "file": "voice_rapus/10_r5.mp3",
+    "dur": 3.6,
+    "words": [
+     [
+      0,
+      0.24,
+      "Mille"
+     ],
+     [
+      0.32,
+      0.48,
+      "neuf"
+     ],
+     [
+      0.56,
+      0.64,
+      "cent"
+     ],
+     [
+      0.8,
+      1.6,
+      "quatre-vingt-seize"
+     ],
+     [
+      2.107,
+      2.16,
+      "À"
+     ],
+     [
+      2.24,
+      2.56,
+      "seulement"
+     ],
+     [
+      2.72,
+      3.12,
+      "vingt-cinq"
+     ],
+     [
+      3.2,
+      3.36,
+      "ans"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
+    "file": "voice_gta6/11_outro.mp3",
+    "dur": 4.32,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.707,
+      1.84,
+      "Dis-le"
+     ],
+     [
+      1.88,
+      1.92,
+      "en"
+     ],
+     [
+      2.0,
+      2.64,
+      "commentaire,"
+     ],
+     [
+      2.72,
+      2.8,
+      "et"
+     ],
+     [
+      2.88,
+      3.28,
+      "abonne-toi"
+     ],
+     [
+      3.32,
+      3.36,
+      "pour"
+     ],
+     [
+      3.44,
+      3.52,
+      "le"
+     ],
+     [
+      3.56,
+      3.76,
+      "prochain"
+     ],
+     [
+      3.92,
+      4.08,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}

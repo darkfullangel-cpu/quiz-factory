@@ -124,7 +124,7 @@ QUIZZES = {
 # --- Lot complémentaire validé le 14/12/2026 : deux quiz rap ---
 QUIZZES["rapfr2"] = {
     "date": "2026-12-25", "theme": "rap", "logo_sub": "RAP FR",
-    "hook": ["TU CONNAIS", "LE RAP FR ?"], "hook2_word": 3,
+    "hook": ["LE RAP FR ?", "ON VÉRIFIE !"], "hook2_word": 3,
     "palettes": ["neon", "gold", "royal", "vice", "sunset"],
     "title": "Tu connais vraiment le rap FR ? 🎤 Quiz rap français",
     "caption": "Tu connais vraiment le rap français ? 🎤🔥 5 questions, 3 secondes. Ton score en commentaire 👇 #rapfr #rapfrancais #quiz #musique #hiphop",
@@ -152,7 +152,7 @@ QUIZZES["rapfr2"] = {
 }
 QUIZZES["rapus"] = {
     "date": "2026-12-27", "theme": "rap", "logo_sub": "RAP US",
-    "hook": ["LE RAP US,", "TU MAÎTRISES ?"], "hook2_word": 4,
+    "hook": ["LE RAP US ?", "PROUVE-LE !"], "hook2_word": 4,
     "palettes": ["vice", "royal", "neon", "sunset", "gold"],
     "title": "Le rap US, tu maîtrises ? 🇺🇸 Quiz rap américain",
     "caption": "Le rap américain, tu maîtrises ? 🇺🇸🎤 5 questions, 3 secondes. Ton score en commentaire 👇 #rapus #hiphop #quiz #musique #eminem",
