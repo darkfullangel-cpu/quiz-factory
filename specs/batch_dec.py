@@ -120,3 +120,61 @@ QUIZZES = {
   ("Quel est le plus grand océan du monde ?",["Atlantique","Indien","Arctique","Pacifique"],3,"Le Pacifique !"),
   ("Qui a peint « La Jeune Fille à la perle » ?",["Rembrandt","Van Gogh","Vermeer","Monet"],2,"Johannes Vermeer, vers 1665 !")]),
 }
+
+# --- Lot complémentaire validé le 14/12/2026 : deux quiz rap ---
+QUIZZES["rapfr2"] = {
+    "date": "2026-12-25", "theme": "rap", "logo_sub": "RAP FR",
+    "hook": ["TU CONNAIS", "LE RAP FR ?"], "hook2_word": 3,
+    "palettes": ["neon", "gold", "royal", "vice", "sunset"],
+    "title": "Tu connais vraiment le rap FR ? 🎤 Quiz rap français",
+    "caption": "Tu connais vraiment le rap français ? 🎤🔥 5 questions, 3 secondes. Ton score en commentaire 👇 #rapfr #rapfrancais #quiz #musique #hiphop",
+    "tags": ["rap fr", "rap francais", "quiz", "musique"],
+    "voice": {
+        "intro": "Tu connais vraiment le rap français ? On vérifie !",
+        "q1": "Question une ! Qui chante Caroline, en mille neuf cent quatre-vingt-onze ?",
+        "r1": "MC Solaar ! Un classique absolu !",
+        "q2": "Question deux ! Quel groupe a sorti Au Dédé ?",
+        "r2": "PNL ! Les frères de Corbeil-Essonnes !",
+        "q3": "Question trois ! Quel rappeur a sorti l'album Feu, en deux mille quinze ?",
+        "r3": "Nekfeu ! Un premier album énorme !",
+        "q4": "Question quatre ! Quel rappeur a sorti la saga d'albums Julius ?",
+        "r4": "SCH ! Le rappeur d'Aubagne !",
+        "q5": "Dernière question, la plus dure ! Quel duo a sorti Mauvais œil, en l'an deux mille ?",
+        "r5": "Lunatic ! Booba et Ali, un album culte !",
+    },
+    "questions": [
+        ["Qui chante « Caroline » (1991) ?", ["MC Solaar", "Doc Gynéco", "Oxmo Puccino", "Akhenaton"], 0, "MC Solaar, un classique !"],
+        ["Quel groupe a sorti « Au DD » ?", ["113", "Sniper", "PNL", "Bigflo & Oli"], 2, "PNL, de Corbeil-Essonnes !"],
+        ["Qui a sorti l'album « Feu » en 2015 ?", ["Lomepal", "Nekfeu", "Vald", "Alpha Wann"], 1, "Nekfeu, premier album !"],
+        ["Qui a sorti la saga d'albums « JVLIVS » ?", ["Ninho", "Gims", "Kaaris", "SCH"], 3, "SCH, le rappeur d'Aubagne !"],
+        ["Quel duo a sorti « Mauvais œil » en 2000 ?", ["NTM", "Bigflo & Oli", "Lunatic", "IAM"], 2, "Lunatic : Booba et Ali !"],
+    ],
+}
+QUIZZES["rapus"] = {
+    "date": "2026-12-27", "theme": "rap", "logo_sub": "RAP US",
+    "hook": ["LE RAP US,", "TU MAÎTRISES ?"], "hook2_word": 4,
+    "palettes": ["vice", "royal", "neon", "sunset", "gold"],
+    "title": "Le rap US, tu maîtrises ? 🇺🇸 Quiz rap américain",
+    "caption": "Le rap américain, tu maîtrises ? 🇺🇸🎤 5 questions, 3 secondes. Ton score en commentaire 👇 #rapus #hiphop #quiz #musique #eminem",
+    "tags": ["rap us", "hip hop", "quiz", "musique"],
+    "voice": {
+        "intro": "Le rap américain, tu maîtrises ? Prouve-le !",
+        "q1": "Question une ! Quel rappeur s'appelle Marshall Mathers ?",
+        "r1": "Eminem ! Le rappeur de Détroit !",
+        "q2": "Question deux ! Sicko Mode, c'est un titre de quel rappeur ?",
+        "r2": "Travis Scott ! Un énorme tube de deux mille dix-huit !",
+        "q3": "Question trois ! Quel rappeur a fondé le label OVO ?",
+        "r3": "Drake ! Le rappeur de Toronto !",
+        "q4": "Question quatre ! Quel rappeur a reçu le prix Pulitzer de musique ?",
+        "r4": "Kendrick Lamar ! Une première pour un rappeur !",
+        "q5": "Dernière question, la plus dure ! En quelle année Tupac est-il mort ?",
+        "r5": "Mille neuf cent quatre-vingt-seize ! À seulement vingt-cinq ans !",
+    },
+    "questions": [
+        ["Quel rappeur s'appelle Marshall Mathers ?", ["50 Cent", "Eminem", "Dr. Dre", "Snoop Dogg"], 1, "Eminem, de Détroit !"],
+        ["« Sicko Mode » est un titre de quel rappeur ?", ["Drake", "Future", "Lil Baby", "Travis Scott"], 3, "Travis Scott, 2018 !"],
+        ["Quel rappeur a fondé le label OVO ?", ["Drake", "Kanye West", "J. Cole", "Jay-Z"], 0, "Drake, de Toronto !"],
+        ["Quel rappeur a reçu le prix Pulitzer de musique ?", ["Jay-Z", "Kanye West", "Kendrick", "Nas"], 2, "Kendrick Lamar, en 2018 !"],
+        ["En quelle année 2Pac est-il mort ?", ["1994", "1997", "1999", "1996"], 3, "En 1996, à 25 ans !"],
+    ],
+}

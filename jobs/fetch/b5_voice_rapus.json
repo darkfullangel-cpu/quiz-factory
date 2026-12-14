@@ -1,0 +1,49 @@
+{
+ "out_dir": "voice_rapus",
+ "files": [
+  {
+   "name": "00_intro.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/i3RZrhBFMa9AjXKh6kH7/a7UaZrNpqNny36j1VKC1/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=pgi3jasW0CqPCDFlvELNML3-4zA="
+  },
+  {
+   "name": "01_q1.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/coL5ScGBQWQvd8pUU0tt/QouWYcYxGPozfzesabVr/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=ls3mrSoektu16QT_rC54KBXy2Lw="
+  },
+  {
+   "name": "02_r1.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/lvAFn07h9sqDx9AU0jUw/BwSaH6lNbr4Zn4kXisan/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=3G1-yvP4rS-aJ-01obtqPctsK7I="
+  },
+  {
+   "name": "03_q2.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/4ZACYME7Ew3yrTstPZHF/uakVr7VX384tqqQD2bKb/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=8_atzKGNVQqo9gli4pIqwY_xfyo="
+  },
+  {
+   "name": "04_r2.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/FceU2Eqhfyh3MHTEdMsc/OcM3LtmdMEEE8HqocqvY/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=FRbRVkKy2xV2LUj9t3eQLbdBw70="
+  },
+  {
+   "name": "05_q3.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/mulcot62fUYamWW92sOf/e8JBiG6tgan7w4wEIAb2/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=DhC2LDXjwekirXCAKNWl96AWacc="
+  },
+  {
+   "name": "06_r3.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/DkYKBlhOc30rly2S2tlt/mcnQLmOnfQXEw0Dfbbpa/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=ssWajZ4fZl7AfTg-QJ8uV37Sh88="
+  },
+  {
+   "name": "07_q4.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/FOTm1j3f2KQUmYEpYe65/LE9jLwUBrnfl6PNxrEax/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=sK-fqe40yLTwHHQw1sDjVUzFtW0="
+  },
+  {
+   "name": "08_r4.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/PH4efADuDqfNIIx7nOV2/rnK68atY3lZC9FMlorcP/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=SVEIiLFXideWskrpzzULtALCd7E="
+  },
+  {
+   "name": "09_q5.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/iyfQyOdY0ahA3afM7GqB/ioruwKSpCt7dJZkDAmxc/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=ngJ9yJUnMnGeuvJNlg2tiB4IzyQ="
+  },
+  {
+   "name": "10_r5.mp3",
+   "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/ToNdAEQJu7erosPiXfaK/uLvhxFQFbRJ5qDn8pAIG/content.mp3?Expires=1797249600&KeyName=assets-cdn-key-1&Signature=2adTyqGmYWPCO_YjsTH8PEmJLTk="
+  }
+ ]
+}
