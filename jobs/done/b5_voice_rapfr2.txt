@@ -1,0 +1,12 @@
+job b5_voice_rapfr2.json — 2026-12-14T09:47:13.623606Z
+OK   00_intro.mp3  63144 octets  audio/mpeg
+OK   01_q1.mp3  84878 octets  audio/mpeg
+OK   02_r1.mp3  69413 octets  audio/mpeg
+OK   03_q2.mp3  70667 octets  audio/mpeg
+OK   04_r2.mp3  63144 octets  audio/mpeg
+OK   05_q3.mp3  86132 octets  audio/mpeg
+OK   06_r3.mp3  65652 octets  audio/mpeg
+OK   07_q4.mp3  86132 octets  audio/mpeg
+OK   08_r4.mp3  56457 octets  audio/mpeg
+OK   09_q5.mp3  97417 octets  audio/mpeg
+OK   10_r5.mp3  70667 octets  audio/mpeg
