@@ -33,7 +33,7 @@ def main():
     a = ap.parse_args()
     here = os.path.dirname(os.path.abspath(__file__))
     quiz = json.load(open(a.quiz, encoding="utf-8"))
-    r = Renderer(W, H, cache=os.path.join(here, "cache"))
+    r = Renderer(W, H, cache=os.path.join(here, "cache_hq" if float(os.environ.get("QF_MESH_FINE", "0.6")) < 1 else "cache"))
     tl = Timeline(quiz, r, compact=True, voiced=not a.no_voice)
     print(f"duree : {tl.duration:.2f} s")
 
@@ -60,7 +60,7 @@ def main():
     # 2) images -> ffmpeg
     tmp = os.path.splitext(a.out)[0] + "_video.mp4"
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-vf", "vflip", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp]
+           "-i", "-", "-vf", "vflip", "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-pix_fmt", "yuv420p", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n0, n1 = int(a.start * FPS), int(end * FPS)
     t0 = time.time()

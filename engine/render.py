@@ -208,9 +208,8 @@ void main(){
   c += vec3(0.05,0.03,0.11) * smoothstep(0.2, 1.0, v_uv.y) * 0.6;
   c *= u_exposure;
   c = aces(c);
-  vec2 d = v_uv - 0.5; c *= 1.0 - dot(d*vec2(1.25,0.85), d*vec2(1.25,0.85))*0.9;
+  vec2 d = v_uv - 0.5; c *= 1.0 - dot(d*vec2(1.25,0.85), d*vec2(1.25,0.85))*0.55;
   c = mix(c, vec3(1.0), u_flash*0.65);
-  c += (hash(v_uv*vec2(1080.0,1920.0) + u_time) - 0.5) * 0.012;
   frag = vec4(pow(c, vec3(1.0/1.05)), 1.0);
 }"""
 
@@ -486,7 +485,7 @@ class Renderer:
         self.hdr.use(0); b0.use(1); b2.use(2)
         cp = self.comp_p
         cp["u_scene"].value = 0; cp["u_b1"].value = 1; cp["u_b2"].value = 2
-        cp["u_time"].value = t; cp["u_flash"].value = F.get("screen_flash", 0.0); cp["u_exposure"].value = F.get("exposure", 1.0)
+        cp["u_flash"].value = F.get("screen_flash", 0.0); cp["u_exposure"].value = F.get("exposure", 1.0)
         self.qv[cp].render(moderngl.TRIANGLE_STRIP)
 
         # interface 3D par-dessus (camera UI fixe)

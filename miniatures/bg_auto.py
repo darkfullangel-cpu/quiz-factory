@@ -5,7 +5,7 @@ from PIL import Image
 from engine.render import Renderer
 from engine.timeline import Timeline
 W, H = 1080, 1920
-r = Renderer(W, H, cache="cache")
+r = Renderer(W, H, cache="cache_hq")
 for k in sys.argv[1:]:
     tl = Timeline(json.load(open(f"quiz_{k}.json", encoding="utf-8")), r, compact=True, voiced=True)
     F = tl.frame(tl.duration - 7.9); F["ui"] = []; F["count"] = 0.0; F["flash"] = 0.0; F["screen_flash"] = 0.0

@@ -57,9 +57,13 @@ def rot_z(p, deg, c=(0, 0, 0)):
 
 
 # ---------- maillage ----------
+import os as _os
+# finesse des maillages : 1.0 = historique ; 0.6 = maillages plus fins (couleurs et bords plus nets)
+MESH_FINE = float(_os.environ.get("QF_MESH_FINE", "0.6"))
 def mesh_from_sdf(fn, lo, hi, step, color_fn, smooth_normals=True):
     """fn(p)->distance ; color_fn(p, n)->(rgb Nx3, emissive N, spec N).
     Retourne un tableau de sommets interleaves (pos3 n3 col3 emi1 spec1) et indices."""
+    step = step * MESH_FINE
     lo = np.asarray(lo, np.float32); hi = np.asarray(hi, np.float32)
     n = np.ceil((hi - lo) / step).astype(int) + 1
     xs = [lo[i] + np.arange(n[i]) * step for i in range(3)]

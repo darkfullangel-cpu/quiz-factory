@@ -6,7 +6,7 @@ from engine.render import Renderer
 from engine.timeline import Timeline
 W, H = 1080, 1920
 q = sys.argv[1]; quiz = json.load(open(q, encoding="utf-8"))
-r = Renderer(W, H, cache="cache"); tl = Timeline(quiz, r, compact=True, voiced=True)
+r = Renderer(W, H, cache="cache_hq"); tl = Timeline(quiz, r, compact=True, voiced=True)
 k = os.path.splitext(os.path.basename(q))[0].replace("quiz_", "")
 for t in map(float, sys.argv[2:]):
     F = tl.frame(t); F["ui"] = []; F["count"] = 0.0; F["flash"] = 0.0; F["screen_flash"] = 0.0
