@@ -225,9 +225,14 @@ class Timeline:
         if self.moves and abs(self.moves[-1][3]) > 0.01:
             self.moves.append((O - 0.05, O + 0.7, self.moves[-1][3], 0.0))
         self.outro_start = O
+        self.wave_t = O + (6.4 if self.q.get("outro_site") else 3.4)
         od = V["outro"]["dur"]
         self.lines.append((O + 0.35, "outro", O + 0.35 + od))
-        self.poses += [(O, "welcome", 0.4), (O + 1.8, "point_cam", 0.35), (O + 3.4, "wave", 0.35)]
+        if self.q.get("outro_site"):
+            self.poses += [(O, "welcome", 0.4), (O + 1.8, "point_cam", 0.35), (O + 3.3, "welcome", 0.35),
+                           (O + 5.6, "point_cam", 0.3), (O + 6.4, "wave", 0.35)]
+        else:
+            self.poses += [(O, "welcome", 0.4), (O + 1.8, "point_cam", 0.35), (O + 3.4, "wave", 0.35)]
         self.cams += [(O, (0.0, 2.3, 5.2), (0, 1.5, 0), 48), (O + 1.6, (0.3, 1.7, 3.2), (0, 1.55, 0), 46),
                       (O + od + 1.4, (-0.2, 1.9, 4.4), (0, 1.5, 0), 47)]
         self.sfx += [(O, "whoosh"), (O + 0.1, "boom"), (O + 1.9, "pop"), (O + 3.4, "pop"), (O + 0.3, "applause")]
@@ -277,6 +282,8 @@ class Timeline:
         r.texture("o1", ui.big_text(o[0], 96, glow=(255, 80, 200), h=240))
         r.texture("o2", ui.title_card(o[1]))
         r.texture("o3", ui.big_text(o[2], 50, fill=(255, 235, 140), glow=(255, 120, 40), h=200))
+        if self.q.get("outro_site"):
+            r.texture("o4", ui.title_card(self.q["outro_site"]))
 
     # ----------------------------------------------------------- utilitaires
     def _block_at(self, t):
@@ -350,7 +357,7 @@ class Timeline:
         p["eye_x"] = -0.35 * p["head_y"]
         p["eye_y"] = 0.35 * p["head_x"] + 10 * p.get("look_up", 0)
         # -- vague de la main (outro)
-        if t > self.outro_start + 3.4:
+        if t > self.wave_t:
             p["R_wz"] += 22 * math.sin(t * 9.0)
             p["R_elbow"] += 10 * math.sin(t * 9.0 + 0.5)
         self._legs(t, p)
@@ -421,7 +428,7 @@ class Timeline:
                 p["root_y"] = 0.06 * math.sin(d / 0.75 * math.pi)
                 fL[2] = 0.05 * max(0, math.sin(d / 0.75 * math.pi * 3)); fR[2] = 0.05 * max(0, -math.sin(d / 0.75 * math.pi * 3))
         # rebond en rythme a la fin
-        if t > self.outro_start + 3.4:
+        if t > self.wave_t:
             p["crouch"] += 0.025 * abs(math.sin(t * 4.5))
         # pied sur le ballon (theme foot)
         if self.theme == "football":
@@ -556,8 +563,16 @@ class Timeline:
         # outro
         O = self.outro_start
         pop(O + 0.25, self.duration + 1, dict(tex="o1", cx=0.5, cy=0.15, w=0.95), "pop")
-        pop(O + 1.85, self.duration + 1, dict(tex="o2", cx=0.5, cy=0.68, w=0.86), "flipx")
-        pop(O + 3.4, self.duration + 1, dict(tex="o3", cx=0.5, cy=0.78, w=0.9, scale=1 + 0.05 * math.sin(t * 7)), "pop")
+        if self.q.get("outro_site"):
+            # « Dis-le en commentaire » puis « viens battre les autres joueurs sur notre site : lien en bio »
+            ts = O + 0.35 + self.q.get("outro_site_t", 2.9)
+            tb = O + 0.35 + self.q.get("outro_sub_t", 6.15)
+            pop(O + 1.85, ts - 0.3, dict(tex="o2", cx=0.5, cy=0.68, w=0.86), "flipx")
+            pop(ts, self.duration + 1, dict(tex="o4", cx=0.5, cy=0.68, w=0.9, scale=1 + 0.03 * math.sin(t * 6)), "flipx")
+            pop(tb, self.duration + 1, dict(tex="o3", cx=0.5, cy=0.785, w=0.9, scale=1 + 0.05 * math.sin(t * 7)), "pop")
+        else:
+            pop(O + 1.85, self.duration + 1, dict(tex="o2", cx=0.5, cy=0.68, w=0.86), "flipx")
+            pop(O + 3.4, self.duration + 1, dict(tex="o3", cx=0.5, cy=0.78, w=0.9, scale=1 + 0.05 * math.sin(t * 7)), "pop")
         pop(self.duration - 1.2, self.duration + 1, dict(tex="logo", cx=0.5, cy=0.29, w=0.5), "pop")
         return E
 

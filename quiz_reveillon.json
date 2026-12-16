@@ -682,9 +682,9 @@
     ]
    },
    "outro": {
-    "text": "Alors, combien sur cinq ? Dis-le en commentaire, et abonne-toi pour le prochain quiz !",
-    "file": "voice_gta6/11_outro.mp3",
-    "dur": 4.32,
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site.mp3",
+    "dur": 7.76,
     "words": [
      [
       0.0,
@@ -698,11 +698,11 @@
      ],
      [
       0.88,
-      0.96,
+      1.04,
       "sur"
      ],
      [
-      1.04,
+      1.08,
       1.28,
       "cinq"
      ],
@@ -718,41 +718,99 @@
      ],
      [
       2.0,
-      2.64,
-      "commentaire,"
+      2.48,
+      "commentaire"
      ],
      [
-      2.72,
-      2.8,
-      "et"
+      2.907,
+      2.96,
+      "Et"
      ],
      [
-      2.88,
+      3.04,
+      3.2,
+      "viens"
+     ],
+     [
       3.28,
-      "abonne-toi"
+      3.52,
+      "battre"
      ],
      [
-      3.32,
-      3.36,
+      3.6,
+      3.68,
+      "les"
+     ],
+     [
+      3.76,
+      3.92,
+      "autres"
+     ],
+     [
+      4.0,
+      4.24,
+      "joueurs"
+     ],
+     [
+      4.32,
+      4.4,
+      "sur"
+     ],
+     [
+      4.48,
+      4.64,
+      "notre"
+     ],
+     [
+      4.72,
+      4.96,
+      "site"
+     ],
+     [
+      5.36,
+      5.44,
+      "lien"
+     ],
+     [
+      5.48,
+      5.52,
+      "en"
+     ],
+     [
+      5.64,
+      5.76,
+      "bio"
+     ],
+     [
+      6.187,
+      6.56,
+      "Abonne-toi"
+     ],
+     [
+      6.64,
+      6.72,
       "pour"
      ],
      [
-      3.44,
-      3.52,
+      6.76,
+      6.8,
       "le"
      ],
      [
-      3.56,
-      3.76,
+      6.88,
+      7.12,
       "prochain"
      ],
      [
-      3.92,
-      4.08,
+      7.2,
+      7.52,
       "quiz"
      ]
     ]
    }
   }
- }
+ },
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.15
 }
