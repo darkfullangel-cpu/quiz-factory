@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Factory : le jeu</title>
+<meta name="claude:search" content="Site de jeu Quiz Factory où les abonnés jouent aux quiz des vidéos avec la voix du présentateur. Défi du jour avec série, jokers 50/50 et +5 secondes, modes mort subite, chrono et marathon, niveaux, badges, duels entre amis, carte de score et vote du prochain thème. Plateau de jeu télévisé néon violet et cyan avec un présentateur 3D.">
+<meta name="theme-color" content="#0d0726">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0726;--bg2:#170c3f;--ink:#f4f0ff;--mute:#b9addf;--cy:#2ee6ff;--mg:#ff3fb4;--gold:#ffd23f;--ok:#3cf08a;--ko:#ff4d5e;--card:#22155c;--line:rgba(46,230,255,.3)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}html{scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:900}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}.hide{display:none!important}
+.cta{background:linear-gradient(180deg,#ffe27a,var(--gold));color:#2a1300;font-weight:900;font-size:17px;padding:14px 24px;border-radius:16px;box-shadow:0 5px 0 #b8860b,0 0 26px rgba(255,210,63,.4);min-height:52px}
+.cta:active{transform:translateY(3px);box-shadow:0 2px 0 #b8860b}.cta:disabled{filter:grayscale(1) brightness(.7);cursor:default}
+.ghost{border:2px solid var(--cy);border-radius:16px;padding:12px 18px;font-weight:800;min-height:48px;box-shadow:0 0 14px rgba(46,230,255,.25)}
+.sec{padding:40px 0}.sec h2{font-size:clamp(26px,4vw,38px);margin-bottom:6px}.sub{color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:rgba(13,7,38,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.logo{font-weight:900;font-size:19px;letter-spacing:.02em;margin-right:auto;text-decoration:none;color:var(--ink);white-space:nowrap}@media(max-width:420px){.logo{font-size:16px}}.logo b{color:var(--gold)}
+.chip{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:5px 12px 5px 6px;font-weight:800;font-size:14px;min-height:44px}
+.chip #navName{max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chip .lv{white-space:nowrap;background:var(--mg);border-radius:999px;padding:2px 8px;font-size:12px}
+.snd{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);display:grid;place-items:center}
+.snd svg{width:22px;height:22px}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top">QUIZ <b>FACTORY</b></a>
+  <button class="snd" id="sndBtn" aria-label="Couper ou remettre le son"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path id="sndWave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+  <button class="chip" id="meBtn"><span class="lv" id="navLv">Niv. 1</span><span id="navName">Joueur</span></button>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(110% 90% at 70% 10%,#3d1aa6 0%,var(--bg) 65%)}
+.hero::after{content:"";position:absolute;left:62%;bottom:-120px;width:760px;height:230px;transform:translateX(-50%);border-radius:50%;border:3px solid var(--cy);box-shadow:0 0 30px var(--cy),inset 0 0 30px var(--mg);opacity:.5}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding-top:26px;padding-bottom:40px;position:relative;z-index:1}
+.hero h1{font-size:clamp(36px,6vw,62px);text-transform:uppercase}.hero h1 span{color:var(--gold);text-shadow:0 0 22px rgba(255,210,63,.5)}
+.hero p{color:var(--mute);font-size:17px;max-width:32em;margin:14px 0 20px}
+.stage{position:relative;justify-self:center;width:100%;max-width:420px;aspect-ratio:4/5;border-radius:30px;overflow:hidden;border:3px solid var(--cy);box-shadow:0 0 0 7px rgba(255,63,180,.22),0 0 46px rgba(46,230,255,.4)}
+.stage video,.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bubble{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(13,7,38,.82);border:2px solid var(--gold);border-radius:18px;padding:10px 14px;font-weight:800;font-size:15px}
+.next{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:22px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:18px;padding:12px 16px}
+.next small{color:var(--mute);display:block;font-size:13px}.next b{font-size:16px}
+.cd{display:flex;gap:6px;margin-left:auto}.cd span{background:var(--card);border-radius:10px;padding:6px 8px;text-align:center;font-weight:900;font-size:20px;line-height:1;min-width:50px}
+.cd span i{display:block;font-style:normal;font-size:11px;font-weight:700;color:var(--mute);margin-top:4px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:14px}.stage{max-width:300px;order:-1}.cd{margin-left:0}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Joue aux quiz des vidéos, <span>bats tout le monde</span></h1>
+    <p>Grégory lit les questions, tu as 10 secondes. Défi du jour, jokers, duels avec tes potes et classement de tous les joueurs.</p>
+    <button class="cta" id="heroPlay">Jouer au défi du jour</button>
+    <div class="next" id="nextBox"></div>
+  </div>
+  <div class="stage"><video id="hostVid" src="img/host_loop.mp4" poster="img/host_poster.webp" muted autoplay loop playsinline aria-label="Le présentateur de Quiz Factory qui salue"></video><div class="bubble" id="hostSay">Salut ! Prêt pour le défi du jour ?</div></div>
+</div></header>
+
+<style>
+.daily{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.dcard{background:linear-gradient(135deg,#4b1fc4,#21105e 70%);border:2px solid var(--gold);border-radius:24px;padding:24px;box-shadow:0 0 30px rgba(255,210,63,.18)}
+.dcard h3{font-size:28px;margin:8px 0}.dcard p{color:#e2d9ff;margin:0 0 18px}
+.pill{display:inline-block;background:var(--mg);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800}
+.streak{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:22px}
+.streak .big{font-size:56px;font-weight:900;color:var(--gold);line-height:1}
+.week{display:flex;gap:6px;margin-top:16px}.week i{flex:1;text-align:center;font-style:normal;font-size:12px;font-weight:800;color:var(--mute)}
+.week i b{display:block;height:34px;border-radius:10px;background:rgba(255,255,255,.08);margin-bottom:4px}.week i.on b{background:var(--gold);box-shadow:0 0 12px rgba(255,210,63,.6)}.week i.td b{outline:2px solid var(--cy)}
+@media(max-width:760px){.daily{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="defi">
+  <h2>Le défi du jour</h2><p class="sub">Les mêmes 5 questions pour tout le monde, une seule tentative. Reviens chaque jour pour garder ta série.</p>
+  <div class="daily">
+    <div class="dcard" id="dailyCard"></div>
+    <div class="streak"><div class="big" id="stkN">0</div><b id="stkTxt">jour de série</b><div class="week" id="stkWeek"></div></div>
+  </div>
+</section>
+
+<style>
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mode{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;transition:transform .15s,border-color .15s}
+.mode:hover{transform:translateY(-3px);border-color:var(--cy)}
+.mode b{display:block;font-size:20px;font-weight:900;margin:10px 0 4px}.mode span{color:var(--mute);font-size:14px}
+.mode .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:20px}
+.mode em{display:block;font-style:normal;margin-top:10px;font-size:13px;font-weight:800;color:var(--gold)}
+@media(max-width:760px){.modes{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="modes" style="padding-top:0">
+  <h2>Modes de jeu</h2><p class="sub">Toutes les questions des vidéos déjà sorties, mélangées.</p>
+  <div class="modes">
+    <button class="mode" data-mode="survie"><div class="ic" style="background:var(--ko)">1</div><b>Mort subite</b><span>Tu continues tant que tu as juste. Une erreur et c'est fini.</span><em id="bSurvie"></em></button>
+    <button class="mode" data-mode="chrono"><div class="ic" style="background:var(--cy);color:#04303a">60</div><b>Chrono 60 s</b><span>Un maximum de bonnes réponses en une minute.</span><em id="bChrono"></em></button>
+    <button class="mode" data-mode="marathon"><div class="ic" style="background:var(--gold);color:#2a1300">10</div><b>Marathon</b><span>10 questions au hasard, avec la voix et les jokers.</span><em id="bMarathon"></em></button>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.q{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:9/14;background:var(--card);text-align:left;padding:0;box-shadow:0 0 0 2px var(--line);transition:transform .15s,box-shadow .15s}
+.q:hover{transform:translateY(-3px);box-shadow:0 0 0 2px var(--cy),0 0 22px rgba(46,230,255,.4)}
+.q img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.q .ph{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-size:30px;text-transform:uppercase;text-align:center;padding:12px;background:radial-gradient(circle at 50% 35%,#5a2fd6,#1a0f45);color:var(--gold)}
+.q .lab{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(8,4,24,.95) 55%)}
+.q .lab b{display:block;font-size:16px;line-height:1.15}.q .lab small{color:var(--mute);font-size:13px}
+.q .tag{position:absolute;top:10px;left:10px;background:var(--mg);font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px}
+.q .sc{position:absolute;top:10px;right:10px;background:rgba(8,4,24,.8);border:2px solid var(--ok);color:var(--ok);font-size:13px;font-weight:800;padding:3px 9px;border-radius:999px}
+.q.lock{cursor:default}.q.lock img{filter:blur(10px) saturate(.4) brightness(.5);transform:scale(1.1)}.q.lock:hover{transform:none}
+.q.lock .tag{background:#544a7a}
+</style>
+<section class="sec wrap" id="themes" style="padding-top:0">
+  <h2>Les quiz des vidéos</h2><p class="sub">Un nouveau quiz se débloque à chaque vidéo, un jour sur deux à 17 h.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.boards{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.tabs button{flex:none;border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--cy);color:#04303a;border-color:var(--cy)}
+.lb{background:var(--card);border-radius:20px;padding:8px;border:2px solid var(--line)}
+.row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px}
+.row:nth-child(odd){background:rgba(255,255,255,.04)}.row.me{background:rgba(255,210,63,.14);outline:2px solid var(--gold)}
+.row .r{font-weight:900;font-size:18px;text-align:center}.row .p{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.row .s{font-weight:900;color:var(--gold)}
+.row:nth-child(1) .r{color:var(--gold)}.row:nth-child(2) .r{color:#d8e2ff}.row:nth-child(3) .r{color:#ff9f5a}
+.note{color:var(--mute);font-size:14px;padding:12px}
+.vote{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px}
+.vote h3{font-size:22px;margin-bottom:14px}
+.vopt{position:relative;display:block;width:100%;text-align:left;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-weight:800;overflow:hidden;min-height:48px}
+.vopt i{position:absolute;inset:0 auto 0 0;background:rgba(46,230,255,.22);z-index:0;transition:width .6s}
+.vopt span{position:relative;z-index:1;display:flex;justify-content:space-between;gap:10px}.vopt.mine{border-color:var(--gold)}
+@media(max-width:860px){.boards{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="classement" style="padding-top:0">
+  <div class="boards">
+    <div><h2>Classement</h2><p class="sub" id="lbSub">Les meilleurs joueurs Quiz Factory.</p>
+      <div class="tabs" role="tablist" id="lbTabs"></div><div class="lb" id="lbList"></div></div>
+    <div><h2>Ton avis compte</h2><p class="sub">Vote pour le thème de la prochaine vidéo.</p><div class="vote" id="voteBox"></div></div>
+  </div>
+</section>
+
+<style>
+.prof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px}
+.lvbig{font-size:34px;font-weight:900;color:var(--gold)}.xpbar{height:14px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,var(--mg),var(--gold));border-radius:9px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.bdg{border-radius:16px;padding:12px;background:rgba(255,255,255,.04);border:2px dashed rgba(185,173,223,.3);text-align:center}
+.bdg .ic{width:46px;height:46px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font-weight:900;background:#3a2f63;color:#8d82b5}
+.bdg b{display:block;font-size:14px}.bdg small{color:var(--mute);font-size:12px;line-height:1.3;display:block}
+.bdg.on{border:2px solid var(--gold);background:rgba(255,210,63,.08)}.bdg.on .ic{background:var(--gold);color:#2a1300;box-shadow:0 0 16px rgba(255,210,63,.5)}
+@media(max-width:760px){.prof{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="profil" style="padding-top:0">
+  <h2>Ta progression</h2><p class="sub">Gagne de l'expérience à chaque partie et débloque les badges.</p>
+  <div class="prof"><div class="card" id="lvCard"></div><div class="card"><div class="badges" id="bdgList"></div></div></div>
+</section>
+
+<style>
+footer{border-top:2px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+footer a,footer button{color:var(--cy);font-weight:700;text-decoration:underline;font-size:14px;padding:0}
+</style>
+<footer><div class="wrap"><div><b style="color:var(--ink)">QUIZ FACTORY</b> · un nouveau quiz en vidéo tous les deux jours</div>
+<div><a href="https://www.tiktok.com/@quizfactory_fr">TikTok</a> · <a href="https://www.instagram.com/quizfactory_fr/">Instagram</a> · <a href="https://www.youtube.com/@quizfactory_fr/shorts">YouTube</a> · <button id="legalBtn">Mentions légales</button></div></div></footer>
+
+<style>
+.ov{position:fixed;inset:0;z-index:20;background:radial-gradient(110% 70% at 50% 0%,#33188a,var(--bg) 70%);overflow-y:auto;padding:max(12px,env(safe-area-inset-top)) 0 30px}
+.ov .wrap{max-width:660px}
+.bar{display:flex;align-items:center;gap:10px}
+.x{background:rgba(255,255,255,.08);border-radius:12px;min-width:44px;min-height:44px;font-size:22px;font-weight:800}
+.prog{flex:1;display:flex;gap:5px}.prog i{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.12)}
+.prog i.ok{background:var(--ok)}.prog i.ko{background:var(--ko)}.prog i.cur{background:var(--cy);box-shadow:0 0 8px var(--cy)}
+.pts{font-weight:900;color:var(--gold);min-width:74px;text-align:right}
+.qhead{display:flex;align-items:center;gap:12px;margin:20px 0 12px}
+.num{font-weight:900;color:var(--cy);font-size:14px;text-transform:uppercase}
+.ring{margin-left:auto;width:62px;height:62px;flex:none;position:relative}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring span{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-size:21px}
+.mini{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.mini img{width:62px;height:62px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid var(--gold);flex:none}
+.mini p{margin:0;background:rgba(255,255,255,.07);border-radius:4px 16px 16px 16px;padding:8px 12px;font-weight:700;font-size:14px;color:#e8e0ff}
+.qt{font-size:clamp(21px,5vw,28px);font-weight:800;line-height:1.22;background:linear-gradient(180deg,#2a1a6e,#1a0f45);border:2px solid var(--cy);box-shadow:0 0 22px rgba(46,230,255,.28);border-radius:20px;padding:20px;margin:0 0 16px;animation:pop .35s ease-out}
+.ans{display:grid;gap:11px}
+.a{display:flex;align-items:center;gap:14px;text-align:left;background:var(--card);border:2px solid rgba(185,173,223,.35);border-radius:16px;padding:11px 14px;min-height:58px;font-size:18px;font-weight:700;transition:transform .1s,background .2s,opacity .3s;animation:pop .35s ease-out backwards}
+.a:nth-child(2){animation-delay:.06s}.a:nth-child(3){animation-delay:.12s}.a:nth-child(4){animation-delay:.18s}
+.a:hover:not(:disabled){border-color:var(--cy);transform:translateX(3px)}
+.a b{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:var(--mg);font-weight:900}
+.a:disabled{cursor:default}.a.gone{opacity:.15;pointer-events:none}
+.a.good{background:#0f5a37;border-color:var(--ok);box-shadow:0 0 22px rgba(60,240,138,.5);animation:glow .6s}.a.good b{background:var(--ok);color:#06301c}
+.a.bad{background:#5a1220;border-color:var(--ko);animation:shake .35s}.a.dim{opacity:.45}
+.jok{display:flex;gap:10px;margin-top:14px}.jok button{flex:1;border:2px solid var(--gold);color:var(--gold);border-radius:14px;padding:10px;font-weight:900;min-height:48px}
+.jok button:disabled{border-color:#4a3f78;color:#6d6399;cursor:default}
+.exp{margin:16px 0 0;padding:14px 16px;border-radius:14px;background:rgba(255,210,63,.1);border-left:4px solid var(--gold);font-weight:600;animation:pop .3s}.exp strong{color:var(--gold)}
+.nx{display:block;width:100%;margin-top:16px}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}}@keyframes glow{50%{transform:scale(1.03)}}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.intro{text-align:center;padding-top:20px;animation:pop .4s}.intro img{width:min(280px,70vw);aspect-ratio:4/5;object-fit:cover;border-radius:26px;border:3px solid var(--cy);box-shadow:0 0 30px rgba(46,230,255,.4)}
+.intro h2{font-size:clamp(28px,7vw,40px);text-transform:uppercase;margin:18px 0 6px}.intro p{color:var(--mute);margin:0 0 20px}
+.duelbox{background:rgba(255,63,180,.12);border:2px solid var(--mg);border-radius:16px;padding:12px 14px;margin:0 0 18px;font-weight:700}
+.end{text-align:center;padding-top:16px;animation:pop .4s}.end h2{font-size:clamp(28px,7vw,42px);text-transform:uppercase}
+.score{font-size:clamp(70px,20vw,112px);font-weight:900;color:var(--gold);line-height:1;text-shadow:0 0 30px rgba(255,210,63,.6);margin:12px 0 4px}
+.end p{color:var(--mute);margin:6px 0}.gains{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0}
+.gains span{background:rgba(255,255,255,.08);border-radius:999px;padding:6px 12px;font-weight:800;font-size:14px}.gains span.y{background:var(--gold);color:#2a1300}
+.btns{display:grid;gap:11px;margin-top:20px}.btns2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}.conf i{position:absolute;top:-20px;width:10px;height:16px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;background:var(--gold);color:#2a1300;font-weight:800;padding:12px 18px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.4);max-width:90vw}
+.form label{display:block;font-weight:800;margin:14px 0 6px}.form input{width:100%;font-size:18px;padding:14px;border-radius:14px;border:2px solid var(--cy);background:var(--bg2)}
+.form small{color:var(--mute);display:block;margin-top:6px}.err{color:var(--ko);font-weight:700;min-height:1.5em;margin-top:6px}
+.legal h3{font-size:20px;margin:22px 0 6px;color:var(--gold)}.legal p{color:#ddd5f7;margin:6px 0}
+.cardimg{width:min(320px,80vw);border-radius:18px;border:2px solid var(--cy);display:block;margin:12px auto}
+</style>
+<section class="ov hide" id="ov" aria-live="polite"><div class="wrap"><div id="ovIn"></div></div></section>
+<div class="conf" id="conf"></div>
+
+<script src="config.js"></script>
+<script>
+{
+const C=window.QF_CONFIG||{};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dec=b=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b),c=>c.charCodeAt(0))));
+const L='ABCD',T=10;
+const pad=n=>String(n).padStart(2,'0');
+
+/* ---------- stockage local ---------- */
+const KEY='qf_v2';
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+S={pid:S.pid||Math.random().toString(36).slice(2,12)+Date.now().toString(36),name:S.name||'',xp:S.xp||0,best:S.best||{},daily:S.daily||{},badges:S.badges||[],stats:S.stats||{games:0},snd:S.snd!==false,vote:S.vote||{}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+save();
+
+/* ---------- dates (heure de Paris) ---------- */
+const parisDay=(d=new Date())=>{const p=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);return p};
+const dayShift=(ds,n)=>{const d=new Date(ds+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const weekId=ds=>{const d=new Date(ds+'T12:00:00Z');const k=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-k+3);const y=d.getUTCFullYear();const w1=new Date(Date.UTC(y,0,4));return y+'-S'+pad(1+Math.round(((d-w1)/864e5-3+((w1.getUTCDay()+6)%7))/7))};
+let NPM=0;const nextParisMidnight=()=>{const now=Date.now();if(NPM>now)return NPM;let t=now;const d0=parisDay();for(let i=0;i<26*60;i++){t+=60000;if(parisDay(new Date(t))!==d0)return NPM=t}return now+864e5};
+const fmtD=d=>new Date(d).toLocaleDateString('fr-FR',{day:'numeric',month:'long',timeZone:'Europe/Paris'});
+
+/* ---------- niveaux et badges ---------- */
+const LV=[[0,'Apprenti'],[150,'Curieux'],[400,'Malin'],[900,'Expert'],[1800,'Cerveau'],[3200,'Génie'],[5500,'Légende']];
+const lvOf=xp=>{let i=0;while(i+1<LV.length&&xp>=LV[i+1][0])i++;return{i,name:LV[i][1],from:LV[i][0],to:LV[i+1]?LV[i+1][0]:null}};
+const BADGES=[
+ ['first','Premier quiz','Termine ta première partie','1'],
+ ['perfect','Sans-faute','Fais 5/5 sur un quiz','5'],
+ ['flash','Éclair','Bonne réponse en moins de 2 s','⚡'],
+ ['s3','Régulier','3 jours de série au défi du jour','3'],
+ ['s7','Inarrêtable','7 jours de série','7'],
+ ['surv10','Survivant','10 bonnes réponses en mort subite','10'],
+ ['chrono15','Rapide','15 bonnes réponses en chrono','15'],
+ ['marathon','Marathonien','Termine un marathon','M'],
+ ['duel','Duelliste','Joue un duel lancé par un ami','VS'],
+ ['rap','Fan de rap','Termine les 3 quiz rap','R'],
+ ['collec','Collectionneur','Termine tous les quiz sortis','★'],
+ ['nojoker','Sans filet','5/5 sans utiliser de joker','!']];
+
+/* ---------- son ---------- */
+const sfx={};['ding','boom','tick','whoosh','sparkle','applause','pop','drumroll'].forEach(k=>{sfx[k]=new Audio('a/sfx/'+k+'.mp3');sfx[k].preload='auto'});
+let voice=null;
+function play(a,vol=1){if(!S.snd||!a)return Promise.resolve();try{a.currentTime=0;a.volume=vol;const p=a.play();return p?p.catch(()=>{}):Promise.resolve()}catch(e){return Promise.resolve()}}
+function say(src){stopVoice();if(!S.snd||!src)return null;voice=new Audio(src);play(voice);return voice}
+function stopVoice(){if(voice){try{voice.pause()}catch(e){}voice=null}}
+function buzz(){if(!S.snd)return;try{const ac=buzz.ac=buzz.ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type='sawtooth';o.frequency.setValueAtTime(190,ac.currentTime);o.frequency.linearRampToValueAtTime(110,ac.currentTime+.4);g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.45);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.45)}catch(e){}}
+function sndUI(){$('#sndWave').style.opacity=S.snd?1:.15;$('#sndBtn').setAttribute('aria-pressed',S.snd)}
+
+/* ---------- serveur des classements (Firebase si configuré, sinon local) ---------- */
+const API={online:false,
+ async init(){if(!C.firebase)return;try{
+   const v='13.5.1';
+   const app=await import(`https://www.gstatic.com/firebasejs/${v}/firebase-app.js`);
+   const fs=await import(`https://www.gstatic.com/firebasejs/${v}/firebase-firestore.js`);
+   this.fs=fs;this.db=fs.getFirestore(app.initializeApp(C.firebase));this.online=true}catch(e){console.warn('Firebase indisponible',e)}},
+ async submit(board,pts,extra={}){if(!this.online||!S.name)return;const{doc,getDoc,setDoc,serverTimestamp}=this.fs;
+   const ref=doc(this.db,'boards',board,'entries',S.pid);
+   try{const s=await getDoc(ref);if(s.exists()&&(s.data().pts||0)>=pts)return;await setDoc(ref,{name:S.name,pts,ts:serverTimestamp(),...extra})}catch(e){console.warn(e)}},
+ async add(board,pts){if(!this.online||!S.name)return;const{doc,setDoc,increment,serverTimestamp}=this.fs;
+   try{await setDoc(doc(this.db,'boards',board,'entries',S.pid),{name:S.name,pts:increment(pts),ts:serverTimestamp()},{merge:true})}catch(e){console.warn(e)}},
+ async top(board,n=20){if(!this.online)return null;const{collection,query,orderBy,limit,getDocs}=this.fs;
+   try{const q=await getDocs(query(collection(this.db,'boards',board,'entries'),orderBy('pts','desc'),limit(n)));return q.docs.map(d=>({id:d.id,...d.data()}))}catch(e){console.warn(e);return null}},
+ async vote(poll,choice){if(!this.online)return;const{doc,setDoc}=this.fs;try{await setDoc(doc(this.db,'polls',poll,'ballots',S.pid),{c:choice})}catch(e){console.warn(e)}},
+ async results(poll){if(!this.online)return null;const{collection,getDocs,query,limit}=this.fs;try{const q=await getDocs(query(collection(this.db,'polls',poll,'ballots'),limit(5000)));const r={};q.docs.forEach(d=>{const c=d.data().c;r[c]=(r[c]||0)+1});return r}catch(e){return null}}};
+
+/* ---------- données ---------- */
+let Q=[];
+const open=()=>Q.filter(q=>new Date(q.d)<=Date.now());
+const pool=()=>open().flatMap(q=>q.qs.map((x,i)=>({...x,id:q.k+':'+i})));
+const byId=id=>{const[k,i]=id.split(':');const q=Q.find(x=>x.k===k);return q&&q.qs[+i]?{...q.qs[+i],id}:null};
+function rng(seed){let h=1779033703^seed.length;for(let i=0;i<seed.length;i++){h=Math.imul(h^seed.charCodeAt(i),3432918353);h=h<<13|h>>>19}return()=>{h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}}
+const shuffle=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function dailySet(ds){const r=rng('qf-'+ds);const p=Q.filter(q=>new Date(q.d)<=new Date(ds+'T00:00:00+01:00')).flatMap(q=>q.qs.map((x,i)=>q.k+':'+i));return shuffle(p,r).slice(0,5)}
+
+/* ---------- accueil ---------- */
+function streak(){let n=0,d=parisDay();if(!S.daily[d])d=dayShift(d,-1);while(S.daily[d]){n++;d=dayShift(d,-1)}return n}
+function renderHome(){
+ const now=Date.now(),op=open(),lock=Q.filter(q=>new Date(q.d)>now);
+ const newest=op.length?op[op.length-1].k:null;
+ $('#grid').innerHTML=[...op].reverse().concat(lock).map(q=>{const lk=new Date(q.d)>now,b=S.best['quiz-'+q.k];
+  return `<button class="q${lk?' lock':''}" data-k="${esc(q.k)}"${lk?' aria-disabled="true"':''}>${q.img?`<img src="${esc(q.img)}" alt="" loading="lazy">`:`<div class="ph">${esc(q.n)}</div>`}
+  ${lk?`<span class="tag">Le ${fmtD(q.d)}</span>`:q.k===newest?'<span class="tag">Nouveau</span>':''}${b?`<span class="sc">${b.ok}/${b.n}</span>`:''}
+  <span class="lab"><b>${lk?'???':esc(q.n)}</b><small>${lk?'Bientôt':q.qs.length+' questions'}</small></span></button>`}).join('');
+ // prochain quiz
+ const nx=lock[0];
+ $('#nextBox').innerHTML=nx?`<div><small>Prochain quiz</small><b>${esc(nx.n)}</b></div><div class="cd" id="cd"></div>`:'<div><small>Prochain quiz</small><b>Bientôt annoncé sur TikTok</b></div>';
+ // défi du jour
+ const ds=parisDay(),dd=S.daily[ds];
+ $('#dailyCard').innerHTML=dd?`<span class="pill">Fait aujourd'hui</span><h3>${dd.ok}/5 · ${dd.pts} pts</h3><p>Nouveau défi dans <b id="dcd"></b>. Défie un pote sur les mêmes questions en attendant !</p><button class="cta" id="dailyDuel">Défier un ami</button>`
+  :`<span class="pill">${new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Paris'})}</span><h3>5 questions, 1 seule chance</h3><p>Questions tirées au hasard dans tous les quiz sortis. Même défi pour tous les joueurs.</p><button class="cta" id="dailyGo">Relever le défi</button>`;
+ $('#heroPlay').textContent=dd?'Jouer à un quiz':'Jouer au défi du jour';
+ const sk=streak();$('#stkN').textContent=sk;$('#stkTxt').textContent=sk>1?'jours de série':'jour de série';
+ const days=['L','M','M','J','V','S','D'],wd=(new Date(ds+'T12:00:00Z').getUTCDay()+6)%7;
+ $('#stkWeek').innerHTML=days.map((l,i)=>{const d=dayShift(ds,i-wd);return `<i class="${S.daily[d]?'on':''}${d===ds?' td':''}"><b></b>${l}</i>`}).join('');
+ $('#hostSay').textContent=dd?(sk>1?`${sk} jours de série, bravo ! Rendez-vous demain.`:'Défi fait ! Reviens demain pour lancer ta série.'):(sk?`Ta série de ${sk} jour${sk>1?'s':''} t'attend !`:'Salut ! Prêt pour le défi du jour ?');
+ // modes
+ $('#bSurvie').textContent=S.best.survie?`Record : ${S.best.survie.ok} bonnes réponses`:'';
+ $('#bChrono').textContent=S.best.chrono?`Record : ${S.best.chrono.ok} bonnes réponses`:'';
+ $('#bMarathon').textContent=S.best.marathon?`Record : ${S.best.marathon.pts} pts`:'';
+ renderMe();tick();
+}
+function tick(){
+ const nx=Q.find(q=>new Date(q.d)>Date.now()),cd=$('#cd');
+ if(nx&&cd){let s=Math.max(0,(new Date(nx.d)-Date.now())/1000|0);const D=s/86400|0;s%=86400;const H=s/3600|0;s%=3600;const M=s/60|0;s%=60;
+  cd.innerHTML=[[D,'jours'],[H,'heures'],[M,'min'],[s,'s']].map(([v,l])=>`<span>${pad(v)}<i>${l}</i></span>`).join('');
+  if(new Date(nx.d)<=Date.now())renderHome()}
+ const dcd=$('#dcd');if(dcd){let s=Math.max(0,(nextParisMidnight()-Date.now())/1000|0);dcd.textContent=`${s/3600|0} h ${pad((s%3600)/60|0)} min`}
+}
+function renderMe(){
+ const l=lvOf(S.xp);$('#navLv').textContent='Niv. '+(l.i+1);$('#navName').textContent=S.name||'Pseudo';
+ const pct=l.to?Math.round((S.xp-l.from)/(l.to-l.from)*100):100;
+ $('#lvCard').innerHTML=`<small style="color:var(--mute);font-weight:700">Niveau ${l.i+1}</small><div class="lvbig">${l.name}</div><div class="xpbar"><i style="width:${pct}%"></i></div>
+  <small style="color:var(--mute)">${S.xp} XP${l.to?` · encore ${l.to-S.xp} XP pour ${LV[l.i+1][1]}`:' · niveau maximum'}</small>
+  <p style="margin:16px 0 0"><b>${esc(S.name||'Sans pseudo')}</b> · ${S.stats.games} partie${S.stats.games>1?'s':''}</p><button class="ghost" id="editName" style="margin-top:12px">${S.name?'Changer de pseudo':'Choisir un pseudo'}</button>`;
+ $('#bdgList').innerHTML=BADGES.map(([id,n,d,ic])=>`<div class="bdg${S.badges.includes(id)?' on':''}"><div class="ic">${esc(ic)}</div><b>${esc(n)}</b><small>${esc(d)}</small></div>`).join('');
+}
+
+/* ---------- classements ---------- */
+let lbTab='daily-'+parisDay();
+function lbTabs(){const ds=parisDay();const t=[['daily-'+ds,'Défi du jour'],['week-'+weekId(ds),'Semaine'],['xp','Général'],['survie','Mort subite'],['chrono','Chrono']].concat(open().slice().reverse().map(q=>['quiz-'+q.k,q.n]));
+ $('#lbTabs').innerHTML=t.map(([id,n])=>`<button role="tab" data-b="${esc(id)}" aria-selected="${id===lbTab}">${esc(n)}</button>`).join('')}
+async function renderLB(){
+ lbTabs();const box=$('#lbList');
+ const mine=S.best[lbTab.startsWith('daily-')?'daily':lbTab.startsWith('week-')?'week':lbTab];
+ if(!API.online){
+  const myPts=lbTab==='xp'?S.xp:lbTab.startsWith('daily-')?(S.daily[parisDay()]||{}).pts:lbTab.startsWith('week-')?weekPts():(S.best[lbTab]||{}).pts;
+  box.innerHTML=(myPts?`<div class="row me"><span class="r">?</span><span class="p">${esc(S.name||'Toi')}</span><span class="s">${myPts} ${lbTab==='xp'?'XP':'pts'}</span></div>`:'')+
+   `<p class="note">Le classement entre tous les joueurs s'activera à la mise en ligne du site. Pour l'instant, seul ton score est enregistré, sur cet appareil.</p>`;return}
+ box.innerHTML='<p class="note">Chargement…</p>';
+ const rows=await API.top(lbTab,20);
+ if(!rows){box.innerHTML='<p class="note">Classement indisponible pour le moment.</p>';return}
+ if(!rows.length){box.innerHTML='<p class="note">Personne pour l\'instant. Joue et prends la première place !</p>';return}
+ box.innerHTML=(rows.length<3?'<p class="note">Le classement démarre : joue maintenant pour prendre une place sur le podium !</p>':'')+rows.map((r,i)=>`<div class="row${r.id===S.pid?' me':''}"><span class="r">${i+1}</span><span class="p">${esc(r.name||'?')}</span><span class="s">${esc(r.pts|0)} ${lbTab==='xp'?'XP':'pts'}</span></div>`).join('');
+}
+const weekPts=()=>{const ds=parisDay(),w=weekId(ds);return Object.entries(S.daily).filter(([d])=>weekId(d)===w).reduce((s,[,v])=>s+v.pts,0)};
+
+/* ---------- vote ---------- */
+async function renderVote(){
+ const P=C.poll;if(!P){$('#voteBox').innerHTML='<p class="note">Pas de vote en cours.</p>';return}
+ const my=S.vote[P.id];let res=my!=null?await API.results(P.id):null;
+ const tot=res?Object.values(res).reduce((a,b)=>a+b,0):0;
+ $('#voteBox').innerHTML=`<h3>${esc(P.question)}</h3>`+P.choices.map((c,i)=>{const n=res?res[i]||0:0,pc=tot?Math.round(n/tot*100):0;
+  return `<button class="vopt${my===i?' mine':''}" data-v="${i}" ${my!=null?'disabled':''}><i style="width:${res?pc:0}%"></i><span>${esc(c)}${my===i?' · ton vote':''}<em style="font-style:normal">${res?pc+' %':''}</em></span></button>`}).join('')+
+  (my!=null?`<p class="note" style="padding:4px 0 0">${res?tot+' vote'+(tot>1?'s':''):'Vote enregistré ! Les résultats de tous les joueurs s\'afficheront à la mise en ligne.'}</p>`:'');
+}
+
+/* ---------- pseudo ---------- */
+const BAN=['connard','connasse','salope','pute','encul','nique','fdp','batard','bâtard','pd','pédé','merde','bite','couille','nazi','hitler','negr','nègre','bougnoul','tapette','enfoir','abruti','debile','débile','admin','quizfactory'];
+function badName(n){const s=n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'').replace(/0/g,'o').replace(/1/g,'i').replace(/3/g,'e').replace(/4/g,'a').replace(/5/g,'s');return BAN.some(b=>s.includes(b.normalize('NFD').replace(/[̀-ͯ]/g,'')))}
+function askName(then){
+ ovOpen(`<div class="bar"><button class="x" data-close aria-label="Fermer">×</button></div>
+  <form class="form" id="nameForm"><h2 style="margin-top:20px;font-size:30px">Ton pseudo</h2><p class="sub" style="margin-top:8px">Il apparaîtra dans le classement. Pas ton vrai nom : un pseudo, c'est mieux.</p>
+  <label for="nm">Pseudo</label><input id="nm" maxlength="16" autocomplete="off" value="${esc(S.name)}" placeholder="ex. QuizMaster27"><small>3 à 16 caractères : lettres, chiffres, _ et -. Les pseudos insultants sont refusés.</small><div class="err" id="nmErr"></div>
+  <button class="cta" style="width:100%;margin-top:10px">Valider</button></form>`);
+ const f=$('#nameForm');setTimeout(()=>$('#nm').focus(),50);
+ f.onsubmit=e=>{e.preventDefault();const v=$('#nm').value.trim();
+  if(!/^[\p{L}0-9_-]{3,16}$/u.test(v)){$('#nmErr').textContent='3 à 16 caractères, sans espace ni symbole.';return}
+  if(badName(v)){$('#nmErr').textContent='Ce pseudo n\'est pas accepté. Choisis-en un autre.';return}
+  S.name=v;save();renderMe();if(pending){pending.forEach(f=>f());pending=null;toast('Pseudo enregistré, ton score est dans le classement !')}ovClose();then&&then()};
+}
+
+/* ---------- surcouche ---------- */
+function ovOpen(h){$('#ovIn').innerHTML=h;$('#ov').classList.remove('hide');$('#ov').scrollTop=0;document.body.style.overflow='hidden'}
+function ovClose(){clearInterval(run&&run.timer);stopVoice();run=null;$('#ov').classList.add('hide');document.body.style.overflow='';renderHome();renderLB()}
+
+/* ---------- partie ---------- */
+let run=null,pending=null;
+const MODES={
+ quiz:{t:'Quiz',voice:true,jok:true},daily:{t:'Défi du jour',voice:true,jok:true},marathon:{t:'Marathon',voice:true,jok:true},
+ survie:{t:'Mort subite',voice:false,jok:false},chrono:{t:'Chrono 60 s',voice:false,jok:false},duel:{t:'Duel',voice:true,jok:true}};
+function prepare(mode,opt={}){
+ let ids,name=MODES[mode].t,key=mode,intro=null;
+ if(mode==='quiz'){const q=Q.find(x=>x.k===opt.k);ids=q.qs.map((_,i)=>q.k+':'+i);name=q.n;key='quiz-'+q.k;intro=q.intro}
+ else if(mode==='daily'){ids=dailySet(parisDay());key='daily'}
+ else if(mode==='marathon')ids=shuffle(pool().map(x=>x.id)).slice(0,10);
+ else if(mode==='survie'||mode==='chrono')ids=shuffle(pool().map(x=>x.id));
+ else if(mode==='duel'){ids=opt.ids;key='duel'}
+ const qs=ids.map(byId).filter(Boolean);
+ if(!qs.length){toast('Aucune question disponible pour le moment.');return}
+ const sub={quiz:`${qs.length} questions · 10 s par question`,daily:'5 questions · une seule tentative aujourd\'hui',marathon:'10 questions au hasard',survie:'Jusqu\'à la première erreur',chrono:'60 secondes, réponds au maximum',duel:`${qs.length} questions · bats le score de ${esc(opt.from||'ton ami')}`}[mode];
+ ovOpen(`<div class="bar"><button class="x" data-close aria-label="Quitter">×</button></div><div class="intro"><img src="img/host_point.webp" alt="Le présentateur qui pointe vers toi">
+  <h2>${esc(name)}</h2><p>${sub}</p>${mode==='duel'?`<div class="duelbox">${esc(opt.from||'Ton ami')} a fait ${opt.ok|0}/${qs.length} (${opt.pts|0} pts). À toi !</div>`:''}
+  ${MODES[mode].jok?'<p style="font-size:14px">Jokers : un 50/50 et un +5 secondes par partie.</p>':''}<button class="cta" id="go" style="min-width:220px">C'est parti !</button></div>`);
+ $('#go').onclick=()=>{play(sfx.whoosh,.6);if(intro&&MODES[mode].voice)say(intro);
+  run={mode,key,name,qs,i:0,pts:0,ok:0,res:[],j50:MODES[mode].jok,j5:MODES[mode].jok,usedJ:false,flash:false,opt,end:mode==='chrono'?performance.now()+60000:0};
+  setTimeout(ask,intro&&S.snd&&MODES[mode].voice?2300:150)};
+}
+function ask(){
+ const r=run;if(!r)return;const q=r.qs[r.i];if(!q){finish();return}
+ const total=r.mode==='survie'?'∞':r.mode==='chrono'?'':r.qs.length;
+ const lines=['À toi de jouer !','Réfléchis bien…','Celle-là est piégeuse !','Tu la connais, celle-là ?','Allez, concentration !'];
+ $('#ovIn').innerHTML=`<div class="bar"><button class="x" data-close aria-label="Quitter">×</button><div class="prog">${r.mode==='survie'||r.mode==='chrono'?`<b style="color:var(--mute);font-size:14px">${r.ok} bonne${r.ok>1?'s':''} réponse${r.ok>1?'s':''}</b>`:r.qs.map((_,j)=>`<i class="${j<r.i?(r.res[j]?'ok':'ko'):j===r.i?'cur':''}"></i>`).join('')}</div><div class="pts">${r.pts} pts</div></div>
+  <div class="qhead"><span class="num">${r.mode==='chrono'?'Chrono':`Question ${r.i+1}${total?' / '+total:''}`}</span><div class="ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="4"/><circle id="arc" cx="20" cy="20" r="17" fill="none" stroke="var(--cy)" stroke-width="4" stroke-linecap="round" stroke-dasharray="106.8"/></svg><span id="sec">${r.mode==='chrono'?60:T}</span></div></div>
+  ${MODES[r.mode].voice?`<div class="mini"><img src="img/host.webp" alt=""><p>${lines[r.i%lines.length]}</p></div>`:''}
+  <h3 class="qt">${esc(q.q)}</h3><div class="ans">${q.c.map((c,j)=>`<button class="a" data-j="${j}"><b>${L[j]}</b><span>${esc(c)}</span></button>`).join('')}</div>
+  ${MODES[r.mode].jok?`<div class="jok"><button id="j50" ${r.j50?'':'disabled'}>50/50</button><button id="j5" ${r.j5?'':'disabled'}>+5 secondes</button></div>`:''}<div id="after"></div>`;
+ r.done=false;
+ if(MODES[r.mode].voice&&q.vq){const v=say(q.vq);if(v){r.vt=setTimeout(()=>startTimer(),4500);v.onended=()=>{clearTimeout(r.vt);startTimer()};v.onerror=()=>{clearTimeout(r.vt);startTimer()};r.waiting=true;$('#sec').textContent=T;}else startTimer()}
+ else startTimer();
+}
+function startTimer(){
+ const r=run;if(!r||r.done||r.started===r.i)return;r.started=r.i;r.waiting=false;
+ r.t0=performance.now();r.lim=T;let last=99;
+ clearInterval(r.timer);
+ r.timer=setInterval(()=>{if(!run||r.done)return;
+  let left,full;
+  if(r.mode==='chrono'){left=Math.max(0,(r.end-performance.now())/1000);full=60}else{left=Math.max(0,r.lim-(performance.now()-r.t0)/1000);full=r.lim}
+  const arc=$('#arc');if(!arc)return;arc.setAttribute('stroke-dashoffset',106.8*(1-left/full));arc.setAttribute('stroke',left<3?'var(--ko)':left<6&&r.mode!=='chrono'?'var(--gold)':'var(--cy)');
+  const s=Math.ceil(left);$('#sec').textContent=s;if(s<last&&s<=3&&s>0)play(sfx.tick,.5);last=s;
+  if(left<=0){if(r.mode==='chrono'){r.done=true;clearInterval(r.timer);finish()}else answer(-1)}},100);
+}
+function answer(j){
+ const r=run;if(!r||r.done)return;
+ const wasW=r.waiting;if(r.waiting){startTimer()}
+ r.done=true;clearInterval(r.timer);clearTimeout(r.vt);stopVoice();
+ const q=r.qs[r.i],good=j===q.a,el=(performance.now()-(r.t0||performance.now()))/1000;
+ if(r.mode==='chrono'){
+  if(good){r.ok++;r.pts+=100;play(sfx.pop,.7)}else buzz();
+  $$('.a').forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('good');else if(k===j)b.classList.add('bad')});
+  r.res.push(good);setTimeout(()=>{if(!run)return;r.i++;r.done=false;if(r.i>=r.qs.length)r.i=0;askChrono()},good?350:800);return}
+ const left=Math.max(0,r.lim-el);
+ $$('.a').forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('good');else if(k===j)b.classList.add('bad');else b.classList.add('dim')});
+ let gain=0;if(good){gain=100+Math.round(left*10);r.ok++;if(el<2&&!wasW)r.flash=true;play(sfx.ding,.6)}else{buzz()}
+ r.pts+=gain;r.res.push(good);
+ $('.pts').textContent=r.pts+' pts';
+ const jk=$('.jok');if(jk)jk.remove();
+ const head=j<0?'Temps écoulé !':good?`Bravo ! +${gain} pts`:'Raté !';
+ const last=r.mode==='survie'?!good:r.i+1>=r.qs.length;
+ $('#after').innerHTML=`<p class="exp"><strong>${head}</strong> ${esc(q.e)}</p><button class="cta nx" id="nx">${last?'Voir mon score':'Question suivante'}</button>`;
+ if(MODES[r.mode].voice&&q.vr)setTimeout(()=>{if(run===r&&r.done)say(q.vr)},450);
+ if(r.mode==='survie'&&good&&r.i+1>=r.qs.length){r.qs=r.qs.concat(shuffle(pool()))}
+}
+function askChrono(){ask()}
+function finish(){
+ const r=run;clearInterval(r.timer);stopVoice();
+ const n=r.mode==='survie'||r.mode==='chrono'?r.ok:r.qs.length;
+ const ds=parisDay();
+ // XP
+ let xp=Math.round(r.pts/10)+(r.mode==='daily'?30:10);
+ const prevLv=lvOf(S.xp).i;S.xp+=xp;S.stats.games=(S.stats.games||0)+1;
+ // records
+ const bk=r.key;let rec=false;
+ const cur={ok:r.ok,n:r.mode==='survie'||r.mode==='chrono'?r.ok:r.qs.length,pts:r.pts};
+ if(bk!=='duel'){if(!S.best[bk]||cur.pts>S.best[bk].pts){rec=!!S.best[bk];S.best[bk]=cur}}
+ if(r.mode==='daily')S.daily[ds]={ok:r.ok,pts:r.pts};
+ // badges
+ const got=[];const give=b=>{if(!S.badges.includes(b)){S.badges.push(b);got.push(b)}};
+ give('first');
+ if((r.mode==='quiz'||r.mode==='daily'||r.mode==='duel')&&r.ok===r.qs.length){give('perfect');if(!r.usedJ)give('nojoker')}
+ if(r.flash)give('flash');const sk=streak();if(sk>=3)give('s3');if(sk>=7)give('s7');
+ if(r.mode==='survie'&&r.ok>=10)give('surv10');if(r.mode==='chrono'&&r.ok>=15)give('chrono15');if(r.mode==='marathon')give('marathon');if(r.mode==='duel')give('duel');
+ if(['rap','rapfr2','rapus'].every(k=>S.best['quiz-'+k]))give('rap');
+ if(open().length&&open().every(q=>S.best['quiz-'+q.k]))give('collec');
+ save();
+ // envoi des scores
+ const subs=[];
+ if(r.mode==='daily'){subs.push(()=>API.submit('daily-'+ds,r.pts,{ok:r.ok}),()=>API.add('week-'+weekId(ds),r.pts))}
+ else if(r.mode==='quiz')subs.push(()=>API.submit(r.key,r.pts,{ok:r.ok}));
+ else if(r.mode==='survie'||r.mode==='chrono')subs.push(()=>API.submit(r.mode,r.pts,{ok:r.ok}));
+ subs.push(()=>API.add('xp',xp));
+ if(S.name)subs.forEach(f=>f());else pending=subs;
+ const lvNow=lvOf(S.xp);
+ const ratio=r.mode==='survie'?Math.min(1,r.ok/10):r.mode==='chrono'?Math.min(1,r.ok/15):r.ok/r.qs.length;
+ const msg=ratio>=1?'Incroyable !':ratio>=.6?'Bien joué !':ratio>=.3?'Pas mal !':'Aïe… tu retentes ?';
+ const big=r.mode==='survie'||r.mode==='chrono'?r.ok:`${r.ok}/${r.qs.length}`;
+ const duelRes=r.mode==='duel'?(r.pts>(r.opt.pts|0)?`Tu as battu ${r.opt.from||'ton ami'} !`:r.pts===(r.opt.pts|0)?'Égalité parfaite !':`${r.opt.from||'Ton ami'} reste devant… revanche ?`):'';
+ $('#ovIn').innerHTML=`<div class="bar"><button class="x" data-close aria-label="Fermer">×</button></div><div class="end">
+  <img src="img/${ratio>=.6?'host_win':'host_think'}.webp" alt="" style="width:130px;height:130px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--gold)">
+  <h2 style="margin-top:12px">${msg}</h2><div class="score">${big}</div><p><b style="color:var(--ink)">${r.pts} points</b>${r.mode==='survie'||r.mode==='chrono'?' · bonnes réponses':''}</p>
+  ${duelRes?`<div class="duelbox" style="margin-top:12px">${esc(duelRes)}</div>`:''}
+  <div class="gains"><span class="y">+${xp} XP</span>${lvNow.i>prevLv?`<span class="y">Niveau ${lvNow.i+1} : ${esc(lvNow.name)} !</span>`:''}${rec?'<span>Nouveau record perso</span>':''}${r.mode==='daily'&&sk?`<span>Série : ${sk} jour${sk>1?'s':''}</span>`:''}${got.map(b=>`<span class="y">Badge : ${esc(BADGES.find(x=>x[0]===b)[1])}</span>`).join('')}</div>
+  <div class="btns"><button class="cta" id="mkCard">Créer ma carte de score</button><div class="btns2"><button class="ghost" id="duelBtn">Défier un ami</button><button class="ghost" id="cpBtn">Copier mon score</button></div>
+  ${r.mode!=='daily'?'<button class="ghost" id="again">Rejouer</button>':''}<button class="ghost" data-close>Retour à l'accueil</button></div>
+  ${!S.name?'<p style="margin-top:14px">Choisis un pseudo pour mettre ce score dans le classement. <button class="ghost" id="setNm" style="margin-top:8px">Choisir mon pseudo</button></p>':''}</div>`;
+ play(ratio>=.6?sfx.applause:sfx.whoosh,.5);if(ratio>=.6)confetti();
+ run.final={big:String(big),pts:r.pts,name:r.name,mode:r.mode,ids:r.qs.slice(0,r.mode==='survie'||r.mode==='chrono'?Math.max(5,Math.min(10,r.res.length)):r.qs.length).map(x=>x.id),ok:r.ok};
+}
+function txtScore(f){return `J'ai fait ${f.big} (${f.pts} pts) au ${f.mode==='daily'?'défi du jour':'quiz « '+f.name+' »'} de Quiz Factory ! Tu fais mieux ? @quizfactory_fr`}
+function siteUrl(){return C.siteUrl||location.href.split(/[?#]/)[0]}
+function duelLink(f){const d={i:f.ids,n:S.name||'Un ami',p:f.pts,o:f.ok};return siteUrl()+'?duel='+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(d)))))}
+async function copy(t,ok){try{await navigator.clipboard.writeText(t);toast(ok)}catch(e){prompt2(t)}}
+function prompt2(t){toast('Copie bloquée : sélectionne le texte affiché.');const p=document.createElement('textarea');p.value=t;p.style.cssText='width:100%;margin-top:12px;min-height:90px;border-radius:12px;background:var(--bg2);border:2px solid var(--cy);padding:10px;font-size:14px';$('.end').appendChild(p);p.select()}
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2600)}
+function confetti(){const c=$('#conf'),cols=['#ffd23f','#2ee6ff','#ff3fb4','#3cf08a','#fff'];
+ c.innerHTML=Array.from({length:70},()=>`<i style="left:${Math.random()*100}%;background:${cols[Math.random()*5|0]};animation-duration:${1.8+Math.random()*1.8}s;animation-delay:${Math.random()*.6}s"></i>`).join('');setTimeout(()=>c.innerHTML='',4300)}
+
+/* ---------- carte de score (image 1080x1920) ---------- */
+function loadImg(s){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=s})}
+async function scoreCard(f){
+ const cv=document.createElement('canvas');cv.width=1080;cv.height=1920;const x=cv.getContext('2d');
+ const g=x.createRadialGradient(540,420,80,540,700,1300);g.addColorStop(0,'#4a20c0');g.addColorStop(1,'#0d0726');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ try{await document.fonts.load('900 80px Montserrat')}catch(e){}
+ const host=await loadImg('img/'+(f.ok/(f.mode==='survie'||f.mode==='chrono'?10:f.ids.length)>=.6?'host_win':'host')+'.webp');
+ if(host){x.save();x.beginPath();x.roundRect(150,330,780,975,48);x.clip();x.drawImage(host,150,330,780,975);x.restore()}
+ x.lineWidth=8;x.strokeStyle='#2ee6ff';x.shadowColor='#2ee6ff';x.shadowBlur=30;x.beginPath();x.roundRect(150,330,780,975,48);x.stroke();x.shadowBlur=0;
+ x.font='900 64px Montserrat, sans-serif';x.textAlign='left';{const w1=x.measureText('QUIZ ').width,w2=x.measureText('FACTORY').width,x0=540-(w1+w2)/2;x.fillStyle='#fff';x.fillText('QUIZ ',x0,190);x.fillStyle='#ffd23f';x.fillText('FACTORY',x0+w1,190)}x.textAlign='center';
+ x.fillStyle='#b9addf';x.font='700 42px Montserrat, sans-serif';x.fillText((f.mode==='daily'?'Défi du jour':f.name).toUpperCase().slice(0,30),540,270);
+ x.fillStyle='rgba(13,7,38,.9)';x.beginPath();x.roundRect(110,1210,860,330,40);x.fill();x.strokeStyle='#ffd23f';x.lineWidth=6;x.stroke();
+ x.fillStyle='#ffd23f';x.shadowColor='rgba(255,210,63,.7)';x.shadowBlur=40;x.font='900 200px Montserrat, sans-serif';x.fillText(f.big,540,1420);x.shadowBlur=0;
+ x.fillStyle='#fff';x.font='800 50px Montserrat, sans-serif';x.fillText(f.pts+' points'+(S.name?' · '+S.name:''),540,1500);
+ x.fillStyle='#fff';x.font='900 62px Montserrat, sans-serif';x.fillText('TU FAIS MIEUX ?',540,1680);
+ x.fillStyle='#2ee6ff';x.font='700 44px Montserrat, sans-serif';x.fillText('@quizfactory_fr',540,1760);
+ return cv.toDataURL('image/png');
+}
+
+/* ---------- événements ---------- */
+document.addEventListener('click',async e=>{
+ const t=e.target.closest('button,[data-close]');if(!t)return;
+ if(t.hasAttribute('data-close')){ovClose();return}
+ if(t.classList.contains('a')&&run&&!t.disabled){answer(+t.dataset.j);return}
+ const id=t.id;
+ if(id==='nx'&&run){if(run.mode==='survie'&&!run.res[run.res.length-1]){finish();return}run.i++;run.i<run.qs.length?ask():finish();return}
+ if(id==='j50'&&run&&run.j50){run.j50=false;run.usedJ=true;const q=run.qs[run.i];shuffle([0,1,2,3].filter(k=>k!==q.a)).slice(0,2).forEach(k=>$$('.a')[k].classList.add('gone'));t.disabled=true;play(sfx.sparkle,.6);return}
+ if(id==='j5'&&run&&run.j5){run.j5=false;run.usedJ=true;run.lim+=5;t.disabled=true;play(sfx.sparkle,.6);return}
+ if(id==='cpBtn'&&run)return copy(txtScore(run.final),'Score copié ! Colle-le en commentaire.');
+ if(id==='duelBtn'&&run)return copy(txtScore(run.final)+'\n'+duelLink(run.final),'Lien du duel copié ! Envoie-le à ton ami.');
+ if(id==='dailyDuel'){const ids=dailySet(parisDay()),d=S.daily[parisDay()];return copy(`J'ai fait ${d.ok}/5 au défi du jour Quiz Factory, tu me bats ?\n`+duelLink({ids,pts:d.pts,ok:d.ok}),'Lien du duel copié ! Envoie-le à ton ami.')}
+ if(id==='again'&&run){const r=run;prepare(r.mode,r.mode==='quiz'?{k:r.key.slice(5)}:r.opt);return}
+ if(id==='mkCard'&&run){t.disabled=true;t.textContent='Création…';const url=await scoreCard(run.final);t.remove();
+  const box=document.createElement('div');box.innerHTML=`<img class="cardimg" src="${url}" alt="Ta carte de score Quiz Factory"><p>Appuie longuement sur l'image pour l'enregistrer, puis poste-la en story.</p><a class="ghost${/claude|usercontent/.test(location.hostname)?' hide':''}" style="display:inline-block;margin-top:8px;text-decoration:none;color:var(--ink)" href="${url}" download="quiz-factory-score.png">Télécharger l'image</a>`;$('.btns').prepend(box);return}
+ if(id==='setNm'){askName(()=>{});return}
+ if(id==='heroPlay'){S.daily[parisDay()]?document.getElementById('themes').scrollIntoView({behavior:'smooth'}):prepare('daily');return}
+ if(id==='dailyGo'){prepare('daily');return}
+ if(id==='meBtn'||id==='editName'){askName();return}
+ if(id==='sndBtn'){S.snd=!S.snd;save();sndUI();if(!S.snd)stopVoice();return}
+ if(id==='legalBtn'){legal();return}
+ if(t.dataset.mode){prepare(t.dataset.mode);return}
+ if(t.classList.contains('q')&&!t.classList.contains('lock')){prepare('quiz',{k:t.dataset.k});return}
+ if(t.dataset.b){lbTab=t.dataset.b;renderLB();return}
+ if(t.dataset.v!=null&&C.poll){const i=+t.dataset.v;S.vote[C.poll.id]=i;save();play(sfx.pop,.6);await API.vote(C.poll.id,i);renderVote();return}
+});
+document.addEventListener('keydown',e=>{if($('#ov').classList.contains('hide'))return;if(e.key==='Escape'){ovClose();return}
+ if(!run||run.done)return;const k='abcd'.indexOf(e.key.toLowerCase());if(k>=0){const b=$$('.a')[k];if(b&&!b.disabled&&!b.classList.contains('gone'))b.click()}});
+
+function legal(){ovOpen(`<div class="bar"><button class="x" data-close aria-label="Fermer">×</button></div><div class="legal"><h2 style="margin-top:20px;font-size:30px">Mentions légales</h2>
+ <h3>Éditeur</h3><p>Quiz Factory est un site non commercial édité par un particulier, créateur des comptes @quizfactory_fr sur TikTok, Instagram et YouTube. Pour toute demande, écris-nous en message privé sur TikTok ou Instagram (@quizfactory_fr).</p>
+ <h3>Hébergement</h3><p>Site hébergé par GitHub Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Scores et votes stockés avec Google Firebase (Google Ireland Ltd, Gordon House, Barrow Street, Dublin 4, Irlande).</p>
+ <h3>Données</h3><p>Aucun compte ni adresse e-mail n'est demandé. Seuls ton pseudo, tes scores et ton vote sont enregistrés pour les classements, avec un identifiant aléatoire créé sur ton appareil. Ta progression (niveau, badges, série) reste dans ton navigateur. Pas de publicité ni de cookie de suivi.</p>
+ <p>Pour faire supprimer ton pseudo et tes scores, envoie-nous ton pseudo en message privé.</p>
+ <h3>Règles du classement</h3><p>Choisis un pseudo, pas ton vrai nom. Les pseudos insultants, haineux ou qui imitent quelqu'un sont supprimés, ainsi que les scores manifestement truqués.</p>
+ <h3>Contenus</h3><p>Questions, présentateur, voix et visuels : Quiz Factory. Les noms de marques, jeux et artistes cités dans les questions appartiennent à leurs propriétaires et sont utilisés à titre d'information.</p></div>`)}
+
+/* ---------- lancement ---------- */
+sndUI();
+const pv=matchMedia('(prefers-reduced-motion:reduce)');if(pv.matches){const v=$('#hostVid');v.removeAttribute('autoplay');v.pause()}
+fetch('quizzes.json').then(r=>r.json()).then(async d=>{
+ Q=d.map(q=>({...q,qs:dec(q.q)}));renderHome();renderVote();renderLB();
+ setInterval(tick,1000);
+ // duel reçu par lien
+ const m=location.search.match(/[?&]duel=([^&]+)/);
+ if(m){try{const o=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));history.replaceState(null,'',location.pathname);prepare('duel',{ids:o.i,from:String(o.n||'').slice(0,16),pts:+o.p||0,ok:+o.o||0})}catch(e){}}
+ await API.init();if(API.online){renderLB();renderVote()}
+}).catch(e=>{console.error(e);$('#grid').textContent='Impossible de charger les quiz. Recharge la page.'});
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname)){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+}
+</script>
+</body>
+</html>

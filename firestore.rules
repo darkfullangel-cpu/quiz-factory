@@ -1,0 +1,23 @@
+rules_version = '2';
+// Règles Firebase pour Quiz Factory : lecture publique, écriture limitée et vérifiée.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /boards/{board}/entries/{pid} {
+      allow read: if true;
+      allow create, update: if pid.size() >= 10 && pid.size() <= 40
+        && request.resource.data.keys().hasOnly(['name', 'pts', 'ts', 'ok'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 3 && request.resource.data.name.size() <= 16
+        && request.resource.data.pts is number && request.resource.data.pts >= 0
+        && request.resource.data.pts <= (board == 'xp' || board.matches('week-.*') ? 1000000 : 60000)
+        && request.resource.data.ts == request.time;
+      allow delete: if false;
+    }
+    match /polls/{poll}/ballots/{pid} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['c'])
+        && request.resource.data.c is int && request.resource.data.c >= 0 && request.resource.data.c < 10;
+      allow delete: if false;
+    }
+  }
+}
