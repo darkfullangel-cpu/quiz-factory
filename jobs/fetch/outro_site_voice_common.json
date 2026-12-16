@@ -1,0 +1,9 @@
+{
+ "out_dir": "voice_common",
+ "files": [
+  {
+   "name": "outro_site.mp3",
+   "url": "https://storage.googleapis.com/xi-backend/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/1kRtHfb3oMa8qZi8R9Ro/PpE4JWdRXkVbTdMG2vdB/content.mp3?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=xi-backend-prod%40xi-labs.iam.gserviceaccount.com%2F20261216%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261216T131754Z&X-Goog-Expires=7200&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_Alors%2C%20combien%20_2026-12-16T13%3A17%3A50.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_Alors%252C%2520combien%2520_2026-12-16T13%253A17%253A50.mp3&X-Goog-Signature=b22326fd253077d37cfaf4badb111235fa68cd0966cfeba40c4eeec82f694c8c42c7b5f4b16a781f228b33df69cbbd6d231709dec1575a4d26918f1553bf505f2caa570f40902a167f1823b3ab04fa62489d62316448dd1dc2406328d26086bc6cb485def7165e08b67f171f0fc1161a9b1557174473a4b6587ae3a2e930a2215ac63f54525f6432dc82d212138185cd921d0abdeb736e34c0974b5339e055bf45375175d5a76a60fcab8bebf0eacaba78c076f8816f2f82f42b4c044717a91de07321ea256220b56ea2e1edd579eef89b1033d7c2f175f28a14bc1d081d33500e5534267fc510f0827662838db648bd2b8345865ae4cc36cb1c2ae5e99a26fa"
+  }
+ ]
+}
