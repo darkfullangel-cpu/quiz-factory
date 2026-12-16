@@ -47,11 +47,12 @@ def build_quiz(key):
     for i, k in enumerate(KEYS):
         mm = m[k]
         lines[k] = {"text": mm["prompt"], "file": f"voice_{key}/{i:02d}_{k}.mp3", "dur": mm["duration_secs"], "words": words_of(mm)}
-    lines["outro"] = dict(gta["voice"]["lines"]["outro"])  # conclusion commune réutilisée
+    lines["outro"] = json.load(open(os.path.join(ROOT, "voice_common/outro_site.json")))  # conclusion commune avec le lien du site (16/12/2026)
     qs = [dict(q=t, choices=c, answer=a, explain=e, palette=q["palettes"][i]) for i, (t, c, a, e) in enumerate(q["questions"])]
     quiz = {"title": q["title"], "hook": q["hook"], "theme": q["theme"], "logo_sub": q["logo_sub"], "questions": qs,
             "outro": ["Alors, combien sur 5 ?", "Ton score en commentaire !", "Abonne-toi pour le prochain quiz"],
             "hook2_word": hook2(m["intro"]),
+            "outro_site": "Rejoue sur notre site : lien en bio !", "outro_site_t": 2.9, "outro_sub_t": 6.15,
             "voice": {"engine": "ElevenLabs eleven_v4", "voice_name": "Grégory - Dynamic", "voice_id": "ctilxqiD5xHFsAqEwjvS", "lines": lines}}
     p = os.path.join(ROOT, f"quiz_{key}.json")
     json.dump(quiz, open(p, "w"), ensure_ascii=False, indent=1)
