@@ -1,5 +1,5 @@
 // Quiz Factory : cache hors ligne simple (réseau d'abord pour les données, cache pour le reste)
-const V='qf-v2';
+const V='qf-v3';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(['./','index.html','config.js','quizzes.json','img/host.webp','img/icon-192.png'])));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
