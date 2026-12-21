@@ -1,0 +1,621 @@
+{
+ "title": "Harry Potter : t'es un vrai sorcier ? ⚡ Quiz Harry Potter",
+ "hook": [
+  "HARRY POTTER",
+  "T'ES UN SORCIER ?"
+ ],
+ "theme": "electrique",
+ "logo_sub": "HARRY POTTER",
+ "questions": [
+  {
+   "q": "Comment s'appelle la chouette de Harry ?",
+   "choices": [
+    "Hedwige",
+    "Croûtard",
+    "Pattenrond",
+    "Errol"
+   ],
+   "answer": 0,
+   "explain": "Hedwige !",
+   "palette": "royal"
+  },
+  {
+   "q": "Dans quelle maison Harry est-il envoyé ?",
+   "choices": [
+    "Serpentard",
+    "Gryffondor",
+    "Poufsouffle",
+    "Serdaigle"
+   ],
+   "answer": 1,
+   "explain": "Gryffondor !",
+   "palette": "gold"
+  },
+  {
+   "q": "Combien de livres compte la saga principale ?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "Sept livres !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel est le vrai nom de Voldemort ?",
+   "choices": [
+    "Sirius Black",
+    "Severus Rogue",
+    "Drago Malefoy",
+    "Tom Jedusor"
+   ],
+   "answer": 3,
+   "explain": "Tom Elvis Jedusor !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quelle forme prend le Patronus de Harry ?",
+   "choices": [
+    "Loutre",
+    "Cerf",
+    "Biche",
+    "Loup"
+   ],
+   "answer": 1,
+   "explain": "Un cerf, comme son père !",
+   "palette": "vice"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.92,
+ "outro_sub_t": 6.107,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien - Deep Warm & Entertaining",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "Harry Potter, t'es un vrai sorcier ? On vérifie !",
+    "file": "voice_hp/00_intro.mp3",
+    "dur": 2.71,
+    "words": [
+     [
+      0.0,
+      0.24,
+      "Harry"
+     ],
+     [
+      0.32,
+      0.88,
+      "Potter,"
+     ],
+     [
+      0.907,
+      0.96,
+      "t'es"
+     ],
+     [
+      1.04,
+      1.12,
+      "un"
+     ],
+     [
+      1.173,
+      1.28,
+      "vrai"
+     ],
+     [
+      1.32,
+      1.68,
+      "sorcier"
+     ],
+     [
+      2.0,
+      2.08,
+      "On"
+     ],
+     [
+      2.12,
+      2.56,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Comment s'appelle la chouette de Harry ?",
+    "file": "voice_hp/01_q1.mp3",
+    "dur": 2.633,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.353,
+      0.593,
+      "une"
+     ],
+     [
+      0.913,
+      1.073,
+      "Comment"
+     ],
+     [
+      1.153,
+      1.473,
+      "s'appelle"
+     ],
+     [
+      1.553,
+      1.633,
+      "la"
+     ],
+     [
+      1.713,
+      2.033,
+      "chouette"
+     ],
+     [
+      2.073,
+      2.113,
+      "de"
+     ],
+     [
+      2.193,
+      2.513,
+      "Harry"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Hedwige !",
+    "file": "voice_hp/02_r1.mp3",
+    "dur": 0.69,
+    "words": [
+     [
+      0.06,
+      0.54,
+      "Hedwige"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Dans quelle maison Harry est-il envoyé ?",
+    "file": "voice_hp/03_q2.mp3",
+    "dur": 2.637,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.327,
+      0.407,
+      "deux"
+     ],
+     [
+      0.727,
+      0.887,
+      "Dans"
+     ],
+     [
+      0.967,
+      1.127,
+      "quelle"
+     ],
+     [
+      1.167,
+      1.447,
+      "maison"
+     ],
+     [
+      1.607,
+      1.847,
+      "Harry"
+     ],
+     [
+      1.927,
+      2.087,
+      "est-il"
+     ],
+     [
+      2.167,
+      2.487,
+      "envoyé"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Gryffondor !",
+    "file": "voice_hp/04_r2.mp3",
+    "dur": 0.85,
+    "words": [
+     [
+      0.06,
+      0.7,
+      "Gryffondor"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Combien de livres compte la saga principale ?",
+    "file": "voice_hp/05_q3.mp3",
+    "dur": 3.117,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.327,
+      0.487,
+      "trois"
+     ],
+     [
+      0.807,
+      1.047,
+      "Combien"
+     ],
+     [
+      1.127,
+      1.207,
+      "de"
+     ],
+     [
+      1.327,
+      1.607,
+      "livres"
+     ],
+     [
+      1.687,
+      1.927,
+      "compte"
+     ],
+     [
+      1.967,
+      2.007,
+      "la"
+     ],
+     [
+      2.087,
+      2.327,
+      "saga"
+     ],
+     [
+      2.407,
+      2.967,
+      "principale"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Sept livres !",
+    "file": "voice_hp/06_r3.mp3",
+    "dur": 0.85,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Sept"
+     ],
+     [
+      0.38,
+      0.7,
+      "livres"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel est le vrai nom de Voldemort ?",
+    "file": "voice_hp/07_q4.mp3",
+    "dur": 2.527,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "quatre"
+     ],
+     [
+      0.807,
+      0.887,
+      "Quel"
+     ],
+     [
+      0.967,
+      1.007,
+      "est"
+     ],
+     [
+      1.047,
+      1.127,
+      "le"
+     ],
+     [
+      1.207,
+      1.447,
+      "vrai"
+     ],
+     [
+      1.527,
+      1.687,
+      "nom"
+     ],
+     [
+      1.727,
+      1.767,
+      "de"
+     ],
+     [
+      1.847,
+      2.407,
+      "Voldemort"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Tom Elvis Jedusor !",
+    "file": "voice_hp/08_r4.mp3",
+    "dur": 1.81,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Tom"
+     ],
+     [
+      0.46,
+      0.86,
+      "Elvis"
+     ],
+     [
+      1.02,
+      1.66,
+      "Jedusor"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quelle forme prend le Patronus de Harry ?",
+    "file": "voice_hp/09_q5.mp3",
+    "dur": 3.966,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Dernière"
+     ],
+     [
+      0.38,
+      0.94,
+      "question,"
+     ],
+     [
+      0.98,
+      1.02,
+      "la"
+     ],
+     [
+      1.18,
+      1.26,
+      "plus"
+     ],
+     [
+      1.34,
+      1.66,
+      "dure"
+     ],
+     [
+      1.873,
+      2.06,
+      "Quelle"
+     ],
+     [
+      2.14,
+      2.46,
+      "forme"
+     ],
+     [
+      2.54,
+      2.7,
+      "prend"
+     ],
+     [
+      2.78,
+      2.86,
+      "le"
+     ],
+     [
+      2.94,
+      3.42,
+      "Patronus"
+     ],
+     [
+      3.46,
+      3.5,
+      "de"
+     ],
+     [
+      3.58,
+      3.82,
+      "Harry"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Un cerf, comme son père !",
+    "file": "voice_hp/10_r5.mp3",
+    "dur": 1.597,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Un"
+     ],
+     [
+      0.247,
+      0.727,
+      "cerf,"
+     ],
+     [
+      0.767,
+      0.887,
+      "comme"
+     ],
+     [
+      0.967,
+      1.127,
+      "son"
+     ],
+     [
+      1.167,
+      1.447,
+      "père"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site_julien.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.6,
+      1.76,
+      "Dis-le"
+     ],
+     [
+      1.84,
+      1.92,
+      "en"
+     ],
+     [
+      2.04,
+      2.4,
+      "commentaire"
+     ],
+     [
+      2.827,
+      2.88,
+      "Et"
+     ],
+     [
+      2.92,
+      3.12,
+      "viens"
+     ],
+     [
+      3.173,
+      3.36,
+      "battre"
+     ],
+     [
+      3.44,
+      3.52,
+      "les"
+     ],
+     [
+      3.6,
+      3.84,
+      "autres"
+     ],
+     [
+      3.92,
+      4.16,
+      "joueurs"
+     ],
+     [
+      4.24,
+      4.32,
+      "sur"
+     ],
+     [
+      4.4,
+      4.64,
+      "notre"
+     ],
+     [
+      4.76,
+      4.88,
+      "site"
+     ],
+     [
+      5.28,
+      5.36,
+      "lien"
+     ],
+     [
+      5.4,
+      5.44,
+      "en"
+     ],
+     [
+      5.52,
+      5.68,
+      "bio"
+     ],
+     [
+      6.107,
+      6.48,
+      "Abonne-toi"
+     ],
+     [
+      6.56,
+      6.64,
+      "pour"
+     ],
+     [
+      6.68,
+      6.72,
+      "le"
+     ],
+     [
+      6.8,
+      7.04,
+      "prochain"
+     ],
+     [
+      7.2,
+      7.36,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
