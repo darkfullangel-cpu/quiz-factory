@@ -30,11 +30,20 @@ def main():
     ap.add_argument("--no-voice", action="store_true")
     ap.add_argument("--start", type=float, default=0.0)
     ap.add_argument("--end", type=float, default=None)
+    ap.add_argument("--long", action="store_true", help="format long horizontal 16:9 (Grand Quiz)")
     a = ap.parse_args()
+    global W, H
+    if a.long:
+        W, H = 1920, 1080
     here = os.path.dirname(os.path.abspath(__file__))
     quiz = json.load(open(a.quiz, encoding="utf-8"))
-    r = Renderer(W, H, cache=os.path.join(here, "cache_hq" if float(os.environ.get("QF_MESH_FINE", "0.6")) < 1 else "cache"))
-    tl = Timeline(quiz, r, compact=True, voiced=not a.no_voice)
+    r = Renderer(W, H, cache=os.path.join(here, "cache_hq" if float(os.environ.get("QF_MESH_FINE", "0.6")) < 1 else "cache"),
+                 samples=int(os.environ.get("QF_SAMPLES", "4")))
+    if a.long:
+        from engine.timeline_long import LongTimeline
+        tl = LongTimeline(quiz, r, voiced=not a.no_voice)
+    else:
+        tl = Timeline(quiz, r, compact=True, voiced=not a.no_voice)
     print(f"duree : {tl.duration:.2f} s")
 
     if a.stills is not None:
@@ -42,7 +51,7 @@ def main():
         for t in a.stills:
             buf = r.render(tl.frame(t))
             ims.append(Image.frombytes("RGB", (W, H), buf).transpose(Image.FLIP_TOP_BOTTOM))
-        n = len(ims); cols = min(n, 4); rows = (n + cols - 1) // cols
+        n = len(ims); cols = min(n, 4 if not a.long else 2); rows = (n + cols - 1) // cols
         sheet = Image.new("RGB", (cols * W // 3, rows * H // 3))
         for i, im in enumerate(ims):
             sheet.paste(im.resize((W // 3, H // 3)), ((i % cols) * W // 3, (i // cols) * H // 3))

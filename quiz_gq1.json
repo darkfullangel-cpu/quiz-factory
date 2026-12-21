@@ -1,0 +1,3972 @@
+{
+ "title": "30 questions de culture G : arriveras-tu jusqu'à la finale ?",
+ "hook": [
+  "LE GRAND QUIZ",
+  "30 QUESTIONS • 4 MANCHES"
+ ],
+ "hook2_word": 5,
+ "theme": "fete",
+ "logo_sub": "LE GRAND QUIZ",
+ "questions": [
+  {
+   "q": "Combien de côtés a un hexagone ?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "6 côtés, comme les alvéoles d'une ruche !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quelle planète est surnommée la planète rouge ?",
+   "choices": [
+    "Vénus",
+    "Jupiter",
+    "Mars",
+    "Saturne"
+   ],
+   "answer": 2,
+   "explain": "Mars : sa couleur vient de la rouille !",
+   "palette": "royal"
+  },
+  {
+   "q": "Dans quel pays se trouve Marrakech ?",
+   "choices": [
+    "Maroc",
+    "Tunisie",
+    "Algérie",
+    "Égypte"
+   ],
+   "answer": 0,
+   "explain": "Le Maroc !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Qui a peint La Joconde ?",
+   "choices": [
+    "Michel-Ange",
+    "Raphaël",
+    "Botticelli",
+    "Léonard de Vinci"
+   ],
+   "answer": 3,
+   "explain": "Léonard de Vinci. Elle est au Louvre !",
+   "palette": "ice"
+  },
+  {
+   "q": "Combien de joueurs une équipe de foot aligne-t-elle sur le terrain ?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "11, gardien compris !",
+   "palette": "vice"
+  },
+  {
+   "q": "Quel est le symbole chimique de l'or ?",
+   "choices": [
+    "Ag",
+    "Au",
+    "Or",
+    "Go"
+   ],
+   "answer": 1,
+   "explain": "Au, du latin aurum !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel est le plus grand mammifère terrestre ?",
+   "choices": [
+    "Girafe",
+    "Rhinocéros blanc",
+    "Hippopotame",
+    "Éléphant d'Afrique"
+   ],
+   "answer": 3,
+   "explain": "L'éléphant d'Afrique : jusqu'à 6 tonnes !",
+   "palette": "neon"
+  },
+  {
+   "q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+   "choices": [
+    "1969",
+    "1961",
+    "1972",
+    "1965"
+   ],
+   "answer": 0,
+   "explain": "1969, avec Neil Armstrong (Apollo 11) !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quelle langue parle-t-on principalement au Brésil ?",
+   "choices": [
+    "Espagnol",
+    "Anglais",
+    "Portugais",
+    "Français"
+   ],
+   "answer": 2,
+   "explain": "Le portugais, pas l'espagnol !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de cordes a une guitare classique ?",
+   "choices": [
+    "6",
+    "4",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "6 cordes !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel est le plus long fleuve de France ?",
+   "choices": [
+    "Seine",
+    "Rhône",
+    "Loire",
+    "Garonne"
+   ],
+   "answer": 2,
+   "explain": "La Loire : environ 1 000 km !",
+   "palette": "gold"
+  },
+  {
+   "q": "Qui a écrit Les Misérables ?",
+   "choices": [
+    "Émile Zola",
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Alexandre Dumas"
+   ],
+   "answer": 1,
+   "explain": "Victor Hugo !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle est la capitale du Brésil ?",
+   "choices": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador",
+    "Brasília"
+   ],
+   "answer": 3,
+   "explain": "Brasília, pas Rio !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Combien de dents a un adulte, dents de sagesse comprises ?",
+   "choices": [
+    "32",
+    "28",
+    "30",
+    "36"
+   ],
+   "answer": 0,
+   "explain": "32 dents !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "choices": [
+    "Oxygène",
+    "Dioxyde de carbone",
+    "Azote",
+    "Hélium"
+   ],
+   "answer": 1,
+   "explain": "Le CO2, et elles rejettent de l'oxygène !",
+   "palette": "vice"
+  },
+  {
+   "q": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+   "choices": [
+    "Royaume-Uni",
+    "Espagne",
+    "France",
+    "Italie"
+   ],
+   "answer": 2,
+   "explain": "La France, en 1886 !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel est l'os le plus long du corps humain ?",
+   "choices": [
+    "Fémur",
+    "Tibia",
+    "Humérus",
+    "Péroné"
+   ],
+   "answer": 0,
+   "explain": "Le fémur, l'os de la cuisse !",
+   "palette": "neon"
+  },
+  {
+   "q": "Dans quelle ville se trouve le musée du Prado ?",
+   "choices": [
+    "Barcelone",
+    "Lisbonne",
+    "Séville",
+    "Madrid"
+   ],
+   "answer": 3,
+   "explain": "Madrid !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel compositeur a continué à composer après être devenu sourd ?",
+   "choices": [
+    "Mozart",
+    "Beethoven",
+    "Bach",
+    "Chopin"
+   ],
+   "answer": 1,
+   "explain": "Beethoven !",
+   "palette": "sky"
+  },
+  {
+   "q": "Quelle est la monnaie du Japon ?",
+   "choices": [
+    "Won",
+    "Yuan",
+    "Yen",
+    "Roupie"
+   ],
+   "answer": 2,
+   "explain": "Le yen !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel est le plus petit pays du monde ?",
+   "choices": [
+    "Vatican",
+    "Monaco",
+    "Saint-Marin",
+    "Liechtenstein"
+   ],
+   "answer": 0,
+   "explain": "Le Vatican : moins de 0,5 km² !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel élément chimique a pour symbole K ?",
+   "choices": [
+    "Krypton",
+    "Calcium",
+    "Carbone",
+    "Potassium"
+   ],
+   "answer": 3,
+   "explain": "Le potassium, du latin kalium !",
+   "palette": "royal"
+  },
+  {
+   "q": "En quelle année le mur de Berlin est-il tombé ?",
+   "choices": [
+    "1987",
+    "1989",
+    "1991",
+    "1985"
+   ],
+   "answer": 1,
+   "explain": "1989 !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Quelle est, environ, la vitesse de la lumière ?",
+   "choices": [
+    "30 000 km/s",
+    "3 000 km/s",
+    "300 000 km/s",
+    "3 millions de km/s"
+   ],
+   "answer": 2,
+   "explain": "300 000 km par seconde !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quel pays compte le plus de fuseaux horaires ?",
+   "choices": [
+    "France",
+    "Russie",
+    "États-Unis",
+    "Chine"
+   ],
+   "answer": 0,
+   "explain": "La France : 12 fuseaux grâce à l'outre-mer !",
+   "palette": "vice"
+  },
+  {
+   "q": "Qui a peint La Nuit étoilée ?",
+   "choices": [
+    "Claude Monet",
+    "Paul Gauguin",
+    "Paul Cézanne",
+    "Vincent Van Gogh"
+   ],
+   "answer": 3,
+   "explain": "Vincent Van Gogh !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quelle est la capitale de la Mongolie ?",
+   "choices": [
+    "Astana",
+    "Oulan-Bator",
+    "Bichkek",
+    "Tachkent"
+   ],
+   "answer": 1,
+   "explain": "Oulan-Bator !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel est l'organe interne le plus lourd du corps humain ?",
+   "choices": [
+    "Cœur",
+    "Cerveau",
+    "Foie",
+    "Poumons"
+   ],
+   "answer": 2,
+   "explain": "Le foie : environ 1,5 kg !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel pays compte le plus d'îles au monde ?",
+   "choices": [
+    "Indonésie",
+    "Philippines",
+    "Suède",
+    "Canada"
+   ],
+   "answer": 2,
+   "explain": "La Suède : plus de 260 000 îles !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de temps met la lumière du Soleil pour arriver jusqu'à la Terre ?",
+   "choices": [
+    "Environ 8 secondes",
+    "Environ 8 minutes",
+    "Environ 1 heure",
+    "Environ 8 heures"
+   ],
+   "answer": 1,
+   "explain": "Environ 8 minutes !",
+   "palette": "pitch"
+  }
+ ],
+ "manches": [
+  {
+   "title": "MANCHE 1",
+   "sub": "ÉCHAUFFEMENT",
+   "theme": "fete",
+   "line": "m1",
+   "q": [
+    0,
+    9
+   ],
+   "after": "t1",
+   "after_text": "Plus de 8 ? Tu es chaud !"
+  },
+  {
+   "title": "MANCHE 2",
+   "sub": "ÇA SE CORSE",
+   "theme": "monde",
+   "line": "m2",
+   "q": [
+    10,
+    19
+   ],
+   "after": "t2",
+   "after_text": "Plus de 15 ? Haut du tableau !"
+  },
+  {
+   "title": "MANCHE 3",
+   "sub": "EXPERT",
+   "theme": "electrique",
+   "line": "m3",
+   "q": [
+    20,
+    27
+   ]
+  },
+  {
+   "title": "FINALE",
+   "sub": "2 QUESTIONS",
+   "theme": "electrique",
+   "line": "t3",
+   "q": [
+    28,
+    29
+   ],
+   "dark": true
+  }
+ ],
+ "outro": [
+  "TON SCORE SUR 30 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain Grand Quiz !"
+ ],
+ "outro_site": "Rejoue sur notre site : lien en description !",
+ "score_grid": [
+  [
+   "0 à 10",
+   "DÉBUTANT"
+  ],
+  [
+   "11 à 20",
+   "BON NIVEAU"
+  ],
+  [
+   "21 à 27",
+   "EXPERT"
+  ],
+  [
+   "28 à 30",
+   "LÉGENDE"
+  ]
+ ],
+ "outro_site_t": 12.0,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Grégory - Dynamic",
+  "voice_id": "ctilxqiD5xHFsAqEwjvS",
+  "lines": {
+   "intro": {
+    "text": "[excited] Bienvenue dans le Grand Quiz ! Trente questions, quatre manches… et une finale que presque personne ne réussit. Prends de quoi noter : une bonne réponse, un point. À la fin, viens comparer ton score sur notre site. C'est parti !",
+    "file": "voice_gq1/00_intro.mp3",
+    "dur": 12.24,
+    "words": [
+     [
+      0.16,
+      0.56,
+      "Bienvenue"
+     ],
+     [
+      0.587,
+      0.64,
+      "dans"
+     ],
+     [
+      0.72,
+      0.8,
+      "le"
+     ],
+     [
+      0.88,
+      1.04,
+      "Grand"
+     ],
+     [
+      1.12,
+      1.52,
+      "Quiz"
+     ],
+     [
+      1.96,
+      2.08,
+      "Trente"
+     ],
+     [
+      2.32,
+      2.72,
+      "questions,"
+     ],
+     [
+      2.8,
+      2.96,
+      "quatre"
+     ],
+     [
+      3.04,
+      3.68,
+      "manches…"
+     ],
+     [
+      3.72,
+      3.76,
+      "et"
+     ],
+     [
+      3.84,
+      3.92,
+      "une"
+     ],
+     [
+      4.0,
+      4.24,
+      "finale"
+     ],
+     [
+      4.32,
+      4.4,
+      "que"
+     ],
+     [
+      4.48,
+      4.88,
+      "presque"
+     ],
+     [
+      5.04,
+      5.28,
+      "personne"
+     ],
+     [
+      5.32,
+      5.36,
+      "ne"
+     ],
+     [
+      5.44,
+      6.24,
+      "réussit."
+     ],
+     [
+      6.28,
+      6.4,
+      "Prends"
+     ],
+     [
+      6.44,
+      6.48,
+      "de"
+     ],
+     [
+      6.56,
+      6.64,
+      "quoi"
+     ],
+     [
+      6.72,
+      6.88,
+      "noter"
+     ],
+     [
+      7.307,
+      7.36,
+      "une"
+     ],
+     [
+      7.4,
+      7.48,
+      "bonne"
+     ],
+     [
+      7.52,
+      8.16,
+      "réponse,"
+     ],
+     [
+      8.24,
+      8.32,
+      "un"
+     ],
+     [
+      8.4,
+      8.88,
+      "point."
+     ],
+     [
+      8.96,
+      9.013,
+      "À"
+     ],
+     [
+      9.067,
+      9.12,
+      "la"
+     ],
+     [
+      9.2,
+      9.44,
+      "fin,"
+     ],
+     [
+      9.52,
+      9.68,
+      "viens"
+     ],
+     [
+      9.76,
+      10.0,
+      "comparer"
+     ],
+     [
+      10.04,
+      10.08,
+      "ton"
+     ],
+     [
+      10.16,
+      10.4,
+      "score"
+     ],
+     [
+      10.44,
+      10.48,
+      "sur"
+     ],
+     [
+      10.56,
+      10.72,
+      "notre"
+     ],
+     [
+      10.8,
+      11.36,
+      "site."
+     ],
+     [
+      11.413,
+      11.52,
+      "C'est"
+     ],
+     [
+      11.64,
+      11.84,
+      "parti"
+     ]
+    ]
+   },
+   "m1": {
+    "text": "Manche un : l'échauffement ! Dix questions pour se mettre en jambes.",
+    "file": "voice_gq1/01_m1.mp3",
+    "dur": 3.92,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Manche"
+     ],
+     [
+      0.48,
+      0.64,
+      "un"
+     ],
+     [
+      1.12,
+      1.76,
+      "l'échauffement"
+     ],
+     [
+      2.213,
+      2.32,
+      "Dix"
+     ],
+     [
+      2.52,
+      2.72,
+      "questions"
+     ],
+     [
+      2.8,
+      2.96,
+      "pour"
+     ],
+     [
+      3.04,
+      3.12,
+      "se"
+     ],
+     [
+      3.16,
+      3.28,
+      "mettre"
+     ],
+     [
+      3.36,
+      3.44,
+      "en"
+     ],
+     [
+      3.48,
+      4.0,
+      "jambes."
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question un ! Combien de côtés a un hexagone ?",
+    "file": "voice_gq1/02_q1.mp3",
+    "dur": 3.28,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.56,
+      0.72,
+      "un"
+     ],
+     [
+      1.28,
+      1.52,
+      "Combien"
+     ],
+     [
+      1.6,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      2.08,
+      "côtés"
+     ],
+     [
+      2.24,
+      2.32,
+      "a"
+     ],
+     [
+      2.4,
+      2.48,
+      "un"
+     ],
+     [
+      2.6,
+      3.04,
+      "hexagone"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Six côtés ! Comme les alvéoles d'une ruche.",
+    "file": "voice_gq1/03_r1.mp3",
+    "dur": 2.64,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Six"
+     ],
+     [
+      0.36,
+      0.72,
+      "côtés"
+     ],
+     [
+      1.227,
+      1.32,
+      "Comme"
+     ],
+     [
+      1.36,
+      1.44,
+      "les"
+     ],
+     [
+      1.52,
+      1.92,
+      "alvéoles"
+     ],
+     [
+      1.973,
+      2.08,
+      "d'une"
+     ],
+     [
+      2.12,
+      2.72,
+      "ruche."
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quelle planète est surnommée la planète rouge ?",
+    "file": "voice_gq1/04_q2.mp3",
+    "dur": 4.0,
+    "words": [
+     [
+      0.0,
+      0.4,
+      "Question"
+     ],
+     [
+      0.48,
+      0.64,
+      "deux"
+     ],
+     [
+      1.28,
+      1.44,
+      "Quelle"
+     ],
+     [
+      1.52,
+      1.92,
+      "planète"
+     ],
+     [
+      2.0,
+      2.08,
+      "est"
+     ],
+     [
+      2.16,
+      2.64,
+      "surnommée"
+     ],
+     [
+      2.8,
+      2.88,
+      "la"
+     ],
+     [
+      2.96,
+      3.28,
+      "planète"
+     ],
+     [
+      3.36,
+      3.68,
+      "rouge"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Mars ! Sa couleur vient de l'oxyde de fer, la rouille.",
+    "file": "voice_gq1/05_r2.mp3",
+    "dur": 3.68,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Mars"
+     ],
+     [
+      0.987,
+      1.04,
+      "Sa"
+     ],
+     [
+      1.12,
+      1.44,
+      "couleur"
+     ],
+     [
+      1.48,
+      1.68,
+      "vient"
+     ],
+     [
+      1.72,
+      1.76,
+      "de"
+     ],
+     [
+      1.8,
+      2.16,
+      "l'oxyde"
+     ],
+     [
+      2.24,
+      2.32,
+      "de"
+     ],
+     [
+      2.4,
+      2.96,
+      "fer,"
+     ],
+     [
+      3.04,
+      3.12,
+      "la"
+     ],
+     [
+      3.2,
+      3.76,
+      "rouille."
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Dans quel pays se trouve la ville de Marrakech ?",
+    "file": "voice_gq1/06_q3.mp3",
+    "dur": 3.84,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.64,
+      "trois"
+     ],
+     [
+      1.2,
+      1.36,
+      "Dans"
+     ],
+     [
+      1.44,
+      1.6,
+      "quel"
+     ],
+     [
+      1.68,
+      1.92,
+      "pays"
+     ],
+     [
+      2.0,
+      2.08,
+      "se"
+     ],
+     [
+      2.16,
+      2.32,
+      "trouve"
+     ],
+     [
+      2.4,
+      2.48,
+      "la"
+     ],
+     [
+      2.56,
+      2.72,
+      "ville"
+     ],
+     [
+      2.8,
+      2.88,
+      "de"
+     ],
+     [
+      2.96,
+      3.6,
+      "Marrakech"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Le Maroc, bien sûr !",
+    "file": "voice_gq1/07_r3.mp3",
+    "dur": 1.6,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Le"
+     ],
+     [
+      0.28,
+      0.8,
+      "Maroc,"
+     ],
+     [
+      0.853,
+      0.96,
+      "bien"
+     ],
+     [
+      1.04,
+      1.36,
+      "sûr"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Qui a peint La Joconde ?",
+    "file": "voice_gq1/08_q4.mp3",
+    "dur": 2.72,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "quatre"
+     ],
+     [
+      1.36,
+      1.44,
+      "Qui"
+     ],
+     [
+      1.52,
+      1.6,
+      "a"
+     ],
+     [
+      1.68,
+      1.84,
+      "peint"
+     ],
+     [
+      1.92,
+      2.0,
+      "La"
+     ],
+     [
+      2.08,
+      2.48,
+      "Joconde"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Léonard de Vinci ! Elle est au musée du Louvre.",
+    "file": "voice_gq1/09_r4.mp3",
+    "dur": 2.72,
+    "words": [
+     [
+      0.0,
+      0.48,
+      "Léonard"
+     ],
+     [
+      0.52,
+      0.56,
+      "de"
+     ],
+     [
+      0.6,
+      1.04,
+      "Vinci"
+     ],
+     [
+      1.413,
+      1.48,
+      "Elle"
+     ],
+     [
+      1.52,
+      1.6,
+      "est"
+     ],
+     [
+      1.64,
+      1.68,
+      "au"
+     ],
+     [
+      1.76,
+      2.0,
+      "musée"
+     ],
+     [
+      2.04,
+      2.08,
+      "du"
+     ],
+     [
+      2.16,
+      2.8,
+      "Louvre."
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Question cinq ! Combien de joueurs une équipe de foot aligne-t-elle sur le terrain ?",
+    "file": "voice_gq1/10_q5.mp3",
+    "dur": 4.64,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Question"
+     ],
+     [
+      0.4,
+      0.72,
+      "cinq"
+     ],
+     [
+      1.28,
+      1.6,
+      "Combien"
+     ],
+     [
+      1.64,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      2.16,
+      "joueurs"
+     ],
+     [
+      2.24,
+      2.32,
+      "une"
+     ],
+     [
+      2.4,
+      2.64,
+      "équipe"
+     ],
+     [
+      2.68,
+      2.72,
+      "de"
+     ],
+     [
+      2.8,
+      3.12,
+      "foot"
+     ],
+     [
+      3.28,
+      3.76,
+      "aligne-t-elle"
+     ],
+     [
+      3.84,
+      3.92,
+      "sur"
+     ],
+     [
+      3.96,
+      4.0,
+      "le"
+     ],
+     [
+      4.08,
+      4.4,
+      "terrain"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Onze, gardien compris !",
+    "file": "voice_gq1/11_r5.mp3",
+    "dur": 1.92,
+    "words": [
+     [
+      0.0,
+      0.72,
+      "Onze,"
+     ],
+     [
+      0.88,
+      1.12,
+      "gardien"
+     ],
+     [
+      1.28,
+      1.68,
+      "compris"
+     ]
+    ]
+   },
+   "q6": {
+    "text": "Question six ! Quel est le symbole chimique de l'or ?",
+    "file": "voice_gq1/12_q6.mp3",
+    "dur": 3.09,
+    "words": [
+     [
+      0.06,
+      0.36,
+      "Question"
+     ],
+     [
+      0.38,
+      0.753,
+      "six"
+     ],
+     [
+      1.26,
+      1.34,
+      "Quel"
+     ],
+     [
+      1.42,
+      1.46,
+      "est"
+     ],
+     [
+      1.5,
+      1.58,
+      "le"
+     ],
+     [
+      1.66,
+      1.98,
+      "symbole"
+     ],
+     [
+      2.06,
+      2.38,
+      "chimique"
+     ],
+     [
+      2.46,
+      2.54,
+      "de"
+     ],
+     [
+      2.62,
+      2.94,
+      "l'or"
+     ]
+    ]
+   },
+   "r6": {
+    "text": "A U ! Du latin aurum.",
+    "file": "voice_gq1/13_r6.mp3",
+    "dur": 2.74,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "A"
+     ],
+     [
+      0.62,
+      0.78,
+      "U"
+     ],
+     [
+      1.233,
+      1.26,
+      "Du"
+     ],
+     [
+      1.46,
+      1.66,
+      "latin"
+     ],
+     [
+      1.9,
+      2.62,
+      "aurum."
+     ]
+    ]
+   },
+   "q7": {
+    "text": "Question sept ! Quel est le plus grand mammifère terrestre ?",
+    "file": "voice_gq1/14_q7.mp3",
+    "dur": 3.09,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "sept"
+     ],
+     [
+      1.1,
+      1.18,
+      "Quel"
+     ],
+     [
+      1.26,
+      1.3,
+      "est"
+     ],
+     [
+      1.34,
+      1.42,
+      "le"
+     ],
+     [
+      1.5,
+      1.66,
+      "plus"
+     ],
+     [
+      1.78,
+      1.9,
+      "grand"
+     ],
+     [
+      1.94,
+      2.38,
+      "mammifère"
+     ],
+     [
+      2.46,
+      2.94,
+      "terrestre"
+     ]
+    ]
+   },
+   "r7": {
+    "text": "L'éléphant d'Afrique ! Jusqu'à six tonnes.",
+    "file": "voice_gq1/15_r7.mp3",
+    "dur": 2.44,
+    "words": [
+     [
+      0.06,
+      0.46,
+      "L'éléphant"
+     ],
+     [
+      0.513,
+      0.94,
+      "d'Afrique"
+     ],
+     [
+      1.18,
+      1.58,
+      "Jusqu'à"
+     ],
+     [
+      1.66,
+      1.82,
+      "six"
+     ],
+     [
+      1.9,
+      2.34,
+      "tonnes."
+     ]
+    ]
+   },
+   "q8": {
+    "text": "Question huit ! En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "file": "voice_gq1/16_q8.mp3",
+    "dur": 4.21,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Question"
+     ],
+     [
+      0.38,
+      0.62,
+      "huit"
+     ],
+     [
+      1.02,
+      1.1,
+      "En"
+     ],
+     [
+      1.18,
+      1.34,
+      "quelle"
+     ],
+     [
+      1.42,
+      1.66,
+      "année"
+     ],
+     [
+      1.82,
+      2.06,
+      "l'homme"
+     ],
+     [
+      2.113,
+      2.3,
+      "a-t-il"
+     ],
+     [
+      2.38,
+      2.62,
+      "marché"
+     ],
+     [
+      2.7,
+      2.78,
+      "sur"
+     ],
+     [
+      2.86,
+      2.94,
+      "la"
+     ],
+     [
+      2.98,
+      3.18,
+      "Lune"
+     ],
+     [
+      3.26,
+      3.34,
+      "pour"
+     ],
+     [
+      3.42,
+      3.5,
+      "la"
+     ],
+     [
+      3.58,
+      3.82,
+      "première"
+     ],
+     [
+      3.9,
+      4.06,
+      "fois"
+     ]
+    ]
+   },
+   "r8": {
+    "text": "Mille neuf cent soixante-neuf ! Neil Armstrong, mission Apollo onze.",
+    "file": "voice_gq1/17_r8.mp3",
+    "dur": 3.88,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "Mille"
+     ],
+     [
+      0.22,
+      0.38,
+      "neuf"
+     ],
+     [
+      0.46,
+      0.54,
+      "cent"
+     ],
+     [
+      0.62,
+      1.18,
+      "soixante-neuf"
+     ],
+     [
+      1.66,
+      1.74,
+      "Neil"
+     ],
+     [
+      1.82,
+      2.38,
+      "Armstrong,"
+     ],
+     [
+      2.54,
+      2.7,
+      "mission"
+     ],
+     [
+      2.86,
+      3.18,
+      "Apollo"
+     ],
+     [
+      3.26,
+      3.78,
+      "onze."
+     ]
+    ]
+   },
+   "q9": {
+    "text": "Question neuf ! Quelle langue parle-t-on principalement au Brésil ?",
+    "file": "voice_gq1/18_q9.mp3",
+    "dur": 3.49,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Question"
+     ],
+     [
+      0.38,
+      0.62,
+      "neuf"
+     ],
+     [
+      1.02,
+      1.18,
+      "Quelle"
+     ],
+     [
+      1.26,
+      1.5,
+      "langue"
+     ],
+     [
+      1.58,
+      1.98,
+      "parle-t-on"
+     ],
+     [
+      2.06,
+      2.7,
+      "principalement"
+     ],
+     [
+      2.78,
+      2.86,
+      "au"
+     ],
+     [
+      2.94,
+      3.34,
+      "Brésil"
+     ]
+    ]
+   },
+   "r9": {
+    "text": "Le portugais ! Pas l'espagnol.",
+    "file": "voice_gq1/19_r9.mp3",
+    "dur": 2.06,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "Le"
+     ],
+     [
+      0.3,
+      0.78,
+      "portugais"
+     ],
+     [
+      1.207,
+      1.26,
+      "Pas"
+     ],
+     [
+      1.287,
+      1.98,
+      "l'espagnol."
+     ]
+    ]
+   },
+   "q10": {
+    "text": "Question dix ! Combien de cordes a une guitare classique ?",
+    "file": "voice_gq1/20_q10.mp3",
+    "dur": 3.09,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "dix"
+     ],
+     [
+      1.02,
+      1.26,
+      "Combien"
+     ],
+     [
+      1.34,
+      1.42,
+      "de"
+     ],
+     [
+      1.5,
+      1.82,
+      "cordes"
+     ],
+     [
+      1.86,
+      1.9,
+      "a"
+     ],
+     [
+      1.98,
+      2.06,
+      "une"
+     ],
+     [
+      2.14,
+      2.38,
+      "guitare"
+     ],
+     [
+      2.46,
+      2.94,
+      "classique"
+     ]
+    ]
+   },
+   "r10": {
+    "text": "Six cordes !",
+    "file": "voice_gq1/21_r10.mp3",
+    "dur": 0.89,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Six"
+     ],
+     [
+      0.38,
+      0.74,
+      "cordes"
+     ]
+    ]
+   },
+   "t1": {
+    "text": "[excited] Fin de l'échauffement ! Si tu as plus de huit, tu es chaud. On passe à la vitesse supérieure !",
+    "file": "voice_gq1/22_t1.mp3",
+    "dur": 4.637,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Fin"
+     ],
+     [
+      0.127,
+      0.167,
+      "de"
+     ],
+     [
+      0.194,
+      0.727,
+      "l'échauffement"
+     ],
+     [
+      1.02,
+      1.047,
+      "Si"
+     ],
+     [
+      1.127,
+      1.207,
+      "tu"
+     ],
+     [
+      1.287,
+      1.367,
+      "as"
+     ],
+     [
+      1.447,
+      1.527,
+      "plus"
+     ],
+     [
+      1.567,
+      1.607,
+      "de"
+     ],
+     [
+      1.687,
+      2.087,
+      "huit,"
+     ],
+     [
+      2.127,
+      2.167,
+      "tu"
+     ],
+     [
+      2.247,
+      2.407,
+      "es"
+     ],
+     [
+      2.447,
+      2.967,
+      "chaud."
+     ],
+     [
+      3.047,
+      3.127,
+      "On"
+     ],
+     [
+      3.18,
+      3.287,
+      "passe"
+     ],
+     [
+      3.367,
+      3.394,
+      "à"
+     ],
+     [
+      3.42,
+      3.447,
+      "la"
+     ],
+     [
+      3.607,
+      3.927,
+      "vitesse"
+     ],
+     [
+      4.007,
+      4.487,
+      "supérieure"
+     ]
+    ]
+   },
+   "m2": {
+    "text": "Manche deux : ça se corse !",
+    "file": "voice_gq1/23_m2.mp3",
+    "dur": 1.543,
+    "words": [
+     [
+      0.06,
+      0.273,
+      "Manche"
+     ],
+     [
+      0.313,
+      0.553,
+      "deux"
+     ],
+     [
+      0.806,
+      0.833,
+      "ça"
+     ],
+     [
+      0.913,
+      0.993,
+      "se"
+     ],
+     [
+      1.113,
+      1.393,
+      "corse"
+     ]
+    ]
+   },
+   "q11": {
+    "text": "Question onze ! Quel est le plus long fleuve de France ?",
+    "file": "voice_gq1/24_q11.mp3",
+    "dur": 2.797,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "onze"
+     ],
+     [
+      0.94,
+      1.047,
+      "Quel"
+     ],
+     [
+      1.087,
+      1.127,
+      "est"
+     ],
+     [
+      1.207,
+      1.287,
+      "le"
+     ],
+     [
+      1.407,
+      1.527,
+      "plus"
+     ],
+     [
+      1.607,
+      1.687,
+      "long"
+     ],
+     [
+      1.767,
+      2.087,
+      "fleuve"
+     ],
+     [
+      2.167,
+      2.247,
+      "de"
+     ],
+     [
+      2.447,
+      2.647,
+      "France"
+     ]
+    ]
+   },
+   "r11": {
+    "text": "La Loire ! Environ mille kilomètres.",
+    "file": "voice_gq1/25_r11.mp3",
+    "dur": 2.353,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "La"
+     ],
+     [
+      0.193,
+      0.593,
+      "Loire"
+     ],
+     [
+      0.86,
+      1.233,
+      "Environ"
+     ],
+     [
+      1.313,
+      1.473,
+      "mille"
+     ],
+     [
+      1.553,
+      2.273,
+      "kilomètres."
+     ]
+    ]
+   },
+   "q12": {
+    "text": "Question douze ! Qui a écrit Les Misérables ?",
+    "file": "voice_gq1/26_q12.mp3",
+    "dur": 2.37,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.54,
+      "douze"
+     ],
+     [
+      0.967,
+      1.02,
+      "Qui"
+     ],
+     [
+      1.1,
+      1.18,
+      "a"
+     ],
+     [
+      1.26,
+      1.5,
+      "écrit"
+     ],
+     [
+      1.58,
+      1.66,
+      "Les"
+     ],
+     [
+      1.74,
+      2.22,
+      "Misérables"
+     ]
+    ]
+   },
+   "r12": {
+    "text": "Victor Hugo !",
+    "file": "voice_gq1/27_r12.mp3",
+    "dur": 0.85,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Victor"
+     ],
+     [
+      0.46,
+      0.7,
+      "Hugo"
+     ]
+    ]
+   },
+   "q13": {
+    "text": "Question treize ! Quelle est la capitale du Brésil ?",
+    "file": "voice_gq1/28_q13.mp3",
+    "dur": 2.477,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.567,
+      "treize"
+     ],
+     [
+      0.927,
+      0.967,
+      "Quelle"
+     ],
+     [
+      1.047,
+      1.087,
+      "est"
+     ],
+     [
+      1.127,
+      1.287,
+      "la"
+     ],
+     [
+      1.367,
+      1.767,
+      "capitale"
+     ],
+     [
+      1.807,
+      1.847,
+      "du"
+     ],
+     [
+      1.927,
+      2.327,
+      "Brésil"
+     ]
+    ]
+   },
+   "r13": {
+    "text": "Brasília ! Pas Rio de Janeiro.",
+    "file": "voice_gq1/29_r13.mp3",
+    "dur": 2.1,
+    "words": [
+     [
+      0.06,
+      0.62,
+      "Brasília"
+     ],
+     [
+      0.967,
+      1.02,
+      "Pas"
+     ],
+     [
+      1.1,
+      1.26,
+      "Rio"
+     ],
+     [
+      1.3,
+      1.34,
+      "de"
+     ],
+     [
+      1.42,
+      2.06,
+      "Janeiro."
+     ]
+    ]
+   },
+   "q14": {
+    "text": "Question quatorze ! Combien de dents a un adulte, dents de sagesse comprises ?",
+    "file": "voice_gq1/30_q14.mp3",
+    "dur": 4.03,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Question"
+     ],
+     [
+      0.36,
+      0.76,
+      "quatorze"
+     ],
+     [
+      1.24,
+      1.4,
+      "Combien"
+     ],
+     [
+      1.48,
+      1.64,
+      "de"
+     ],
+     [
+      1.72,
+      1.88,
+      "dents"
+     ],
+     [
+      1.92,
+      1.96,
+      "a"
+     ],
+     [
+      2.04,
+      2.12,
+      "un"
+     ],
+     [
+      2.32,
+      2.76,
+      "adulte,"
+     ],
+     [
+      2.813,
+      2.92,
+      "dents"
+     ],
+     [
+      2.96,
+      3.0,
+      "de"
+     ],
+     [
+      3.08,
+      3.4,
+      "sagesse"
+     ],
+     [
+      3.48,
+      3.88,
+      "comprises"
+     ]
+    ]
+   },
+   "r14": {
+    "text": "Trente-deux !",
+    "file": "voice_gq1/31_r14.mp3",
+    "dur": 0.757,
+    "words": [
+     [
+      0.06,
+      0.607,
+      "Trente-deux"
+     ]
+    ]
+   },
+   "q15": {
+    "text": "Question quinze ! Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+    "file": "voice_gq1/32_q15.mp3",
+    "dur": 3.837,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.327,
+      0.567,
+      "quinze"
+     ],
+     [
+      0.94,
+      1.127,
+      "Quel"
+     ],
+     [
+      1.207,
+      1.447,
+      "gaz"
+     ],
+     [
+      1.527,
+      1.607,
+      "les"
+     ],
+     [
+      1.647,
+      1.927,
+      "plantes"
+     ],
+     [
+      2.047,
+      2.647,
+      "absorbent-elles"
+     ],
+     [
+      2.727,
+      2.807,
+      "pour"
+     ],
+     [
+      2.847,
+      2.887,
+      "la"
+     ],
+     [
+      2.967,
+      3.687,
+      "photosynthèse"
+     ]
+    ]
+   },
+   "r15": {
+    "text": "Le dioxyde de carbone ! Et elles rejettent de l'oxygène.",
+    "file": "voice_gq1/33_r15.mp3",
+    "dur": 3.207,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.647,
+      "dioxyde"
+     ],
+     [
+      0.687,
+      0.727,
+      "de"
+     ],
+     [
+      0.807,
+      1.207,
+      "carbone"
+     ],
+     [
+      1.5,
+      1.527,
+      "Et"
+     ],
+     [
+      1.607,
+      1.687,
+      "elles"
+     ],
+     [
+      1.767,
+      2.167,
+      "rejettent"
+     ],
+     [
+      2.207,
+      2.247,
+      "de"
+     ],
+     [
+      2.274,
+      3.127,
+      "l'oxygène."
+     ]
+    ]
+   },
+   "q16": {
+    "text": "Question seize ! Quel pays a offert la statue de la Liberté aux États-Unis ?",
+    "file": "voice_gq1/34_q16.mp3",
+    "dur": 4.067,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.38,
+      0.62,
+      "seize"
+     ],
+     [
+      0.993,
+      1.18,
+      "Quel"
+     ],
+     [
+      1.22,
+      1.5,
+      "pays"
+     ],
+     [
+      1.58,
+      1.66,
+      "a"
+     ],
+     [
+      1.74,
+      1.9,
+      "offert"
+     ],
+     [
+      1.94,
+      1.98,
+      "la"
+     ],
+     [
+      2.06,
+      2.38,
+      "statue"
+     ],
+     [
+      2.42,
+      2.46,
+      "de"
+     ],
+     [
+      2.5,
+      2.54,
+      "la"
+     ],
+     [
+      2.62,
+      3.1,
+      "Liberté"
+     ],
+     [
+      3.18,
+      3.26,
+      "aux"
+     ],
+     [
+      3.34,
+      3.94,
+      "États-Unis"
+     ]
+    ]
+   },
+   "r16": {
+    "text": "La France ! En mille huit cent quatre-vingt-six.",
+    "file": "voice_gq1/35_r16.mp3",
+    "dur": 2.367,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.567,
+      "France"
+     ],
+     [
+      0.834,
+      0.887,
+      "En"
+     ],
+     [
+      0.967,
+      1.047,
+      "mille"
+     ],
+     [
+      1.087,
+      1.167,
+      "huit"
+     ],
+     [
+      1.207,
+      1.287,
+      "cent"
+     ],
+     [
+      1.367,
+      2.327,
+      "quatre-vingt-six."
+     ]
+    ]
+   },
+   "q17": {
+    "text": "Question dix-sept ! Quel est l'os le plus long du corps humain ?",
+    "file": "voice_gq1/36_q17.mp3",
+    "dur": 2.91,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Question"
+     ],
+     [
+      0.36,
+      0.76,
+      "dix-sept"
+     ],
+     [
+      1.133,
+      1.24,
+      "Quel"
+     ],
+     [
+      1.28,
+      1.32,
+      "est"
+     ],
+     [
+      1.4,
+      1.64,
+      "l'os"
+     ],
+     [
+      1.72,
+      1.8,
+      "le"
+     ],
+     [
+      1.88,
+      1.96,
+      "plus"
+     ],
+     [
+      2.04,
+      2.2,
+      "long"
+     ],
+     [
+      2.28,
+      2.36,
+      "du"
+     ],
+     [
+      2.44,
+      2.56,
+      "corps"
+     ],
+     [
+      2.6,
+      2.76,
+      "humain"
+     ]
+    ]
+   },
+   "r17": {
+    "text": "Le fémur, l'os de la cuisse !",
+    "file": "voice_gq1/37_r17.mp3",
+    "dur": 1.757,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.807,
+      "fémur,"
+     ],
+     [
+      0.847,
+      1.047,
+      "l'os"
+     ],
+     [
+      1.087,
+      1.127,
+      "de"
+     ],
+     [
+      1.167,
+      1.207,
+      "la"
+     ],
+     [
+      1.287,
+      1.607,
+      "cuisse"
+     ]
+    ]
+   },
+   "q18": {
+    "text": "Question dix-huit ! Dans quelle ville se trouve le musée du Prado ?",
+    "file": "voice_gq1/38_q18.mp3",
+    "dur": 3.197,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.647,
+      "dix-huit"
+     ],
+     [
+      1.074,
+      1.127,
+      "Dans"
+     ],
+     [
+      1.207,
+      1.367,
+      "quelle"
+     ],
+     [
+      1.447,
+      1.607,
+      "ville"
+     ],
+     [
+      1.687,
+      1.767,
+      "se"
+     ],
+     [
+      1.847,
+      2.087,
+      "trouve"
+     ],
+     [
+      2.127,
+      2.167,
+      "le"
+     ],
+     [
+      2.247,
+      2.487,
+      "musée"
+     ],
+     [
+      2.567,
+      2.647,
+      "du"
+     ],
+     [
+      2.687,
+      3.047,
+      "Prado"
+     ]
+    ]
+   },
+   "r18": {
+    "text": "Madrid !",
+    "file": "voice_gq1/39_r18.mp3",
+    "dur": 0.53,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Madrid"
+     ]
+    ]
+   },
+   "q19": {
+    "text": "Question dix-neuf ! Quel compositeur a continué à composer après être devenu sourd ?",
+    "file": "voice_gq1/40_q19.mp3",
+    "dur": 5.17,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Question"
+     ],
+     [
+      0.54,
+      1.02,
+      "dix-neuf"
+     ],
+     [
+      1.5,
+      1.66,
+      "Quel"
+     ],
+     [
+      1.94,
+      2.3,
+      "compositeur"
+     ],
+     [
+      2.46,
+      2.54,
+      "a"
+     ],
+     [
+      2.62,
+      3.02,
+      "continué"
+     ],
+     [
+      3.06,
+      3.1,
+      "à"
+     ],
+     [
+      3.18,
+      3.66,
+      "composer"
+     ],
+     [
+      3.74,
+      4.06,
+      "après"
+     ],
+     [
+      4.18,
+      4.3,
+      "être"
+     ],
+     [
+      4.34,
+      4.62,
+      "devenu"
+     ],
+     [
+      4.7,
+      5.02,
+      "sourd"
+     ]
+    ]
+   },
+   "r19": {
+    "text": "Beethoven !",
+    "file": "voice_gq1/41_r19.mp3",
+    "dur": 0.77,
+    "words": [
+     [
+      0.06,
+      0.62,
+      "Beethoven"
+     ]
+    ]
+   },
+   "q20": {
+    "text": "Question vingt ! Quelle est la monnaie du Japon ?",
+    "file": "voice_gq1/42_q20.mp3",
+    "dur": 2.45,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Question"
+     ],
+     [
+      0.54,
+      0.7,
+      "vingt"
+     ],
+     [
+      1.1,
+      1.26,
+      "Quelle"
+     ],
+     [
+      1.3,
+      1.34,
+      "est"
+     ],
+     [
+      1.38,
+      1.42,
+      "la"
+     ],
+     [
+      1.58,
+      1.82,
+      "monnaie"
+     ],
+     [
+      1.86,
+      1.9,
+      "du"
+     ],
+     [
+      1.98,
+      2.3,
+      "Japon"
+     ]
+    ]
+   },
+   "r20": {
+    "text": "Le yen !",
+    "file": "voice_gq1/43_r20.mp3",
+    "dur": 0.663,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "Le"
+     ],
+     [
+      0.193,
+      0.513,
+      "yen"
+     ]
+    ]
+   },
+   "t2": {
+    "text": "[excited] Vingt questions ! Tu as plus de quinze ? Tu es dans le haut du tableau. Maintenant… place aux experts.",
+    "file": "voice_gq1/44_t2.mp3",
+    "dur": 5.28,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Vingt"
+     ],
+     [
+      0.3,
+      0.7,
+      "questions"
+     ],
+     [
+      0.993,
+      1.02,
+      "Tu"
+     ],
+     [
+      1.06,
+      1.1,
+      "as"
+     ],
+     [
+      1.18,
+      1.26,
+      "plus"
+     ],
+     [
+      1.3,
+      1.34,
+      "de"
+     ],
+     [
+      1.42,
+      1.58,
+      "quinze"
+     ],
+     [
+      1.953,
+      1.98,
+      "Tu"
+     ],
+     [
+      2.06,
+      2.1,
+      "es"
+     ],
+     [
+      2.14,
+      2.22,
+      "dans"
+     ],
+     [
+      2.3,
+      2.38,
+      "le"
+     ],
+     [
+      2.433,
+      2.54,
+      "haut"
+     ],
+     [
+      2.62,
+      2.7,
+      "du"
+     ],
+     [
+      2.82,
+      3.34,
+      "tableau."
+     ],
+     [
+      3.42,
+      4.06,
+      "Maintenant…"
+     ],
+     [
+      4.18,
+      4.3,
+      "place"
+     ],
+     [
+      4.34,
+      4.38,
+      "aux"
+     ],
+     [
+      4.46,
+      5.26,
+      "experts."
+     ]
+    ]
+   },
+   "m3": {
+    "text": "Manche trois : expert !",
+    "file": "voice_gq1/45_m3.mp3",
+    "dur": 1.57,
+    "words": [
+     [
+      0.02,
+      0.22,
+      "Manche"
+     ],
+     [
+      0.3,
+      0.46,
+      "trois"
+     ],
+     [
+      1.233,
+      1.42,
+      "expert"
+     ]
+    ]
+   },
+   "q21": {
+    "text": "Question vingt et un ! Quel est le plus petit pays du monde ?",
+    "file": "voice_gq1/46_q21.mp3",
+    "dur": 2.877,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.447,
+      "vingt"
+     ],
+     [
+      0.487,
+      0.567,
+      "et"
+     ],
+     [
+      0.727,
+      0.887,
+      "un"
+     ],
+     [
+      1.1,
+      1.207,
+      "Quel"
+     ],
+     [
+      1.247,
+      1.287,
+      "est"
+     ],
+     [
+      1.367,
+      1.447,
+      "le"
+     ],
+     [
+      1.527,
+      1.687,
+      "plus"
+     ],
+     [
+      1.807,
+      2.007,
+      "petit"
+     ],
+     [
+      2.087,
+      2.327,
+      "pays"
+     ],
+     [
+      2.367,
+      2.407,
+      "du"
+     ],
+     [
+      2.487,
+      2.727,
+      "monde"
+     ]
+    ]
+   },
+   "r21": {
+    "text": "Le Vatican ! Moins d'un demi-kilomètre carré.",
+    "file": "voice_gq1/47_r21.mp3",
+    "dur": 2.887,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.167,
+      0.647,
+      "Vatican"
+     ],
+     [
+      1.02,
+      1.207,
+      "Moins"
+     ],
+     [
+      1.287,
+      1.447,
+      "d'un"
+     ],
+     [
+      1.527,
+      2.167,
+      "demi-kilomètre"
+     ],
+     [
+      2.247,
+      2.807,
+      "carré."
+     ]
+    ]
+   },
+   "q22": {
+    "text": "Question vingt-deux ! Quel élément chimique a pour symbole K ?",
+    "file": "voice_gq1/48_q22.mp3",
+    "dur": 3.17,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.82,
+      "vingt-deux"
+     ],
+     [
+      1.073,
+      1.18,
+      "Quel"
+     ],
+     [
+      1.26,
+      1.5,
+      "élément"
+     ],
+     [
+      1.58,
+      1.98,
+      "chimique"
+     ],
+     [
+      2.02,
+      2.06,
+      "a"
+     ],
+     [
+      2.14,
+      2.22,
+      "pour"
+     ],
+     [
+      2.3,
+      2.62,
+      "symbole"
+     ],
+     [
+      2.86,
+      3.02,
+      "K"
+     ]
+    ]
+   },
+   "r22": {
+    "text": "Le potassium ! Du latin kalium.",
+    "file": "voice_gq1/49_r22.mp3",
+    "dur": 2.487,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.807,
+      "potassium"
+     ],
+     [
+      1.1,
+      1.127,
+      "Du"
+     ],
+     [
+      1.207,
+      1.527,
+      "latin"
+     ],
+     [
+      1.687,
+      2.407,
+      "kalium."
+     ]
+    ]
+   },
+   "q23": {
+    "text": "Question vingt-trois ! En quelle année le mur de Berlin est-il tombé ?",
+    "file": "voice_gq1/50_q23.mp3",
+    "dur": 3.25,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.38,
+      0.9,
+      "vingt-trois"
+     ],
+     [
+      1.207,
+      1.26,
+      "En"
+     ],
+     [
+      1.34,
+      1.42,
+      "quelle"
+     ],
+     [
+      1.54,
+      1.66,
+      "année"
+     ],
+     [
+      1.74,
+      1.82,
+      "le"
+     ],
+     [
+      1.9,
+      2.06,
+      "mur"
+     ],
+     [
+      2.1,
+      2.14,
+      "de"
+     ],
+     [
+      2.22,
+      2.54,
+      "Berlin"
+     ],
+     [
+      2.62,
+      2.86,
+      "est-il"
+     ],
+     [
+      2.913,
+      3.1,
+      "tombé"
+     ]
+    ]
+   },
+   "r23": {
+    "text": "Mille neuf cent quatre-vingt-neuf !",
+    "file": "voice_gq1/51_r23.mp3",
+    "dur": 1.25,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "Mille"
+     ],
+     [
+      0.22,
+      0.38,
+      "neuf"
+     ],
+     [
+      0.46,
+      0.54,
+      "cent"
+     ],
+     [
+      0.62,
+      1.1,
+      "quatre-vingt-neuf"
+     ]
+    ]
+   },
+   "q24": {
+    "text": "Question vingt-quatre ! Quelle est, environ, la vitesse de la lumière ?",
+    "file": "voice_gq1/52_q24.mp3",
+    "dur": 3.357,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.727,
+      "vingt-quatre"
+     ],
+     [
+      1.1,
+      1.287,
+      "Quelle"
+     ],
+     [
+      1.327,
+      1.527,
+      "est,"
+     ],
+     [
+      1.607,
+      2.167,
+      "environ,"
+     ],
+     [
+      2.207,
+      2.247,
+      "la"
+     ],
+     [
+      2.327,
+      2.647,
+      "vitesse"
+     ],
+     [
+      2.687,
+      2.727,
+      "de"
+     ],
+     [
+      2.767,
+      2.807,
+      "la"
+     ],
+     [
+      2.887,
+      3.207,
+      "lumière"
+     ]
+    ]
+   },
+   "r24": {
+    "text": "Trois cent mille kilomètres par seconde !",
+    "file": "voice_gq1/53_r24.mp3",
+    "dur": 1.943,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Trois"
+     ],
+     [
+      0.273,
+      0.353,
+      "cent"
+     ],
+     [
+      0.513,
+      0.593,
+      "mille"
+     ],
+     [
+      0.753,
+      1.233,
+      "kilomètres"
+     ],
+     [
+      1.273,
+      1.313,
+      "par"
+     ],
+     [
+      1.393,
+      1.793,
+      "seconde"
+     ]
+    ]
+   },
+   "q25": {
+    "text": "Question vingt-cinq ! Quel pays compte le plus de fuseaux horaires ?",
+    "file": "voice_gq1/54_q25.mp3",
+    "dur": 3.354,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.727,
+      "vingt-cinq"
+     ],
+     [
+      1.18,
+      1.287,
+      "Quel"
+     ],
+     [
+      1.367,
+      1.607,
+      "pays"
+     ],
+     [
+      1.687,
+      1.927,
+      "compte"
+     ],
+     [
+      2.007,
+      2.087,
+      "le"
+     ],
+     [
+      2.207,
+      2.327,
+      "plus"
+     ],
+     [
+      2.407,
+      2.487,
+      "de"
+     ],
+     [
+      2.607,
+      2.807,
+      "fuseaux"
+     ],
+     [
+      2.887,
+      3.207,
+      "horaires"
+     ]
+    ]
+   },
+   "r25": {
+    "text": "La France ! Douze fuseaux, grâce à l'outre-mer. Plus que la Russie !",
+    "file": "voice_gq1/55_r25.mp3",
+    "dur": 3.517,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.567,
+      "France"
+     ],
+     [
+      0.887,
+      1.047,
+      "Douze"
+     ],
+     [
+      1.127,
+      1.607,
+      "fuseaux,"
+     ],
+     [
+      1.647,
+      1.847,
+      "grâce"
+     ],
+     [
+      1.874,
+      1.9,
+      "à"
+     ],
+     [
+      1.927,
+      2.647,
+      "l'outre-mer."
+     ],
+     [
+      2.727,
+      2.807,
+      "Plus"
+     ],
+     [
+      2.887,
+      2.967,
+      "que"
+     ],
+     [
+      3.007,
+      3.047,
+      "la"
+     ],
+     [
+      3.167,
+      3.367,
+      "Russie"
+     ]
+    ]
+   },
+   "q26": {
+    "text": "Question vingt-six ! Qui a peint La Nuit étoilée ?",
+    "file": "voice_gq1/56_q26.mp3",
+    "dur": 2.637,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.727,
+      "vingt-six"
+     ],
+     [
+      1.18,
+      1.207,
+      "Qui"
+     ],
+     [
+      1.287,
+      1.447,
+      "a"
+     ],
+     [
+      1.487,
+      1.687,
+      "peint"
+     ],
+     [
+      1.767,
+      1.847,
+      "La"
+     ],
+     [
+      1.927,
+      2.087,
+      "Nuit"
+     ],
+     [
+      2.167,
+      2.487,
+      "étoilée"
+     ]
+    ]
+   },
+   "r26": {
+    "text": "Vincent Van Gogh !",
+    "file": "voice_gq1/57_r26.mp3",
+    "dur": 0.93,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Vincent"
+     ],
+     [
+      0.3,
+      0.46,
+      "Van"
+     ],
+     [
+      0.5,
+      0.78,
+      "Gogh"
+     ]
+    ]
+   },
+   "q27": {
+    "text": "Question vingt-sept ! Quelle est la capitale de la Mongolie ?",
+    "file": "voice_gq1/58_q27.mp3",
+    "dur": 2.713,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.327,
+      0.727,
+      "vingt-sept"
+     ],
+     [
+      1.1,
+      1.207,
+      "Quelle"
+     ],
+     [
+      1.247,
+      1.287,
+      "est"
+     ],
+     [
+      1.367,
+      1.407,
+      "la"
+     ],
+     [
+      1.447,
+      1.847,
+      "capitale"
+     ],
+     [
+      1.927,
+      2.007,
+      "de"
+     ],
+     [
+      2.047,
+      2.087,
+      "la"
+     ],
+     [
+      2.167,
+      2.567,
+      "Mongolie"
+     ]
+    ]
+   },
+   "r27": {
+    "text": "Oulan-Bator !",
+    "file": "voice_gq1/59_r27.mp3",
+    "dur": 0.957,
+    "words": [
+     [
+      0.06,
+      0.807,
+      "Oulan-Bator"
+     ]
+    ]
+   },
+   "q28": {
+    "text": "Question vingt-huit ! Quel est l'organe interne le plus lourd du corps humain ?",
+    "file": "voice_gq1/60_q28.mp3",
+    "dur": 3.594,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.327,
+      0.727,
+      "vingt-huit"
+     ],
+     [
+      1.1,
+      1.167,
+      "Quel"
+     ],
+     [
+      1.207,
+      1.287,
+      "est"
+     ],
+     [
+      1.314,
+      1.607,
+      "l'organe"
+     ],
+     [
+      1.767,
+      2.167,
+      "interne"
+     ],
+     [
+      2.247,
+      2.327,
+      "le"
+     ],
+     [
+      2.407,
+      2.567,
+      "plus"
+     ],
+     [
+      2.647,
+      2.887,
+      "lourd"
+     ],
+     [
+      2.927,
+      2.967,
+      "du"
+     ],
+     [
+      3.047,
+      3.207,
+      "corps"
+     ],
+     [
+      3.287,
+      3.447,
+      "humain"
+     ]
+    ]
+   },
+   "r28": {
+    "text": "Le foie ! Environ un kilo et demi.",
+    "file": "voice_gq1/61_r28.mp3",
+    "dur": 2.157,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.487,
+      "foie"
+     ],
+     [
+      0.834,
+      1.207,
+      "Environ"
+     ],
+     [
+      1.287,
+      1.367,
+      "un"
+     ],
+     [
+      1.447,
+      1.607,
+      "kilo"
+     ],
+     [
+      1.647,
+      1.687,
+      "et"
+     ],
+     [
+      1.727,
+      2.007,
+      "demi."
+     ]
+    ]
+   },
+   "t3": {
+    "text": "[whispers] Et maintenant… la finale. Deux questions. Presque personne ne les trouve.",
+    "file": "voice_gq1/62_t3.mp3",
+    "dur": 4.61,
+    "words": [
+     [
+      0.06,
+      0.073,
+      "Et"
+     ],
+     [
+      0.153,
+      0.953,
+      "maintenant…"
+     ],
+     [
+      0.993,
+      1.033,
+      "la"
+     ],
+     [
+      1.113,
+      1.593,
+      "finale."
+     ],
+     [
+      1.913,
+      2.033,
+      "Deux"
+     ],
+     [
+      2.073,
+      2.633,
+      "questions."
+     ],
+     [
+      2.793,
+      3.113,
+      "Presque"
+     ],
+     [
+      3.273,
+      3.673,
+      "personne"
+     ],
+     [
+      3.713,
+      3.753,
+      "ne"
+     ],
+     [
+      3.833,
+      3.913,
+      "les"
+     ],
+     [
+      3.953,
+      4.473,
+      "trouve."
+     ]
+    ]
+   },
+   "q29": {
+    "text": "Question vingt-neuf ! Quel pays compte le plus d'îles au monde ?",
+    "file": "voice_gq1/63_q29.mp3",
+    "dur": 3.056,
+    "words": [
+     [
+      0.06,
+      0.106,
+      "Question"
+     ],
+     [
+      0.186,
+      0.666,
+      "vingt-neuf"
+     ],
+     [
+      1.119,
+      1.226,
+      "Quel"
+     ],
+     [
+      1.306,
+      1.546,
+      "pays"
+     ],
+     [
+      1.626,
+      1.866,
+      "compte"
+     ],
+     [
+      1.906,
+      1.946,
+      "le"
+     ],
+     [
+      2.026,
+      2.266,
+      "plus"
+     ],
+     [
+      2.346,
+      2.506,
+      "d'îles"
+     ],
+     [
+      2.546,
+      2.586,
+      "au"
+     ],
+     [
+      2.666,
+      2.906,
+      "monde"
+     ]
+    ]
+   },
+   "r29": {
+    "text": "La Suède ! Plus de deux cent soixante mille îles.",
+    "file": "voice_gq1/64_r29.mp3",
+    "dur": 2.853,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "La"
+     ],
+     [
+      0.193,
+      0.593,
+      "Suède"
+     ],
+     [
+      0.86,
+      0.913,
+      "Plus"
+     ],
+     [
+      0.993,
+      1.233,
+      "de"
+     ],
+     [
+      1.313,
+      1.393,
+      "deux"
+     ],
+     [
+      1.553,
+      1.633,
+      "cent"
+     ],
+     [
+      1.713,
+      2.033,
+      "soixante"
+     ],
+     [
+      2.113,
+      2.273,
+      "mille"
+     ],
+     [
+      2.353,
+      2.833,
+      "îles."
+     ]
+    ]
+   },
+   "q30": {
+    "text": "Dernière question ! Combien de temps met la lumière du Soleil pour arriver jusqu'à nous ?",
+    "file": "voice_gq1/65_q30.mp3",
+    "dur": 3.89,
+    "words": [
+     [
+      0.02,
+      0.3,
+      "Dernière"
+     ],
+     [
+      0.38,
+      0.7,
+      "question"
+     ],
+     [
+      1.1,
+      1.26,
+      "Combien"
+     ],
+     [
+      1.34,
+      1.42,
+      "de"
+     ],
+     [
+      1.5,
+      1.66,
+      "temps"
+     ],
+     [
+      1.74,
+      1.82,
+      "met"
+     ],
+     [
+      1.86,
+      1.9,
+      "la"
+     ],
+     [
+      1.98,
+      2.22,
+      "lumière"
+     ],
+     [
+      2.3,
+      2.34,
+      "du"
+     ],
+     [
+      2.38,
+      2.7,
+      "Soleil"
+     ],
+     [
+      2.78,
+      2.94,
+      "pour"
+     ],
+     [
+      3.02,
+      3.34,
+      "arriver"
+     ],
+     [
+      3.393,
+      3.58,
+      "jusqu'à"
+     ],
+     [
+      3.66,
+      3.74,
+      "nous"
+     ]
+    ]
+   },
+   "r30": {
+    "text": "Environ huit minutes ! Tu vois le Soleil tel qu'il était il y a huit minutes.",
+    "file": "voice_gq1/66_r30.mp3",
+    "dur": 4.073,
+    "words": [
+     [
+      0.06,
+      0.433,
+      "Environ"
+     ],
+     [
+      0.593,
+      0.673,
+      "huit"
+     ],
+     [
+      0.753,
+      1.073,
+      "minutes"
+     ],
+     [
+      1.42,
+      1.473,
+      "Tu"
+     ],
+     [
+      1.513,
+      1.633,
+      "vois"
+     ],
+     [
+      1.673,
+      1.713,
+      "le"
+     ],
+     [
+      1.793,
+      2.193,
+      "Soleil"
+     ],
+     [
+      2.273,
+      2.353,
+      "tel"
+     ],
+     [
+      2.433,
+      2.513,
+      "qu'il"
+     ],
+     [
+      2.593,
+      2.913,
+      "était"
+     ],
+     [
+      2.953,
+      2.993,
+      "il"
+     ],
+     [
+      3.073,
+      3.113,
+      "y"
+     ],
+     [
+      3.153,
+      3.233,
+      "a"
+     ],
+     [
+      3.313,
+      3.393,
+      "huit"
+     ],
+     [
+      3.473,
+      4.033,
+      "minutes."
+     ]
+    ]
+   },
+   "outro": {
+    "text": "[excited] C'est terminé ! Alors, ton score sur trente ? Moins de dix : débutant. Jusqu'à vingt : bon niveau. Jusqu'à vingt-sept : expert. Et au-dessus… tu es une légende ! Dis-le en commentaire, abonne-toi, et viens rejouer sur notre site : lien en description !",
+    "file": "voice_gq1/67_outro.mp3",
+    "dur": 14.27,
+    "words": [
+     [
+      0.04,
+      0.2,
+      "C'est"
+     ],
+     [
+      0.36,
+      0.68,
+      "terminé"
+     ],
+     [
+      1.107,
+      1.56,
+      "Alors,"
+     ],
+     [
+      1.6,
+      1.64,
+      "ton"
+     ],
+     [
+      1.72,
+      1.88,
+      "score"
+     ],
+     [
+      1.96,
+      2.04,
+      "sur"
+     ],
+     [
+      2.12,
+      2.36,
+      "trente"
+     ],
+     [
+      2.733,
+      2.84,
+      "Moins"
+     ],
+     [
+      2.92,
+      3.0,
+      "de"
+     ],
+     [
+      3.04,
+      3.32,
+      "dix"
+     ],
+     [
+      3.667,
+      4.28,
+      "débutant."
+     ],
+     [
+      4.32,
+      4.68,
+      "Jusqu'à"
+     ],
+     [
+      4.76,
+      5.04,
+      "vingt"
+     ],
+     [
+      5.293,
+      5.32,
+      "bon"
+     ],
+     [
+      5.4,
+      5.987,
+      "niveau."
+     ],
+     [
+      6.013,
+      6.28,
+      "Jusqu'à"
+     ],
+     [
+      6.36,
+      6.76,
+      "vingt-sept"
+     ],
+     [
+      7.16,
+      7.88,
+      "expert."
+     ],
+     [
+      7.96,
+      8.04,
+      "Et"
+     ],
+     [
+      8.08,
+      8.76,
+      "au-dessus…"
+     ],
+     [
+      8.84,
+      8.92,
+      "tu"
+     ],
+     [
+      9.0,
+      9.08,
+      "es"
+     ],
+     [
+      9.2,
+      9.32,
+      "une"
+     ],
+     [
+      9.373,
+      9.8,
+      "légende"
+     ],
+     [
+      10.12,
+      10.28,
+      "Dis-le"
+     ],
+     [
+      10.36,
+      10.44,
+      "en"
+     ],
+     [
+      10.6,
+      11.16,
+      "commentaire,"
+     ],
+     [
+      11.24,
+      11.853,
+      "abonne-toi,"
+     ],
+     [
+      11.907,
+      11.96,
+      "et"
+     ],
+     [
+      12.04,
+      12.2,
+      "viens"
+     ],
+     [
+      12.24,
+      12.44,
+      "rejouer"
+     ],
+     [
+      12.52,
+      12.6,
+      "sur"
+     ],
+     [
+      12.68,
+      12.84,
+      "notre"
+     ],
+     [
+      12.92,
+      13.16,
+      "site"
+     ],
+     [
+      13.507,
+      13.56,
+      "lien"
+     ],
+     [
+      13.6,
+      13.64,
+      "en"
+     ],
+     [
+      13.88,
+      14.12,
+      "description"
+     ]
+    ]
+   }
+  }
+ }
+}

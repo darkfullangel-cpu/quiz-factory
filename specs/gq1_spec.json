@@ -1,0 +1,444 @@
+{
+ "title": "30 questions de culture G : arriveras-tu jusqu'à la finale ?",
+ "hook": [
+  "LE GRAND QUIZ",
+  "30 QUESTIONS • 4 MANCHES"
+ ],
+ "hook2_word": 5,
+ "theme": "fete",
+ "logo_sub": "LE GRAND QUIZ",
+ "questions": [
+  {
+   "q": "Combien de côtés a un hexagone ?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "6 côtés, comme les alvéoles d'une ruche !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quelle planète est surnommée la planète rouge ?",
+   "choices": [
+    "Vénus",
+    "Jupiter",
+    "Mars",
+    "Saturne"
+   ],
+   "answer": 2,
+   "explain": "Mars : sa couleur vient de la rouille !",
+   "palette": "royal"
+  },
+  {
+   "q": "Dans quel pays se trouve Marrakech ?",
+   "choices": [
+    "Maroc",
+    "Tunisie",
+    "Algérie",
+    "Égypte"
+   ],
+   "answer": 0,
+   "explain": "Le Maroc !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Qui a peint La Joconde ?",
+   "choices": [
+    "Michel-Ange",
+    "Raphaël",
+    "Botticelli",
+    "Léonard de Vinci"
+   ],
+   "answer": 3,
+   "explain": "Léonard de Vinci. Elle est au Louvre !",
+   "palette": "ice"
+  },
+  {
+   "q": "Combien de joueurs une équipe de foot aligne-t-elle sur le terrain ?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "11, gardien compris !",
+   "palette": "vice"
+  },
+  {
+   "q": "Quel est le symbole chimique de l'or ?",
+   "choices": [
+    "Ag",
+    "Au",
+    "Or",
+    "Go"
+   ],
+   "answer": 1,
+   "explain": "Au, du latin aurum !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel est le plus grand mammifère terrestre ?",
+   "choices": [
+    "Girafe",
+    "Rhinocéros blanc",
+    "Hippopotame",
+    "Éléphant d'Afrique"
+   ],
+   "answer": 3,
+   "explain": "L'éléphant d'Afrique : jusqu'à 6 tonnes !",
+   "palette": "neon"
+  },
+  {
+   "q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+   "choices": [
+    "1969",
+    "1961",
+    "1972",
+    "1965"
+   ],
+   "answer": 0,
+   "explain": "1969, avec Neil Armstrong (Apollo 11) !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quelle langue parle-t-on principalement au Brésil ?",
+   "choices": [
+    "Espagnol",
+    "Anglais",
+    "Portugais",
+    "Français"
+   ],
+   "answer": 2,
+   "explain": "Le portugais, pas l'espagnol !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de cordes a une guitare classique ?",
+   "choices": [
+    "6",
+    "4",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "6 cordes !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel est le plus long fleuve de France ?",
+   "choices": [
+    "Seine",
+    "Rhône",
+    "Loire",
+    "Garonne"
+   ],
+   "answer": 2,
+   "explain": "La Loire : environ 1 000 km !",
+   "palette": "gold"
+  },
+  {
+   "q": "Qui a écrit Les Misérables ?",
+   "choices": [
+    "Émile Zola",
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Alexandre Dumas"
+   ],
+   "answer": 1,
+   "explain": "Victor Hugo !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle est la capitale du Brésil ?",
+   "choices": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador",
+    "Brasília"
+   ],
+   "answer": 3,
+   "explain": "Brasília, pas Rio !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Combien de dents a un adulte, dents de sagesse comprises ?",
+   "choices": [
+    "32",
+    "28",
+    "30",
+    "36"
+   ],
+   "answer": 0,
+   "explain": "32 dents !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "choices": [
+    "Oxygène",
+    "Dioxyde de carbone",
+    "Azote",
+    "Hélium"
+   ],
+   "answer": 1,
+   "explain": "Le CO2, et elles rejettent de l'oxygène !",
+   "palette": "vice"
+  },
+  {
+   "q": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+   "choices": [
+    "Royaume-Uni",
+    "Espagne",
+    "France",
+    "Italie"
+   ],
+   "answer": 2,
+   "explain": "La France, en 1886 !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quel est l'os le plus long du corps humain ?",
+   "choices": [
+    "Fémur",
+    "Tibia",
+    "Humérus",
+    "Péroné"
+   ],
+   "answer": 0,
+   "explain": "Le fémur, l'os de la cuisse !",
+   "palette": "neon"
+  },
+  {
+   "q": "Dans quelle ville se trouve le musée du Prado ?",
+   "choices": [
+    "Barcelone",
+    "Lisbonne",
+    "Séville",
+    "Madrid"
+   ],
+   "answer": 3,
+   "explain": "Madrid !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel compositeur a continué à composer après être devenu sourd ?",
+   "choices": [
+    "Mozart",
+    "Beethoven",
+    "Bach",
+    "Chopin"
+   ],
+   "answer": 1,
+   "explain": "Beethoven !",
+   "palette": "sky"
+  },
+  {
+   "q": "Quelle est la monnaie du Japon ?",
+   "choices": [
+    "Won",
+    "Yuan",
+    "Yen",
+    "Roupie"
+   ],
+   "answer": 2,
+   "explain": "Le yen !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel est le plus petit pays du monde ?",
+   "choices": [
+    "Vatican",
+    "Monaco",
+    "Saint-Marin",
+    "Liechtenstein"
+   ],
+   "answer": 0,
+   "explain": "Le Vatican : moins de 0,5 km² !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel élément chimique a pour symbole K ?",
+   "choices": [
+    "Krypton",
+    "Calcium",
+    "Carbone",
+    "Potassium"
+   ],
+   "answer": 3,
+   "explain": "Le potassium, du latin kalium !",
+   "palette": "royal"
+  },
+  {
+   "q": "En quelle année le mur de Berlin est-il tombé ?",
+   "choices": [
+    "1987",
+    "1989",
+    "1991",
+    "1985"
+   ],
+   "answer": 1,
+   "explain": "1989 !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Quelle est, environ, la vitesse de la lumière ?",
+   "choices": [
+    "30 000 km/s",
+    "3 000 km/s",
+    "300 000 km/s",
+    "3 millions de km/s"
+   ],
+   "answer": 2,
+   "explain": "300 000 km par seconde !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quel pays compte le plus de fuseaux horaires ?",
+   "choices": [
+    "France",
+    "Russie",
+    "États-Unis",
+    "Chine"
+   ],
+   "answer": 0,
+   "explain": "La France : 12 fuseaux grâce à l'outre-mer !",
+   "palette": "vice"
+  },
+  {
+   "q": "Qui a peint La Nuit étoilée ?",
+   "choices": [
+    "Claude Monet",
+    "Paul Gauguin",
+    "Paul Cézanne",
+    "Vincent Van Gogh"
+   ],
+   "answer": 3,
+   "explain": "Vincent Van Gogh !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Quelle est la capitale de la Mongolie ?",
+   "choices": [
+    "Astana",
+    "Oulan-Bator",
+    "Bichkek",
+    "Tachkent"
+   ],
+   "answer": 1,
+   "explain": "Oulan-Bator !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel est l'organe interne le plus lourd du corps humain ?",
+   "choices": [
+    "Cœur",
+    "Cerveau",
+    "Foie",
+    "Poumons"
+   ],
+   "answer": 2,
+   "explain": "Le foie : environ 1,5 kg !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel pays compte le plus d'îles au monde ?",
+   "choices": [
+    "Indonésie",
+    "Philippines",
+    "Suède",
+    "Canada"
+   ],
+   "answer": 2,
+   "explain": "La Suède : plus de 260 000 îles !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de temps met la lumière du Soleil pour arriver jusqu'à la Terre ?",
+   "choices": [
+    "Environ 8 secondes",
+    "Environ 8 minutes",
+    "Environ 1 heure",
+    "Environ 8 heures"
+   ],
+   "answer": 1,
+   "explain": "Environ 8 minutes !",
+   "palette": "pitch"
+  }
+ ],
+ "manches": [
+  {
+   "title": "MANCHE 1",
+   "sub": "ÉCHAUFFEMENT",
+   "theme": "fete",
+   "line": "m1",
+   "q": [
+    0,
+    9
+   ],
+   "after": "t1",
+   "after_text": "Plus de 8 ? Tu es chaud !"
+  },
+  {
+   "title": "MANCHE 2",
+   "sub": "ÇA SE CORSE",
+   "theme": "monde",
+   "line": "m2",
+   "q": [
+    10,
+    19
+   ],
+   "after": "t2",
+   "after_text": "Plus de 15 ? Haut du tableau !"
+  },
+  {
+   "title": "MANCHE 3",
+   "sub": "EXPERT",
+   "theme": "electrique",
+   "line": "m3",
+   "q": [
+    20,
+    27
+   ]
+  },
+  {
+   "title": "FINALE",
+   "sub": "2 QUESTIONS",
+   "theme": "electrique",
+   "line": "t3",
+   "q": [
+    28,
+    29
+   ],
+   "dark": true
+  }
+ ],
+ "outro": [
+  "TON SCORE SUR 30 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain Grand Quiz !"
+ ],
+ "outro_site": "Rejoue sur notre site : lien en description !",
+ "score_grid": [
+  [
+   "0 à 10",
+   "DÉBUTANT"
+  ],
+  [
+   "11 à 20",
+   "BON NIVEAU"
+  ],
+  [
+   "21 à 27",
+   "EXPERT"
+  ],
+  [
+   "28 à 30",
+   "LÉGENDE"
+  ]
+ ],
+ "outro_site_t": 12.0
+}
