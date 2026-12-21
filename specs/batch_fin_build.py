@@ -52,12 +52,17 @@ def split_take(words, paragraphs, src, out_paths):
     return res
 
 
-def hook2(words):
+def hook2(raw_words):
+    """Nombre de mots avant la 2e phrase de l'intro (la ponctuation arrive en jetons séparés)."""
     n = 0
-    for w in words:
-        t = w[2].strip(); n += 1
-        if re.search(r"[?!.]$", t):
+    for w in raw_words:
+        t = w["text"].strip()
+        if re.fullmatch(r"[?!.]+", t):
             return n
+        if is_word(w):
+            n += 1
+            if re.search(r"[?!.]$", t):
+                return n
     return 1
 
 
@@ -83,7 +88,7 @@ def main():
         qs = [dict(q=t, choices=c, answer=a, explain=e, palette=q["palettes"][i]) for i, (t, c, a, e) in enumerate(q["questions"])]
         quiz = {"title": q["title"], "hook": q["hook"], "theme": q["theme"], "logo_sub": q["logo_sub"], "questions": qs,
                 "outro": ["Alors, combien sur 5 ?", "Ton score en commentaire !", "Abonne-toi pour le prochain quiz"],
-                "hook2_word": hook2(lines["intro"]["words"]),
+                "hook2_word": hook2(words_of(m)),
                 "outro_site": "Rejoue sur notre site : lien en bio !", "outro_site_t": t_site, "outro_sub_t": t_sub,
                 "voice": {"engine": "ElevenLabs eleven_v4", "voice_name": VOICE_NAME, "voice_id": VOICE_ID, "lines": lines}}
         json.dump(quiz, open(os.path.join(ROOT, f"quiz_{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
