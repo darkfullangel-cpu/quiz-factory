@@ -1,0 +1,9 @@
+job fin_raw.json — 2026-12-21T13:14:57.432819Z
+OK   gta6b.mp3  513704 octets  audio/mpeg
+OK   legendes.mp3  563441 octets  audio/mpeg
+OK   francegeo.mp3  517466 octets  audio/mpeg
+OK   hp.mp3  418827 octets  audio/mpeg
+OK   records.mp3  521227 octets  audio/mpeg
+OK   dessins.mp3  505763 octets  audio/mpeg
+OK   rapnoms.mp3  490716 octets  audio/mpeg
+OK   outro.mp3  139631 octets  audio/mpeg
