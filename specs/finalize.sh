@@ -8,7 +8,7 @@ ffmpeg -hide_banner -i "$f" -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+
 COV=""
 if [ -n "$3" ]; then
   python3 miniatures/bg_auto.py $k && python3 miniatures/thumb.py D miniatures/bg_$k.png "$3" publish/${k}_miniature.jpg
-  COV="--cover publish/${k}_miniature.jpg"
+  COV=""  # 21/12/2026 : plus de miniature en première image (demande de l'utilisateur), la miniature reste un fichier à part
 fi
 python3 specs/deglitch.py "$f" publish/$k.mp4 $COV --yt publish/${k}_yt.mp4
 for o in publish/$k.mp4 publish/${k}_yt.mp4; do ffmpeg -v error -i $o -f null - && echo "decodage OK $o"; done
