@@ -7,8 +7,8 @@ Usage : python3 specs/deglitch.py entree.mp4 [sortie.mp4] [--cover mini.jpg] [--
 import sys, subprocess, argparse, numpy as np
 from PIL import Image
 ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("dst", nargs="?")
-ap.add_argument("--cover"); ap.add_argument("--yt"); a = ap.parse_args()
-W, H = 1080, 1920; N = W*H*3; FPS = 30; COVER_FR = 15
+ap.add_argument("--cover"); ap.add_argument("--yt"); ap.add_argument("--wh", default="1080x1920"); a = ap.parse_args()
+W, H = map(int, a.wh.split("x")); N = W*H*3; FPS = 30; COVER_FR = 15
 dec = subprocess.Popen(["ffmpeg","-v","error","-i",a.src,"-f","rawvideo","-pix_fmt","rgb24","-"], stdout=subprocess.PIPE)
 def read():
     b = dec.stdout.read(N)
@@ -27,7 +27,7 @@ if a.dst or a.yt:
             "-i",a.src,"-map","0:v","-map","1:a","-vf",vf] + X264(maxrate) + af + ["-c:a","aac","-b:a","192k","-ar","48000",
             "-movflags","+faststart","-shortest", out], stdin=subprocess.PIPE)
     if a.dst: encs.append(enc(a.dst, VF, "9M"))
-    if a.yt: encs.append(enc(a.yt, VF + ",scale=1440:2560:flags=lanczos", "11M"))
+    if a.yt: encs.append(enc(a.yt, VF + (",scale=1440:2560:flags=lanczos" if H > W else ",scale=2560:1440:flags=lanczos"), "11M" if H > W else "16M"))
 def emit(fr):
     for e in encs: e.stdin.write(fr.tobytes())
 if a.cover and encs:
