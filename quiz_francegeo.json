@@ -1,0 +1,726 @@
+{
+ "title": "La France, tu la connais ? 🇫🇷 Quiz géographie",
+ "hook": [
+  "LA FRANCE",
+  "TU LA CONNAIS ?"
+ ],
+ "theme": "monde",
+ "logo_sub": "LA FRANCE",
+ "questions": [
+  {
+   "q": "Quel est le plus haut sommet de France ?",
+   "choices": [
+    "Mont Blanc",
+    "Pic du Midi",
+    "Mont Ventoux",
+    "Puy de Dôme"
+   ],
+   "answer": 0,
+   "explain": "Le mont Blanc, plus de 4 800 m !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle ville est surnommée la « Ville rose » ?",
+   "choices": [
+    "Lyon",
+    "Bordeaux",
+    "Toulouse",
+    "Nantes"
+   ],
+   "answer": 2,
+   "explain": "Toulouse, pour ses briques !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de régions compte la France métropolitaine ?",
+   "choices": [
+    "12",
+    "13",
+    "18",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "13, depuis 2016 !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Combien de départements compte la France ?",
+   "choices": [
+    "95",
+    "96",
+    "100",
+    "101"
+   ],
+   "answer": 3,
+   "explain": "101, outre-mer compris !",
+   "palette": "ice"
+  },
+  {
+   "q": "Quel est le plus grand département de France métropolitaine ?",
+   "choices": [
+    "Landes",
+    "Dordogne",
+    "Gironde",
+    "Marne"
+   ],
+   "answer": 2,
+   "explain": "La Gironde, devant les Landes !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.92,
+ "outro_sub_t": 6.107,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien - Deep Warm & Entertaining",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "La France, tu la connais vraiment ? On vérifie !",
+    "file": "voice_francegeo/00_intro.mp3",
+    "dur": 2.63,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "La"
+     ],
+     [
+      0.36,
+      0.8,
+      "France,"
+     ],
+     [
+      0.84,
+      0.88,
+      "tu"
+     ],
+     [
+      0.96,
+      1.04,
+      "la"
+     ],
+     [
+      1.12,
+      1.28,
+      "connais"
+     ],
+     [
+      1.307,
+      1.6,
+      "vraiment"
+     ],
+     [
+      1.92,
+      2.0,
+      "On"
+     ],
+     [
+      2.08,
+      2.48,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel est le plus haut sommet de France ?",
+    "file": "voice_francegeo/01_q1.mp3",
+    "dur": 2.823,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.513,
+      "une"
+     ],
+     [
+      0.913,
+      1.073,
+      "Quel"
+     ],
+     [
+      1.113,
+      1.153,
+      "est"
+     ],
+     [
+      1.233,
+      1.313,
+      "le"
+     ],
+     [
+      1.433,
+      1.553,
+      "plus"
+     ],
+     [
+      1.606,
+      1.713,
+      "haut"
+     ],
+     [
+      1.793,
+      2.113,
+      "sommet"
+     ],
+     [
+      2.153,
+      2.193,
+      "de"
+     ],
+     [
+      2.273,
+      2.673,
+      "France"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le mont Blanc, plus de quatre mille huit cents mètres !",
+    "file": "voice_francegeo/02_r1.mp3",
+    "dur": 2.397,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.167,
+      0.247,
+      "mont"
+     ],
+     [
+      0.327,
+      0.727,
+      "Blanc,"
+     ],
+     [
+      0.807,
+      0.887,
+      "plus"
+     ],
+     [
+      1.007,
+      1.127,
+      "de"
+     ],
+     [
+      1.167,
+      1.367,
+      "quatre"
+     ],
+     [
+      1.527,
+      1.607,
+      "mille"
+     ],
+     [
+      1.687,
+      1.767,
+      "huit"
+     ],
+     [
+      1.847,
+      1.927,
+      "cents"
+     ],
+     [
+      2.007,
+      2.247,
+      "mètres"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quelle ville est surnommée la Ville rose ?",
+    "file": "voice_francegeo/03_q2.mp3",
+    "dur": 2.98,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.353,
+      "deux"
+     ],
+     [
+      0.833,
+      0.913,
+      "Quelle"
+     ],
+     [
+      0.993,
+      1.233,
+      "ville"
+     ],
+     [
+      1.313,
+      1.393,
+      "est"
+     ],
+     [
+      1.473,
+      1.873,
+      "surnommée"
+     ],
+     [
+      2.113,
+      2.193,
+      "la"
+     ],
+     [
+      2.273,
+      2.433,
+      "Ville"
+     ],
+     [
+      2.513,
+      2.833,
+      "rose"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Toulouse, pour ses briques !",
+    "file": "voice_francegeo/04_r2.mp3",
+    "dur": 1.437,
+    "words": [
+     [
+      0.06,
+      0.647,
+      "Toulouse,"
+     ],
+     [
+      0.687,
+      0.727,
+      "pour"
+     ],
+     [
+      0.807,
+      0.887,
+      "ses"
+     ],
+     [
+      0.967,
+      1.287,
+      "briques"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Combien de régions compte la France métropolitaine ?",
+    "file": "voice_francegeo/05_q3.mp3",
+    "dur": 3.517,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.407,
+      "trois"
+     ],
+     [
+      0.914,
+      1.047,
+      "Combien"
+     ],
+     [
+      1.127,
+      1.207,
+      "de"
+     ],
+     [
+      1.287,
+      1.687,
+      "régions"
+     ],
+     [
+      1.767,
+      2.007,
+      "compte"
+     ],
+     [
+      2.047,
+      2.087,
+      "la"
+     ],
+     [
+      2.247,
+      2.487,
+      "France"
+     ],
+     [
+      2.567,
+      3.367,
+      "métropolitaine"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Treize, depuis deux mille seize !",
+    "file": "voice_francegeo/06_r3.mp3",
+    "dur": 1.57,
+    "words": [
+     [
+      0.06,
+      0.54,
+      "Treize,"
+     ],
+     [
+      0.62,
+      0.86,
+      "depuis"
+     ],
+     [
+      0.9,
+      0.98,
+      "deux"
+     ],
+     [
+      1.02,
+      1.18,
+      "mille"
+     ],
+     [
+      1.26,
+      1.42,
+      "seize"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Combien de départements compte la France ?",
+    "file": "voice_francegeo/07_q4.mp3",
+    "dur": 2.957,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "quatre"
+     ],
+     [
+      0.967,
+      1.127,
+      "Combien"
+     ],
+     [
+      1.207,
+      1.287,
+      "de"
+     ],
+     [
+      1.367,
+      1.927,
+      "départements"
+     ],
+     [
+      2.087,
+      2.247,
+      "compte"
+     ],
+     [
+      2.327,
+      2.407,
+      "la"
+     ],
+     [
+      2.487,
+      2.807,
+      "France"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Cent un, outre-mer compris !",
+    "file": "voice_francegeo/08_r4.mp3",
+    "dur": 1.57,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "Cent"
+     ],
+     [
+      0.3,
+      0.54,
+      "un,"
+     ],
+     [
+      0.7,
+      1.1,
+      "outre-mer"
+     ],
+     [
+      1.18,
+      1.42,
+      "compris"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quel est le plus grand département de France métropolitaine ?",
+    "file": "voice_francegeo/09_q5.mp3",
+    "dur": 4.797,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Dernière"
+     ],
+     [
+      0.407,
+      0.967,
+      "question,"
+     ],
+     [
+      1.007,
+      1.047,
+      "la"
+     ],
+     [
+      1.127,
+      1.287,
+      "plus"
+     ],
+     [
+      1.367,
+      1.687,
+      "dure"
+     ],
+     [
+      1.98,
+      2.087,
+      "Quel"
+     ],
+     [
+      2.127,
+      2.167,
+      "est"
+     ],
+     [
+      2.247,
+      2.327,
+      "le"
+     ],
+     [
+      2.407,
+      2.567,
+      "plus"
+     ],
+     [
+      2.687,
+      2.807,
+      "grand"
+     ],
+     [
+      2.887,
+      3.447,
+      "département"
+     ],
+     [
+      3.487,
+      3.527,
+      "de"
+     ],
+     [
+      3.607,
+      3.847,
+      "France"
+     ],
+     [
+      3.927,
+      4.647,
+      "métropolitaine"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "La Gironde, juste devant les Landes !",
+    "file": "voice_francegeo/10_r5.mp3",
+    "dur": 1.997,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.887,
+      "Gironde,"
+     ],
+     [
+      0.967,
+      1.207,
+      "juste"
+     ],
+     [
+      1.247,
+      1.447,
+      "devant"
+     ],
+     [
+      1.487,
+      1.527,
+      "les"
+     ],
+     [
+      1.647,
+      1.847,
+      "Landes"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site_julien.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.6,
+      1.76,
+      "Dis-le"
+     ],
+     [
+      1.84,
+      1.92,
+      "en"
+     ],
+     [
+      2.04,
+      2.4,
+      "commentaire"
+     ],
+     [
+      2.827,
+      2.88,
+      "Et"
+     ],
+     [
+      2.92,
+      3.12,
+      "viens"
+     ],
+     [
+      3.173,
+      3.36,
+      "battre"
+     ],
+     [
+      3.44,
+      3.52,
+      "les"
+     ],
+     [
+      3.6,
+      3.84,
+      "autres"
+     ],
+     [
+      3.92,
+      4.16,
+      "joueurs"
+     ],
+     [
+      4.24,
+      4.32,
+      "sur"
+     ],
+     [
+      4.4,
+      4.64,
+      "notre"
+     ],
+     [
+      4.76,
+      4.88,
+      "site"
+     ],
+     [
+      5.28,
+      5.36,
+      "lien"
+     ],
+     [
+      5.4,
+      5.44,
+      "en"
+     ],
+     [
+      5.52,
+      5.68,
+      "bio"
+     ],
+     [
+      6.107,
+      6.48,
+      "Abonne-toi"
+     ],
+     [
+      6.56,
+      6.64,
+      "pour"
+     ],
+     [
+      6.68,
+      6.72,
+      "le"
+     ],
+     [
+      6.8,
+      7.04,
+      "prochain"
+     ],
+     [
+      7.2,
+      7.36,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
