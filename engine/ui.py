@@ -193,3 +193,39 @@ def to_array(img):
     a = np.asarray(img).astype(np.float32) / 255.0
     a[..., :3] *= a[..., 3:4]
     return (a * 255).astype(np.uint8), img.size
+
+
+def answer_panel_big(letter, text, state="normal"):
+    """Version Grand Quiz (16:9) : case plus grande, texte jusqu'à 54 pt, passe sur 2 lignes au lieu de rétrécir."""
+    w, h = 560, 170
+    if state == "correct":
+        img = panel(w, h, border=(90, 255, 140), fill_top=(20, 120, 60), fill_bot=(8, 60, 30), radius=38, bw=8)
+    elif state == "dim":
+        img = panel(w, h, border=(90, 80, 130), fill_top=(25, 18, 50), fill_bot=(12, 8, 28), radius=38, alpha=190)
+    else:
+        img = panel(w, h, border=(170, 120, 255), radius=38)
+    pad = 28
+    d = ImageDraw.Draw(img)
+    cx, cy, r = pad + 74, pad + h / 2, 48
+    lc = (60, 220, 110) if state == "correct" else ((80, 70, 110) if state == "dim" else LETTER_COL[letter])
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=lc + (255,))
+    d.text((cx, cy + 2), letter, font=font(56, 900), fill=(255, 255, 255), anchor="mm")
+    tcol = (150, 140, 180) if state == "dim" else (255, 255, 255)
+    x0 = cx + r + 24
+    maxw = w + pad - x0 - (70 if state == "correct" else 24)
+    for sz in (54, 50, 46):
+        f = font(sz, 800)
+        if d.textlength(text, font=f) <= maxw:
+            d.text((x0, cy + 2), text, font=f, fill=tcol, anchor="lm"); break
+    else:
+        for sz in (46, 42, 38, 34):
+            f = font(sz, 800)
+            lines = wrap(d, text, f, maxw)
+            if len(lines) <= 2:
+                break
+        lh = sz * 1.08
+        for k, ln in enumerate(lines[:2]):
+            d.text((x0, cy + 2 + (k - (len(lines[:2]) - 1) / 2) * lh), ln, font=f, fill=tcol, anchor="lm")
+    if state == "correct":
+        d.text((pad + w - 40, cy + 2), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 64), fill=(255, 255, 255), anchor="mm")
+    return img

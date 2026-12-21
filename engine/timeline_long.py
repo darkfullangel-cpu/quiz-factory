@@ -196,6 +196,14 @@ class LongTimeline(Timeline):
             if M.get("after_text"):
                 r.texture(f"ma{mi}", ui.title_card(M["after_text"]))
         r.texture("grid", score_grid(self.q["score_grid"]))
+        # cases de reponse plus grandes (texte jusqu'a 54 pt, deux lignes si besoin)
+        for i, qq in enumerate(self.q["questions"]):
+            for k, L in enumerate("ABCD"):
+                for st in ("normal", "correct", "dim"):
+                    old = getattr(r, "textures", {}).pop(f"a{i}{L}{st}", None)
+                    if old is not None:
+                        old[0].release()
+                    r.texture(f"a{i}{L}{st}", ui.answer_panel_big(L, qq["choices"][k], st))
 
     # ----------------------------------------------------------- utilitaires
     def theme_at(self, t):
@@ -278,11 +286,11 @@ class LongTimeline(Timeline):
                 pop(b["panel"], b["E"] - 0.25, dict(tex=f"q{i}", cx=X, cy=0.23, w=0.5, z=0.03 * math.sin(t * 1.7)), "flipx")
             else:
                 pop(xt, b["E"] - 0.25, dict(tex=f"x{i}", cx=X, cy=0.23, w=0.5, z=0.03 * math.sin(t * 1.7)), "flipx")
-            pos = [(0.532, 0.575), (0.792, 0.575), (0.532, 0.755), (0.792, 0.755)]
+            pos = [(0.528, 0.58), (0.808, 0.58), (0.528, 0.775), (0.808, 0.775)]
             ans = self.q["questions"][i]["answer"]
             for k, L in enumerate("ABCD"):
                 st = "normal"
-                el = dict(cx=pos[k][0], cy=pos[k][1], w=0.245, z=0.02 * math.sin(t * 2 + k))
+                el = dict(cx=pos[k][0], cy=pos[k][1], w=0.27, z=0.02 * math.sin(t * 2 + k))
                 if t >= b["R"]:
                     st = "correct" if k == ans else "dim"
                     if k == ans:
@@ -301,7 +309,7 @@ class LongTimeline(Timeline):
                 frac = el_t - int(el_t)
                 sc = 1.0 + 0.25 * max(0, 1 - frac / 0.25)
                 col = (1.0, 0.6, 0.15) if n > 2 else (1.0, 0.2, 0.2)
-                E.append(dict(tex=f"cd{n}", cx=X, cy=0.925, w=0.085, scale=sc * min(1, (t - b["C"]) / 0.2 + 0.3),
+                E.append(dict(tex=f"cd{n}", cx=0.955, cy=0.4, w=0.075, scale=sc * min(1, (t - b["C"]) / 0.2 + 0.3),
                               mode=1, prog=1 - el_t / CD, col=col, alpha=1.0))
         # outro : score, grille, site, abonnement
         O = self.outro_start
