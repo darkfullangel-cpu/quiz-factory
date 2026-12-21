@@ -1,0 +1,721 @@
+{
+ "title": "Tu connais GTA 6 par cœur ? On vérifie 🌴 Quiz GTA 6",
+ "hook": [
+  "GTA 6 PAR CŒUR ?",
+  "ON VÉRIFIE !"
+ ],
+ "theme": "miami",
+ "logo_sub": "GTA 6",
+ "questions": [
+  {
+   "q": "Quel studio développe GTA 6 ?",
+   "choices": [
+    "Ubisoft",
+    "Rockstar",
+    "EA",
+    "Activision"
+   ],
+   "answer": 1,
+   "explain": "Rockstar Games, comme toute la série !",
+   "palette": "vice"
+  },
+  {
+   "q": "Comment s'appelle le héros masculin de GTA 6 ?",
+   "choices": [
+    "Tommy",
+    "Niko",
+    "Jason",
+    "Carl"
+   ],
+   "answer": 2,
+   "explain": "Jason, en duo avec Lucia !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Comment s'appelle l'État inspiré de la Floride ?",
+   "choices": [
+    "Leonida",
+    "San Andreas",
+    "Liberty State",
+    "Vice State"
+   ],
+   "answer": 0,
+   "explain": "Leonida, avec Vice City !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "En quelle année est sorti GTA 5 ?",
+   "choices": [
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ],
+   "answer": 3,
+   "explain": "En 2013 !",
+   "palette": "neon"
+  },
+  {
+   "q": "En quelle année le 1er trailer de GTA 6 est-il sorti ?",
+   "choices": [
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "answer": 2,
+   "explain": "En décembre 2023 !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.92,
+ "outro_sub_t": 6.107,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien - Deep Warm & Entertaining",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "Tu connais GTA 6 par cœur ? On vérifie !",
+    "file": "voice_gta6b/00_intro.mp3",
+    "dur": 2.39,
+    "words": [
+     [
+      0.0,
+      0.08,
+      "Tu"
+     ],
+     [
+      0.16,
+      0.32,
+      "connais"
+     ],
+     [
+      0.4,
+      0.693,
+      "GTA"
+     ],
+     [
+      0.72,
+      0.88,
+      "6"
+     ],
+     [
+      0.96,
+      1.12,
+      "par"
+     ],
+     [
+      1.2,
+      1.36,
+      "cœur"
+     ],
+     [
+      1.68,
+      1.76,
+      "On"
+     ],
+     [
+      1.8,
+      2.24,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel studio développe GTA 6 ?",
+    "file": "voice_gta6b/01_q1.mp3",
+    "dur": 2.823,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.353,
+      0.593,
+      "une"
+     ],
+     [
+      0.993,
+      1.073,
+      "Quel"
+     ],
+     [
+      1.273,
+      1.473,
+      "studio"
+     ],
+     [
+      1.553,
+      1.873,
+      "développe"
+     ],
+     [
+      1.953,
+      2.273,
+      "GTA"
+     ],
+     [
+      2.353,
+      2.673,
+      "6"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Rockstar Games, comme toute la série !",
+    "file": "voice_gta6b/02_r1.mp3",
+    "dur": 1.89,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Rockstar"
+     ],
+     [
+      0.46,
+      0.94,
+      "Games,"
+     ],
+     [
+      0.98,
+      1.18,
+      "comme"
+     ],
+     [
+      1.233,
+      1.34,
+      "toute"
+     ],
+     [
+      1.38,
+      1.42,
+      "la"
+     ],
+     [
+      1.5,
+      1.74,
+      "série"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Comment s'appelle le héros masculin de GTA 6 ?",
+    "file": "voice_gta6b/03_q2.mp3",
+    "dur": 3.49,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.74,
+      "deux"
+     ],
+     [
+      1.047,
+      1.1,
+      "Comment"
+     ],
+     [
+      1.18,
+      1.5,
+      "s'appelle"
+     ],
+     [
+      1.54,
+      1.58,
+      "le"
+     ],
+     [
+      1.66,
+      1.9,
+      "héros"
+     ],
+     [
+      1.98,
+      2.46,
+      "masculin"
+     ],
+     [
+      2.54,
+      2.58,
+      "de"
+     ],
+     [
+      2.62,
+      2.94,
+      "GTA"
+     ],
+     [
+      3.02,
+      3.34,
+      "6"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Jason, en duo avec Lucia !",
+    "file": "voice_gta6b/04_r2.mp3",
+    "dur": 2.05,
+    "words": [
+     [
+      0.06,
+      0.7,
+      "Jason,"
+     ],
+     [
+      0.78,
+      0.86,
+      "en"
+     ],
+     [
+      0.94,
+      1.18,
+      "duo"
+     ],
+     [
+      1.3,
+      1.42,
+      "avec"
+     ],
+     [
+      1.5,
+      1.9,
+      "Lucia"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Comment s'appelle l'État de GTA 6, inspiré de la Floride ?",
+    "file": "voice_gta6b/05_q3.mp3",
+    "dur": 4.13,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Question"
+     ],
+     [
+      0.38,
+      0.62,
+      "trois"
+     ],
+     [
+      1.047,
+      1.1,
+      "Comment"
+     ],
+     [
+      1.18,
+      1.5,
+      "s'appelle"
+     ],
+     [
+      1.58,
+      1.9,
+      "l'État"
+     ],
+     [
+      1.98,
+      2.02,
+      "de"
+     ],
+     [
+      2.06,
+      2.38,
+      "GTA"
+     ],
+     [
+      2.46,
+      2.78,
+      "6,"
+     ],
+     [
+      2.86,
+      3.34,
+      "inspiré"
+     ],
+     [
+      3.38,
+      3.42,
+      "de"
+     ],
+     [
+      3.46,
+      3.5,
+      "la"
+     ],
+     [
+      3.58,
+      3.98,
+      "Floride"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Leonida, avec Vice City !",
+    "file": "voice_gta6b/06_r3.mp3",
+    "dur": 1.81,
+    "words": [
+     [
+      0.06,
+      0.78,
+      "Leonida,"
+     ],
+     [
+      0.9,
+      1.02,
+      "avec"
+     ],
+     [
+      1.1,
+      1.26,
+      "Vice"
+     ],
+     [
+      1.34,
+      1.66,
+      "City"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! En quelle année est sorti GTA 5 ?",
+    "file": "voice_gta6b/07_q4.mp3",
+    "dur": 3.01,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "quatre"
+     ],
+     [
+      1.02,
+      1.1,
+      "En"
+     ],
+     [
+      1.18,
+      1.34,
+      "quelle"
+     ],
+     [
+      1.5,
+      1.66,
+      "année"
+     ],
+     [
+      1.74,
+      1.82,
+      "est"
+     ],
+     [
+      1.94,
+      2.14,
+      "sorti"
+     ],
+     [
+      2.22,
+      2.62,
+      "GTA"
+     ],
+     [
+      2.66,
+      2.86,
+      "5"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "En deux mille treize !",
+    "file": "voice_gta6b/08_r4.mp3",
+    "dur": 1.01,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "En"
+     ],
+     [
+      0.3,
+      0.353,
+      "deux"
+     ],
+     [
+      0.38,
+      0.46,
+      "mille"
+     ],
+     [
+      0.62,
+      0.86,
+      "treize"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année le premier trailer de GTA 6 est-il sorti ?",
+    "file": "voice_gta6b/09_q5.mp3",
+    "dur": 5.09,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Dernière"
+     ],
+     [
+      0.38,
+      0.94,
+      "question,"
+     ],
+     [
+      1.02,
+      1.1,
+      "la"
+     ],
+     [
+      1.18,
+      1.34,
+      "plus"
+     ],
+     [
+      1.38,
+      1.74,
+      "dure"
+     ],
+     [
+      2.087,
+      2.14,
+      "En"
+     ],
+     [
+      2.22,
+      2.3,
+      "quelle"
+     ],
+     [
+      2.38,
+      2.62,
+      "année"
+     ],
+     [
+      2.7,
+      2.78,
+      "le"
+     ],
+     [
+      2.86,
+      3.1,
+      "premier"
+     ],
+     [
+      3.14,
+      3.42,
+      "trailer"
+     ],
+     [
+      3.46,
+      3.5,
+      "de"
+     ],
+     [
+      3.58,
+      3.9,
+      "GTA"
+     ],
+     [
+      3.98,
+      4.14,
+      "6"
+     ],
+     [
+      4.3,
+      4.54,
+      "est-il"
+     ],
+     [
+      4.66,
+      4.94,
+      "sorti"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "En décembre deux mille vingt-trois !",
+    "file": "voice_gta6b/10_r5.mp3",
+    "dur": 1.61,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "En"
+     ],
+     [
+      0.18,
+      0.62,
+      "décembre"
+     ],
+     [
+      0.78,
+      0.833,
+      "deux"
+     ],
+     [
+      0.86,
+      0.94,
+      "mille"
+     ],
+     [
+      1.02,
+      1.46,
+      "vingt-trois"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site_julien.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.6,
+      1.76,
+      "Dis-le"
+     ],
+     [
+      1.84,
+      1.92,
+      "en"
+     ],
+     [
+      2.04,
+      2.4,
+      "commentaire"
+     ],
+     [
+      2.827,
+      2.88,
+      "Et"
+     ],
+     [
+      2.92,
+      3.12,
+      "viens"
+     ],
+     [
+      3.173,
+      3.36,
+      "battre"
+     ],
+     [
+      3.44,
+      3.52,
+      "les"
+     ],
+     [
+      3.6,
+      3.84,
+      "autres"
+     ],
+     [
+      3.92,
+      4.16,
+      "joueurs"
+     ],
+     [
+      4.24,
+      4.32,
+      "sur"
+     ],
+     [
+      4.4,
+      4.64,
+      "notre"
+     ],
+     [
+      4.76,
+      4.88,
+      "site"
+     ],
+     [
+      5.28,
+      5.36,
+      "lien"
+     ],
+     [
+      5.4,
+      5.44,
+      "en"
+     ],
+     [
+      5.52,
+      5.68,
+      "bio"
+     ],
+     [
+      6.107,
+      6.48,
+      "Abonne-toi"
+     ],
+     [
+      6.56,
+      6.64,
+      "pour"
+     ],
+     [
+      6.68,
+      6.72,
+      "le"
+     ],
+     [
+      6.8,
+      7.04,
+      "prochain"
+     ],
+     [
+      7.2,
+      7.36,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
