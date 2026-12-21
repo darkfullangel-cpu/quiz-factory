@@ -1,0 +1,15 @@
+job gq1_raw.json — 2026-12-21T09:39:42.303185Z
+OK   INTRO.mp3  214027 octets  audio/mpeg
+OK   M1.mp3  81116 octets  audio/mpeg
+OK   Q1.mp3  70667 octets  audio/mpeg
+OK   R1.mp3  60636 octets  audio/mpeg
+OK   Q2.mp3  82370 octets  audio/mpeg
+OK   R2.mp3  76937 octets  audio/mpeg
+OK   Q3.mp3  79444 octets  audio/mpeg
+OK   R3.mp3  43918 octets  audio/mpeg
+OK   Q4.mp3  61890 octets  audio/mpeg
+OK   R4.mp3  61890 octets  audio/mpeg
+OK   Q5.mp3  92401 octets  audio/mpeg
+OK   R5.mp3  48933 octets  audio/mpeg
+OK   PARTA.mp3  1290690 octets  audio/mpeg
+OK   PARTB.mp3  1524747 octets  audio/mpeg
