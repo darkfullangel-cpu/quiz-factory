@@ -1,0 +1,791 @@
+{
+ "title": "Records du monde : tu les connais ? 🌍 Quiz records",
+ "hook": [
+  "RECORDS DU MONDE",
+  "TU LES CONNAIS ?"
+ ],
+ "theme": "jungle",
+ "logo_sub": "RECORDS",
+ "questions": [
+  {
+   "q": "Quel est le plus grand pays du monde ?",
+   "choices": [
+    "Canada",
+    "Chine",
+    "États-Unis",
+    "Russie"
+   ],
+   "answer": 3,
+   "explain": "La Russie !",
+   "palette": "ocean"
+  },
+  {
+   "q": "Quel est le record du monde du 100 m d'Usain Bolt ?",
+   "choices": [
+    "9,58 s",
+    "9,63 s",
+    "9,69 s",
+    "9,72 s"
+   ],
+   "answer": 0,
+   "explain": "9 s 58, en 2009 !",
+   "palette": "gold"
+  },
+  {
+   "q": "Comment s'appelle la fosse la plus profonde des océans ?",
+   "choices": [
+    "Porto Rico",
+    "Tonga",
+    "Mariannes",
+    "Kouriles"
+   ],
+   "answer": 2,
+   "explain": "Les Mariannes : environ 11 km !",
+   "palette": "lagoon"
+  },
+  {
+   "q": "Où se trouve le Salto Ángel, la plus haute chute d'eau ?",
+   "choices": [
+    "Brésil",
+    "Venezuela",
+    "Pérou",
+    "Colombie"
+   ],
+   "answer": 1,
+   "explain": "Au Venezuela !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Quel est le plus grand lac du monde ?",
+   "choices": [
+    "Supérieur",
+    "Victoria",
+    "Baïkal",
+    "Mer Caspienne"
+   ],
+   "answer": 3,
+   "explain": "La mer Caspienne, en fait un lac !",
+   "palette": "sky"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 7,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.92,
+ "outro_sub_t": 6.107,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien - Deep Warm & Entertaining",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "Les records du monde, tu les connais ? On vérifie !",
+    "file": "voice_records/00_intro.mp3",
+    "dur": 2.63,
+    "words": [
+     [
+      0.0,
+      0.16,
+      "Les"
+     ],
+     [
+      0.32,
+      0.48,
+      "records"
+     ],
+     [
+      0.52,
+      0.56,
+      "du"
+     ],
+     [
+      0.64,
+      1.04,
+      "monde,"
+     ],
+     [
+      1.08,
+      1.12,
+      "tu"
+     ],
+     [
+      1.2,
+      1.28,
+      "les"
+     ],
+     [
+      1.36,
+      1.52,
+      "connais"
+     ],
+     [
+      1.92,
+      2.0,
+      "On"
+     ],
+     [
+      2.04,
+      2.48,
+      "vérifie"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel est le plus grand pays du monde ?",
+    "file": "voice_records/01_q1.mp3",
+    "dur": 2.659,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.353,
+      0.593,
+      "une"
+     ],
+     [
+      0.953,
+      0.993,
+      "Quel"
+     ],
+     [
+      1.073,
+      1.153,
+      "est"
+     ],
+     [
+      1.233,
+      1.313,
+      "le"
+     ],
+     [
+      1.393,
+      1.473,
+      "plus"
+     ],
+     [
+      1.553,
+      1.793,
+      "grand"
+     ],
+     [
+      1.873,
+      2.113,
+      "pays"
+     ],
+     [
+      2.153,
+      2.193,
+      "du"
+     ],
+     [
+      2.273,
+      2.513,
+      "monde"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "La Russie !",
+    "file": "voice_records/02_r1.mp3",
+    "dur": 0.717,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.567,
+      "Russie"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel est le record du monde du cent mètres d'Usain Bolt ?",
+    "file": "voice_records/03_q2.mp3",
+    "dur": 3.459,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.553,
+      "deux"
+     ],
+     [
+      0.793,
+      0.833,
+      "Quel"
+     ],
+     [
+      0.913,
+      0.993,
+      "est"
+     ],
+     [
+      1.033,
+      1.073,
+      "le"
+     ],
+     [
+      1.153,
+      1.473,
+      "record"
+     ],
+     [
+      1.513,
+      1.553,
+      "du"
+     ],
+     [
+      1.633,
+      1.873,
+      "monde"
+     ],
+     [
+      1.913,
+      1.953,
+      "du"
+     ],
+     [
+      2.033,
+      2.193,
+      "cent"
+     ],
+     [
+      2.273,
+      2.593,
+      "mètres"
+     ],
+     [
+      2.633,
+      2.913,
+      "d'Usain"
+     ],
+     [
+      2.993,
+      3.313,
+      "Bolt"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Neuf secondes cinquante-huit, en deux mille neuf !",
+    "file": "voice_records/04_r2.mp3",
+    "dur": 2.077,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Neuf"
+     ],
+     [
+      0.247,
+      0.567,
+      "secondes"
+     ],
+     [
+      0.647,
+      1.287,
+      "cinquante-huit,"
+     ],
+     [
+      1.367,
+      1.447,
+      "en"
+     ],
+     [
+      1.527,
+      1.58,
+      "deux"
+     ],
+     [
+      1.607,
+      1.687,
+      "mille"
+     ],
+     [
+      1.767,
+      1.927,
+      "neuf"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Comment s'appelle la fosse la plus profonde des océans ?",
+    "file": "voice_records/05_q3.mp3",
+    "dur": 3.394,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "trois"
+     ],
+     [
+      0.967,
+      1.047,
+      "Comment"
+     ],
+     [
+      1.087,
+      1.367,
+      "s'appelle"
+     ],
+     [
+      1.447,
+      1.527,
+      "la"
+     ],
+     [
+      1.607,
+      1.847,
+      "fosse"
+     ],
+     [
+      1.927,
+      2.007,
+      "la"
+     ],
+     [
+      2.087,
+      2.247,
+      "plus"
+     ],
+     [
+      2.407,
+      2.727,
+      "profonde"
+     ],
+     [
+      2.807,
+      2.887,
+      "des"
+     ],
+     [
+      2.967,
+      3.287,
+      "océans"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "La fosse des Mariannes : environ onze kilomètres !",
+    "file": "voice_records/06_r3.mp3",
+    "dur": 2.717,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.247,
+      0.487,
+      "fosse"
+     ],
+     [
+      0.527,
+      0.567,
+      "des"
+     ],
+     [
+      0.647,
+      1.127,
+      "Mariannes"
+     ],
+     [
+      1.394,
+      1.687,
+      "environ"
+     ],
+     [
+      1.847,
+      2.007,
+      "onze"
+     ],
+     [
+      2.087,
+      2.567,
+      "kilomètres"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Dans quel pays se trouve le Salto Ángel, la plus haute chute d'eau du monde ?",
+    "file": "voice_records/07_q4.mp3",
+    "dur": 4.779,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.593,
+      "quatre"
+     ],
+     [
+      1.02,
+      1.073,
+      "Dans"
+     ],
+     [
+      1.153,
+      1.313,
+      "quel"
+     ],
+     [
+      1.393,
+      1.553,
+      "pays"
+     ],
+     [
+      1.633,
+      1.713,
+      "se"
+     ],
+     [
+      1.793,
+      1.953,
+      "trouve"
+     ],
+     [
+      2.033,
+      2.113,
+      "le"
+     ],
+     [
+      2.193,
+      2.513,
+      "Salto"
+     ],
+     [
+      2.553,
+      3.073,
+      "Ángel,"
+     ],
+     [
+      3.153,
+      3.313,
+      "la"
+     ],
+     [
+      3.433,
+      3.553,
+      "plus"
+     ],
+     [
+      3.593,
+      3.793,
+      "haute"
+     ],
+     [
+      3.833,
+      4.033,
+      "chute"
+     ],
+     [
+      4.086,
+      4.193,
+      "d'eau"
+     ],
+     [
+      4.273,
+      4.353,
+      "du"
+     ],
+     [
+      4.433,
+      4.673,
+      "monde"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Au Venezuela !",
+    "file": "voice_records/08_r4.mp3",
+    "dur": 0.877,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Au"
+     ],
+     [
+      0.167,
+      0.727,
+      "Venezuela"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quel est le plus grand lac du monde ?",
+    "file": "voice_records/09_q5.mp3",
+    "dur": 3.674,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Dernière"
+     ],
+     [
+      0.407,
+      0.967,
+      "question,"
+     ],
+     [
+      1.007,
+      1.047,
+      "la"
+     ],
+     [
+      1.127,
+      1.287,
+      "plus"
+     ],
+     [
+      1.367,
+      1.687,
+      "dure"
+     ],
+     [
+      1.967,
+      2.007,
+      "Quel"
+     ],
+     [
+      2.087,
+      2.167,
+      "est"
+     ],
+     [
+      2.247,
+      2.327,
+      "le"
+     ],
+     [
+      2.407,
+      2.487,
+      "plus"
+     ],
+     [
+      2.567,
+      2.807,
+      "grand"
+     ],
+     [
+      2.887,
+      3.047,
+      "lac"
+     ],
+     [
+      3.127,
+      3.207,
+      "du"
+     ],
+     [
+      3.287,
+      3.527,
+      "monde"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "La mer Caspienne, qui est en fait un lac !",
+    "file": "voice_records/10_r5.mp3",
+    "dur": 2.397,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.327,
+      "mer"
+     ],
+     [
+      0.407,
+      1.127,
+      "Caspienne,"
+     ],
+     [
+      1.167,
+      1.207,
+      "qui"
+     ],
+     [
+      1.287,
+      1.367,
+      "est"
+     ],
+     [
+      1.407,
+      1.447,
+      "en"
+     ],
+     [
+      1.527,
+      1.767,
+      "fait"
+     ],
+     [
+      1.847,
+      1.927,
+      "un"
+     ],
+     [
+      2.087,
+      2.247,
+      "lac"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site_julien.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.6,
+      1.76,
+      "Dis-le"
+     ],
+     [
+      1.84,
+      1.92,
+      "en"
+     ],
+     [
+      2.04,
+      2.4,
+      "commentaire"
+     ],
+     [
+      2.827,
+      2.88,
+      "Et"
+     ],
+     [
+      2.92,
+      3.12,
+      "viens"
+     ],
+     [
+      3.173,
+      3.36,
+      "battre"
+     ],
+     [
+      3.44,
+      3.52,
+      "les"
+     ],
+     [
+      3.6,
+      3.84,
+      "autres"
+     ],
+     [
+      3.92,
+      4.16,
+      "joueurs"
+     ],
+     [
+      4.24,
+      4.32,
+      "sur"
+     ],
+     [
+      4.4,
+      4.64,
+      "notre"
+     ],
+     [
+      4.76,
+      4.88,
+      "site"
+     ],
+     [
+      5.28,
+      5.36,
+      "lien"
+     ],
+     [
+      5.4,
+      5.44,
+      "en"
+     ],
+     [
+      5.52,
+      5.68,
+      "bio"
+     ],
+     [
+      6.107,
+      6.48,
+      "Abonne-toi"
+     ],
+     [
+      6.56,
+      6.64,
+      "pour"
+     ],
+     [
+      6.68,
+      6.72,
+      "le"
+     ],
+     [
+      6.8,
+      7.04,
+      "prochain"
+     ],
+     [
+      7.2,
+      7.36,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ }
+}
