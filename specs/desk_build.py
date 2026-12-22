@@ -16,4 +16,6 @@ for k in ["rapus", "reveillon"] + KEYS:
         fs = [f"voice_desk/{k}_{x}.mp3" for x in LK]; L = {x: dict(text=t, file=f, **p) for x, t, f, p in zip(LK, par(k), fs, split_take(M[k]["words"], par(k), f"voice_desk/raw/{k}.mp3", fs))}
     L["outro"] = outro; q["voice"] = dict(engine="ElevenLabs eleven_v4", voice_name="Julien", voice_id="30MA7zYVNHAmlXqFhk8P", lines=L)
     q["outro_site_t"] = next(w[0] for w in outro["words"] if w[2].lower().startswith("viens")); q["outro_sub_t"] = next(w[0] for w in outro["words"] if w[2].lower().startswith("abonne"))
+    import re
+    for x in q["questions"]: x["explain"] = re.sub(r"(?<=\d) (?=\d{3})", "\u00a0", x["explain"]).replace(" m !", "\u00a0m\u00a0!").replace(" km", "\u00a0km")
     q.update(format="desk", decor=k, hook=[TITLES[k], SUBS[k]]); json.dump(q, open(f"quiz_{k}_v2.json", "w"), ensure_ascii=False, indent=1); print(k, round(L["intro"]["dur"], 2), [round(L[x]["dur"], 1) for x in LK[1:]])

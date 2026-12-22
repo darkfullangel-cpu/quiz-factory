@@ -384,12 +384,13 @@ class Renderer:
         ctx.clear(0, 0, 0, 1, depth=1.0)
         ctx.enable(moderngl.DEPTH_TEST); ctx.disable(moderngl.BLEND); ctx.disable(moderngl.CULL_FACE)
 
+        desk = F.get("decor")          # plateau peint : le fond cylindrique, le sol et la scène ne sont pas calculés
         # fond
         self.bg_p["u_vp"].write(gl(vp)); self.bg_p["u_time"].value = t
         self.bg_p["u_wall_a"].value = F["wall_a"]; self.bg_p["u_wall_b"].value = F["wall_b"]
         self.bg_p["u_flash"].value = F.get("flash", 0.0)
         ctx.depth_mask = False
-        self.bg.render()
+        if not desk: self.bg.render()
         ctx.depth_mask = True
 
         # sol
@@ -405,9 +406,9 @@ class Renderer:
             sp[i] = b["target"]; sc[i] = b["col"]
         fp["u_spot_pos"].write(sp.tobytes()); fp["u_spot_col"].write(sc.tobytes())
         fp["u_level"].value = 0.0; fp["u_y"].value = 0.0
-        self.floor_out.render(self.floor_mode)
+        if not desk: self.floor_out.render(self.floor_mode)
         fp["u_level"].value = 1.0; fp["u_y"].value = 0.121
-        self.floor_in.render(self.floor_mode)
+        if not desk: self.floor_in.render(self.floor_mode)
 
         # objets eclaires
         L = self.lit
@@ -419,12 +420,13 @@ class Renderer:
         L["u_flash"].value = F.get("flash", 0.0)
         L["u_emi_gain"].value = 1.0; L["u_bend"].value = 0.0
         L["u_model"].write(gl(np.eye(4, dtype=np.float32)))
-        self.plat.render()
+        if not desk: self.plat.render()
         for pm in F["podiums"]:
             L["u_model"].write(gl(pm)); self.pod.render()
         # presentateur
         L["u_amb_top"].value = (0.40, 0.36, 0.52); L["u_amb_bot"].value = (0.16, 0.11, 0.24)
         L["u_key_col"].value = tuple(np.asarray(F["key_col"]) * 0.8)
+        if "draws" in F: L["u_amb_top"].value = (0.45, 0.42, 0.44); L["u_amb_bot"].value = (0.25, 0.20, 0.20)
         if "draws" in F:  # présentateur v2 : contre-jour doux, sans reflets colorés
             for k in ("u_rim1_col", "u_rim2_col"):
                 c = np.asarray(F["rim1" if k == "u_rim1_col" else "rim2"], float); L[k].value = tuple((0.18 * c + 0.82 * c.mean() * np.array([1.0, 0.93, 0.86])) * 0.38)
@@ -440,6 +442,7 @@ class Renderer:
         # ecrans flottants (quads textures dans le monde)
         ctx.enable(moderngl.BLEND); ctx.blend_func = moderngl.ONE, moderngl.ONE_MINUS_SRC_ALPHA
         ctx.depth_mask = False
+        if desk: self.ms_fbo.depth_mask = False      # les calques transparents ne se masquent pas entre eux
         for s in F["screens"]:
             tex, w, h = self.textures[s["tex"]]
             tex.use(0)
@@ -448,6 +451,7 @@ class Renderer:
             self.tex_p["u_gain"].value = s.get("gain", 1.6); self.tex_p["u_mode"].value = 0
             self.tex_vao.render(moderngl.TRIANGLE_STRIP)
 
+        self.ms_fbo.depth_mask = True
         # faisceaux (additifs)
         ctx.blend_func = moderngl.ONE, moderngl.ONE
         self.beam_p["u_vp"].write(gl(vp)); self.beam_p["u_cam"].value = tuple(cam["pos"])

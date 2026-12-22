@@ -197,8 +197,8 @@ def d_rapus():
     c.set_source_rgb(.07, .05, .06)
     for x in (x0, (x0 + x1) / 2, x1): c.rectangle(x - 13, y0 - 13, 26, y1 - y0 + 26); c.fill()
     for y in (y0, y0 + (y1 - y0) * .36, y0 + (y1 - y0) * .70, y1): c.rectangle(x0 - 13, y - 11, x1 - x0 + 26, 22); c.fill()
-    for x, y, r, col, lab in ((.98, 2.42, 195, (.96, .72, .22), (.60, .10, .14)), (1.32, 1.56, 175, (.80, .82, .88), (.13, .22, .52)), (.62, 1.62, 128, (.96, .72, .22), (.10, .10, .12)), (-.1, 3.5, 170, (.96, .72, .22), (.13, .22, .52))): disc(c, X(x), Y(y), r, col, lab)
-    im = finish(img(s), 2.6, .32); N = Image.new("RGBA", (W, H)); text(N, .0, 4.35, "HIP-HOP", 300, (255, 240, 250), (255, 40, 150)); T2, t = surf(); rn = random.Random(8)
+    for x, y, r, col, lab in ((.98, 2.14, 180, (.96, .72, .22), (.60, .10, .14)), (1.36, 1.44, 165, (.80, .82, .88), (.13, .22, .52)), (.66, 1.46, 122, (.96, .72, .22), (.10, .10, .12)), (-.1, 3.5, 170, (.96, .72, .22), (.13, .22, .52))): disc(c, X(x), Y(y), r, col, lab)
+    im = finish(img(s), 2.6, .32); N = Image.new("RGBA", (W, H)); text(N, .93, 2.74, "HIP-HOP", 118, (255, 240, 250), (255, 40, 150)); T2, t = surf(); rn = random.Random(8)
     for k in range(34): u = k / 33; t.arc(X(-2.4) + u * W, Y(3.06) + 60 * abs(math.sin(u * math.pi * 5)), 13, 0, 7); t.set_source_rgb(1, .80, .45); t.fill()
     return [lay(im), lay(lights(T2, 34, 1.3), anim=("tw", 1.1, 0)), lay(N, anim=("tw", 2.3, 1.))]
 
@@ -224,8 +224,8 @@ def d_rapnoms():
 
 
 def d_reveillon():
-    s, c = surf(); grad(c, [(0, (.24, .06, .10)), (1, (.36, .10, .13))]); rn = random.Random(6)
-    for i in range(0, W, 96): c.rectangle(i, 0, 48, H); c.set_source_rgba(1, .5, .4, .06); c.fill()
+    s, c = surf(); grad(c, [(0, (.05, .16, .20)), (1, (.08, .25, .27))]); rn = random.Random(6)
+    for i in range(0, W, 96): c.rectangle(i, 0, 48, H); c.set_source_rgba(.6, 1, .9, .05); c.fill()
     x0, x1, y0, y1 = X(.42), X(1.62), Y(3.05), Y(1.10); g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgb(0, .05, .09, .28); g.add_color_stop_rgb(1, .26, .38, .66); c.rectangle(x0, y0, x1 - x0, y1 - y0); c.set_source(g); c.fill(); c.save(); c.rectangle(x0, y0, x1 - x0, y1 - y0); c.clip()
     c.arc(X(1.3), Y(2.7), 58, 0, 7); c.set_source_rgb(1, .97, .86); c.fill()
     for x, h in ((.5, .5), (.78, .72), (1.05, .5), (1.34, .8), (1.6, .55)):
@@ -251,7 +251,7 @@ def d_reveillon():
 
 def palm(c, x, y, h, lean, col, s=1.0):
     c.set_source_rgb(*col); c.set_line_cap(cairo.LINE_CAP_ROUND); tx, ty = x + lean, y - h
-    for q in range(24): u = q / 23; c.arc(x + lean * u ** 1.6, y - h * u, (22 - 9 * u) * s, 0, 7); c.fill()
+    for q in range(140): u = q / 139; c.arc(x + lean * u ** 1.6, y - h * u, (22 - 9 * u) * s, 0, 7); c.fill()
     for q in range(9):
         an = math.pi * (-1.12 + 1.24 * q / 8); L_ = 250 * s; ex, ey = tx + L_ * math.cos(an), ty + L_ * .55 * math.sin(an) + 95 * s; mx, my = tx + L_ * .55 * math.cos(an), ty + L_ * .62 * math.sin(an) - 50 * s
         c.move_to(tx, ty); c.curve_to(mx, my, mx, my, ex, ey); c.curve_to(mx - 8, my + 46 * s, mx - 6, my + 50 * s, tx, ty + 12 * s); c.close_path(); c.fill()

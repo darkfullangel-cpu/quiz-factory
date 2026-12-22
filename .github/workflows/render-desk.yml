@@ -1,0 +1,40 @@
+name: render-desk
+
+# Calcule en parallèle les Shorts « au pupitre » listés dans jobs/render/desk.json et enregistre les vidéos dans publish/.
+on:
+  push:
+    paths: ["jobs/render/desk.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      cles: ${{ steps.l.outputs.cles }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "cles=$(python3 -c "import json;print(json.dumps(json.load(open('jobs/render/desk.json'))['cles']))")" >> "$GITHUB_OUTPUT"
+  rendu:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        cle: ${{ fromJson(needs.liste.outputs.cles) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libgles2 libegl-mesa0 libgl1-mesa-dri libcairo2 fonts-dejavu-core
+          pip install -r requirements.txt cairocffi scikit-image scipy pyloudnorm soundfile
+      - env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          PYTHONHASHSEED: "0"
+        run: mkdir -p cache_hq sortie publish && python specs/render_desk.py ${{ matrix.cle }}
+      - run: |
+          git config user.name "quiz-factory-bot"; git config user.email "actions@users.noreply.github.com"
+          git add publish/${{ matrix.cle }}.mp4 publish/${{ matrix.cle }}_yt.mp4 && git commit -m "Rendu ${{ matrix.cle }}"
+          for i in $(seq 8); do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 12 + 3)); done; exit 1

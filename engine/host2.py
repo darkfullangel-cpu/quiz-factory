@@ -88,12 +88,12 @@ def parts_for(name):
 
 def desk_mesh():
     def f(p):
-        d = box(p, (0, 0.47, 0), (0.58, 0.47, 0.17), 0.05); d = smin(d, box(p, (0, 0.975, 0.0), (0.66, 0.028, 0.23), 0.02), 0.015); return d
+        d = box(p, (0, 0.47, 0), (0.98, 0.47, 0.17), 0.05); d = smin(d, box(p, (0, 0.975, 0.0), (1.06, 0.028, 0.23), 0.02), 0.015); return d
     def c(p, n):
         N = len(p); col = np.tile(np.array([0.075, 0.05, 0.13], np.float32), (N, 1)); emi = np.zeros(N, np.float32); y = p[:, 1]
         col[y > 0.94] = (0.16, 0.12, 0.25); s = (y > 0.955) & (y < 0.985) & (p[:, 2] > 0.2); col[s] = (1.0, 0.62, 0.2); emi[s] = 1.2
         return col, emi, np.full(N, 0.35, np.float32)
-    return mesh_from_sdf(f, (-.72, -.02, -.28), (.72, 1.03, .28), .014, c)
+    return mesh_from_sdf(f, (-1.12, -.02, -.28), (1.12, 1.03, .28), .014, c)
 
 
 def install(r, name, cache="cache_hq"):
@@ -103,7 +103,7 @@ def install(r, name, cache="cache_hq"):
         f = f"{d}/{k}.npz"
         if not os.path.exists(f): v, i = mesh_from_sdf(fn, lo, hi, st, cf); np.savez_compressed(f, v=v, f=i)
         z = np.load(f); r.parts[k] = r._lit_vao(z["v"], z["f"])
-    f = f"{cache}/desk.npz"
+    f = f"{cache}/desk2.npz"
     if not os.path.exists(f): v, i = desk_mesh(); np.savez_compressed(f, v=v, f=i)
     z = np.load(f); r.props["desk"] = r._lit_vao(z["v"], z["f"])
 

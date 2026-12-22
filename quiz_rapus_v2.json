@@ -1,0 +1,728 @@
+{
+ "title": "Le rap US, tu maîtrises ? 🇺🇸 Quiz rap américain",
+ "hook": [
+  "QUIZ RAP US",
+  "5 QUESTIONS"
+ ],
+ "theme": "rap",
+ "logo_sub": "RAP US",
+ "questions": [
+  {
+   "q": "Quel rappeur s'appelle Marshall Mathers ?",
+   "choices": [
+    "50 Cent",
+    "Eminem",
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "answer": 1,
+   "explain": "Eminem, de Détroit !",
+   "palette": "vice"
+  },
+  {
+   "q": "« Sicko Mode » est un titre de quel rappeur ?",
+   "choices": [
+    "Drake",
+    "Future",
+    "Lil Baby",
+    "Travis Scott"
+   ],
+   "answer": 3,
+   "explain": "Travis Scott, 2018 !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quel rappeur a fondé le label OVO ?",
+   "choices": [
+    "Drake",
+    "Kanye West",
+    "J. Cole",
+    "Jay-Z"
+   ],
+   "answer": 0,
+   "explain": "Drake, de Toronto !",
+   "palette": "neon"
+  },
+  {
+   "q": "Quel rappeur a reçu le prix Pulitzer de musique ?",
+   "choices": [
+    "Jay-Z",
+    "Kanye West",
+    "Kendrick",
+    "Nas"
+   ],
+   "answer": 2,
+   "explain": "Kendrick Lamar, en 2018 !",
+   "palette": "sunset"
+  },
+  {
+   "q": "En quelle année 2Pac est-il mort ?",
+   "choices": [
+    "1994",
+    "1997",
+    "1999",
+    "1996"
+   ],
+   "answer": 3,
+   "explain": "En 1996, à 25 ans !",
+   "palette": "gold"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 5,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Quiz rap américain !",
+    "file": "voice_desk/rapus_intro.mp3",
+    "dur": 1.284,
+    "words": [
+     [
+      0.06,
+      0.094,
+      "Quiz"
+     ],
+     [
+      0.174,
+      0.414,
+      "rap"
+     ],
+     [
+      0.494,
+      1.134,
+      "américain"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question un ! Quel rappeur s'appelle Marshall Mathers ?",
+    "file": "voice_desk/rapus_q1.mp3",
+    "dur": 2.823,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.353,
+      "un"
+     ],
+     [
+      0.806,
+      0.913,
+      "Quel"
+     ],
+     [
+      0.993,
+      1.313,
+      "rappeur"
+     ],
+     [
+      1.393,
+      1.793,
+      "s'appelle"
+     ],
+     [
+      1.873,
+      2.193,
+      "Marshall"
+     ],
+     [
+      2.313,
+      2.673,
+      "Mathers"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Eminem ! Le rappeur de Détroit !",
+    "file": "voice_desk/rapus_r1.mp3",
+    "dur": 1.863,
+    "words": [
+     [
+      0.06,
+      0.513,
+      "Eminem"
+     ],
+     [
+      0.806,
+      0.833,
+      "Le"
+     ],
+     [
+      0.913,
+      1.233,
+      "rappeur"
+     ],
+     [
+      1.273,
+      1.313,
+      "de"
+     ],
+     [
+      1.353,
+      1.713,
+      "Détroit"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Sicko Mode, c'est un titre de quel rappeur ?",
+    "file": "voice_desk/rapus_q2.mp3",
+    "dur": 2.903,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.233,
+      0.513,
+      "deux"
+     ],
+     [
+      0.806,
+      1.033,
+      "Sicko"
+     ],
+     [
+      1.073,
+      1.473,
+      "Mode,"
+     ],
+     [
+      1.526,
+      1.633,
+      "c'est"
+     ],
+     [
+      1.673,
+      1.713,
+      "un"
+     ],
+     [
+      1.793,
+      2.033,
+      "titre"
+     ],
+     [
+      2.113,
+      2.193,
+      "de"
+     ],
+     [
+      2.273,
+      2.353,
+      "quel"
+     ],
+     [
+      2.433,
+      2.753,
+      "rappeur"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Travis Scott ! Un énorme tube de deux mille dix-huit !",
+    "file": "voice_desk/rapus_r2.mp3",
+    "dur": 2.823,
+    "words": [
+     [
+      0.06,
+      0.353,
+      "Travis"
+     ],
+     [
+      0.513,
+      0.673,
+      "Scott"
+     ],
+     [
+      0.993,
+      1.073,
+      "Un"
+     ],
+     [
+      1.153,
+      1.633,
+      "énorme"
+     ],
+     [
+      1.713,
+      1.953,
+      "tube"
+     ],
+     [
+      2.033,
+      2.113,
+      "de"
+     ],
+     [
+      2.133,
+      2.173,
+      "deux"
+     ],
+     [
+      2.193,
+      2.273,
+      "mille"
+     ],
+     [
+      2.433,
+      2.673,
+      "dix-huit"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quel rappeur a fondé le label O V O ?",
+    "file": "voice_desk/rapus_q3.mp3",
+    "dur": 2.797,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.407,
+      "trois"
+     ],
+     [
+      0.807,
+      0.887,
+      "Quel"
+     ],
+     [
+      0.967,
+      1.207,
+      "rappeur"
+     ],
+     [
+      1.287,
+      1.367,
+      "a"
+     ],
+     [
+      1.407,
+      1.607,
+      "fondé"
+     ],
+     [
+      1.687,
+      1.767,
+      "le"
+     ],
+     [
+      1.927,
+      2.087,
+      "label"
+     ],
+     [
+      2.247,
+      2.327,
+      "O"
+     ],
+     [
+      2.407,
+      2.487,
+      "V"
+     ],
+     [
+      2.567,
+      2.647,
+      "O"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Drake ! Le rappeur de Toronto !",
+    "file": "voice_desk/rapus_r3.mp3",
+    "dur": 1.783,
+    "words": [
+     [
+      0.06,
+      0.353,
+      "Drake"
+     ],
+     [
+      0.566,
+      0.593,
+      "Le"
+     ],
+     [
+      0.673,
+      0.993,
+      "rappeur"
+     ],
+     [
+      1.073,
+      1.153,
+      "de"
+     ],
+     [
+      1.393,
+      1.633,
+      "Toronto"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel rappeur a reçu le prix Pulitzer de musique ?",
+    "file": "voice_desk/rapus_q4.mp3",
+    "dur": 3.117,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "quatre"
+     ],
+     [
+      0.78,
+      0.887,
+      "Quel"
+     ],
+     [
+      0.967,
+      1.287,
+      "rappeur"
+     ],
+     [
+      1.367,
+      1.407,
+      "a"
+     ],
+     [
+      1.447,
+      1.687,
+      "reçu"
+     ],
+     [
+      1.727,
+      1.767,
+      "le"
+     ],
+     [
+      1.847,
+      2.007,
+      "prix"
+     ],
+     [
+      2.087,
+      2.487,
+      "Pulitzer"
+     ],
+     [
+      2.527,
+      2.567,
+      "de"
+     ],
+     [
+      2.647,
+      2.967,
+      "musique"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Kendrick Lamar ! Une première pour un rappeur !",
+    "file": "voice_desk/rapus_r4.mp3",
+    "dur": 2.477,
+    "words": [
+     [
+      0.06,
+      0.407,
+      "Kendrick"
+     ],
+     [
+      0.54,
+      0.807,
+      "Lamar"
+     ],
+     [
+      1.074,
+      1.127,
+      "Une"
+     ],
+     [
+      1.207,
+      1.687,
+      "première"
+     ],
+     [
+      1.767,
+      1.847,
+      "pour"
+     ],
+     [
+      1.887,
+      1.927,
+      "un"
+     ],
+     [
+      2.007,
+      2.327,
+      "rappeur"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! En quelle année Tupac est-il mort ?",
+    "file": "voice_desk/rapus_q5.mp3",
+    "dur": 3.677,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Dernière"
+     ],
+     [
+      0.407,
+      0.967,
+      "question,"
+     ],
+     [
+      1.047,
+      1.127,
+      "la"
+     ],
+     [
+      1.207,
+      1.287,
+      "plus"
+     ],
+     [
+      1.367,
+      1.687,
+      "dure"
+     ],
+     [
+      2.034,
+      2.087,
+      "En"
+     ],
+     [
+      2.167,
+      2.247,
+      "quelle"
+     ],
+     [
+      2.327,
+      2.487,
+      "année"
+     ],
+     [
+      2.647,
+      2.967,
+      "Tupac"
+     ],
+     [
+      3.047,
+      3.207,
+      "est-il"
+     ],
+     [
+      3.287,
+      3.527,
+      "mort"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Mille neuf cent quatre-vingt-seize ! À seulement vingt-cinq ans !",
+    "file": "voice_desk/rapus_r5.mp3",
+    "dur": 2.77,
+    "words": [
+     [
+      0.06,
+      0.14,
+      "Mille"
+     ],
+     [
+      0.22,
+      0.38,
+      "neuf"
+     ],
+     [
+      0.46,
+      0.54,
+      "cent"
+     ],
+     [
+      0.62,
+      1.18,
+      "quatre-vingt-seize"
+     ],
+     [
+      1.527,
+      1.58,
+      "À"
+     ],
+     [
+      1.62,
+      1.98,
+      "seulement"
+     ],
+     [
+      2.06,
+      2.46,
+      "vingt-cinq"
+     ],
+     [
+      2.54,
+      2.62,
+      "ans"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_common/outro_site_julien.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      0.0,
+      0.56,
+      "Alors,"
+     ],
+     [
+      0.64,
+      0.8,
+      "combien"
+     ],
+     [
+      0.88,
+      0.96,
+      "sur"
+     ],
+     [
+      1.04,
+      1.28,
+      "cinq"
+     ],
+     [
+      1.6,
+      1.76,
+      "Dis-le"
+     ],
+     [
+      1.84,
+      1.92,
+      "en"
+     ],
+     [
+      2.04,
+      2.4,
+      "commentaire"
+     ],
+     [
+      2.827,
+      2.88,
+      "Et"
+     ],
+     [
+      2.92,
+      3.12,
+      "viens"
+     ],
+     [
+      3.173,
+      3.36,
+      "battre"
+     ],
+     [
+      3.44,
+      3.52,
+      "les"
+     ],
+     [
+      3.6,
+      3.84,
+      "autres"
+     ],
+     [
+      3.92,
+      4.16,
+      "joueurs"
+     ],
+     [
+      4.24,
+      4.32,
+      "sur"
+     ],
+     [
+      4.4,
+      4.64,
+      "notre"
+     ],
+     [
+      4.76,
+      4.88,
+      "site"
+     ],
+     [
+      5.28,
+      5.36,
+      "lien"
+     ],
+     [
+      5.4,
+      5.44,
+      "en"
+     ],
+     [
+      5.52,
+      5.68,
+      "bio"
+     ],
+     [
+      6.107,
+      6.48,
+      "Abonne-toi"
+     ],
+     [
+      6.56,
+      6.64,
+      "pour"
+     ],
+     [
+      6.68,
+      6.72,
+      "le"
+     ],
+     [
+      6.8,
+      7.04,
+      "prochain"
+     ],
+     [
+      7.2,
+      7.36,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ },
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.92,
+ "outro_sub_t": 6.107,
+ "format": "desk",
+ "decor": "rapus"
+}
