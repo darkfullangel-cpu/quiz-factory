@@ -1,0 +1,5 @@
+job gq2_raw.json — 2026-12-22T07:59:03.299702Z
+OK   T1.mp3  1035735 octets  audio/mpeg
+OK   T2.mp3  646615 octets  audio/mpeg
+OK   T3.mp3  1088398 octets  audio/mpeg
+OK   T4.mp3  1107624 octets  audio/mpeg
