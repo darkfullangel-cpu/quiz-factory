@@ -33,14 +33,33 @@ def emit(fr):
 if a.cover and encs:
     cv = np.asarray(Image.open(a.cover).convert("RGB").resize((W, H), Image.LANCZOS), np.uint8)
     for _ in range(COVER_FR): emit(cv)
-prev, cur, nxt = None, read(), read(); i = 0; bad = []
-while cur is not None:
-    out = cur
-    if prev is not None and nxt is not None:
-        m = dark(cur) & ~dark(prev) & ~dark(nxt)
-        if m.sum() > 400:
-            bad.append(i); out = prev
-    emit(out)
-    prev, cur, nxt = out, nxt, read(); i += 1
+from collections import deque
+import cv2
+LOOK = 4   # le rectangle noir peut durer 2 ou 3 images de suite : on compare avec les 4 suivantes
+lum = lambda f: f[::4, ::4].max(axis=2)
+def rectangle(c, p, later):
+    """Vrai si un bloc à bords droits devient noir d'un coup puis se rallume dans les 4 images suivantes (bug de rendu)."""
+    if ((c < 4) & (p >= 18)).sum() < 60: return False
+    for q in later:
+        k = cv2.morphologyEx(((c < 4) & (p >= 5) & (q >= 5)).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+        n, lab, st, _ = cv2.connectedComponentsWithStats(k, connectivity=8)
+        for m in range(1, n):
+            x, y, w, h, a = st[m]
+            if a < 250 or w < 12 or h < 12: continue
+            z = lab[y:y + h, x:x + w] == m; lit = (p[y:y + h, x:x + w] >= 18) & z
+            sides = [z[:, 0:2].any(1).mean(), z[:, -2:].any(1).mean(), z[0:2].any(0).mean(), z[-2:].any(0).mean()]
+            if lit.sum() >= 60 and a > .45 * w * h and sum(v > .55 for v in sides) >= 2: return True
+    return False
+buf = deque(); prev = None; i = 0; bad = []
+while len(buf) < LOOK + 1:
+    f = read()
+    if f is None: break
+    buf.append((f, lum(f)))
+while buf:
+    cur = buf.popleft(); f = read()
+    if f is not None: buf.append((f, lum(f)))
+    if prev is not None and buf and rectangle(cur[1], prev[1], [q for _, q in buf]):
+        bad.append(i); cur = prev
+    emit(cur[0]); prev = cur; i += 1
 for e in encs: e.stdin.close(); e.wait()
 print(a.src.split('/')[-1], "images :", i, "| corrigées :", bad)

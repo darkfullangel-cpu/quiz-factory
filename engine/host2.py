@@ -19,14 +19,14 @@ OUTFITS = {
 
 def torso_sdf(kind):
     def f(p):
-        d = ellipsoid(p, (0, -0.02, 0.0), (0.172, 0.15, 0.120))
+        d = ellipsoid(p, (0, -0.10, 0.0), (0.203, 0.27, 0.142))
         d = smin(d, ellipsoid(p, (0, 0.17, 0.002), (0.166, 0.19, 0.118)), 0.07)
         d = smin(d, ellipsoid(p, (0, 0.36, 0.0), (0.198, 0.165, 0.130)), 0.07)
-        d = smin(d, capsule(p, (-0.175, 0.452, -0.008), (0.175, 0.452, -0.008), 0.066), 0.06)
+        d = smin(d, capsule(p, (-0.175, 0.452, -0.008), (0.175, 0.452, -0.008), 0.067), 0.06)
         d = smax(d, -(p[:, 1] + 0.125), 0.015)                          # bas de veste net
         if kind == "blazer":
             w = 0.075 * np.clip((p[:, 1] - 0.14) / 0.34, 0, 1)            # creux de l'encolure en V
-            d = np.where((p[:, 2] > 0) & (np.abs(p[:, 0]) < w), d + 0.007, d)
+            d = d + 0.007 * np.clip((w - np.abs(p[:, 0])) / 0.012 + .5, 0, 1) * np.clip(p[:, 2] / .02, 0, 1)
         else:
             d = smin(d, ellipsoid(p, (0, 0.485, -0.045), (0.105, 0.045, 0.085)), 0.03)   # capuche rabattue
         d = smin(d, capsule(p, (0, 0.47, -0.005), (0, 0.60, -0.005), 0.056), 0.02)
@@ -40,11 +40,13 @@ def torso_color(o):
         x, y, z = p[:, 0], p[:, 1], p[:, 2]; N = len(p); col = np.tile(main, (N, 1)); spec = np.full(N, 0.12, np.float32)
         front = z > 0.02; neck = np.sqrt(x * x + (z + 0.005) ** 2)
         if o["kind"] == "blazer":
-            w = 0.078 * np.clip((y - 0.14) / 0.34, 0, 1); lap = front & (y > 0.14) & (y < 0.50) & (np.abs(x) >= w) & (np.abs(x) < w + 0.034 * np.clip((y - .14) / .1, 0, 1))
-            col[lap] = main * 0.72; tee = front & (y > 0.14) & (np.abs(x) < w); col[tee] = TEE
-            seam = front & (y <= 0.14) & (np.abs(x) < 0.003); col[seam] = main * 0.45
-            for by in (0.10, 0.02): col[front & ((x - 0.018) ** 2 + (y - by) ** 2 < 0.008 ** 2)] = main * 0.3
-            pk = front & (np.abs(np.abs(x) - 0.105) < 0.04) & (np.abs(y + 0.01) < 0.004); col[pk] = main * 0.5
+            w = 0.078 * np.clip((y - 0.14) / 0.34, 0, 1); e = lambda v: np.clip(v / 0.005 + .5, 0, 1)     # bords fondus (pas d'escalier)
+            mix = lambda a, c: a[:, None] * np.asarray(c, np.float32) + (1 - a[:, None]) * col
+            fr = e(z - .02) * e(y - .14) * e(.50 - y); ax = np.abs(x); lw = .034 * np.clip((y - .14) / .1, 0, 1)
+            col = mix(fr * e(w + lw - ax), main * .72); col = mix(fr * e(w - ax), TEE)
+            col = mix(front * (y <= .14) * np.clip(1 - np.abs(x) / .005, 0, 1), main * .45)
+            for by in (0.10, 0.02): col = mix(front * np.clip((.0095 - np.hypot(x - .018, y - by)) / .004, 0, 1), main * .3)
+            col = mix(front * e(.04 - np.abs(ax - .105)) * np.clip(1 - np.abs(y + .01) / .006, 0, 1), main * .5)
             col[(y > 0.49) & (y < 0.522) & (neck < 0.085)] = TEE
         else:
             col[y < -0.095] = main * 0.8; pk = front & (np.abs(np.abs(x) - (0.115 - 0.25 * np.clip(y - 0.0, 0, .12))) < 0.0035) & (y > -0.02) & (y < 0.10); col[pk] = main * 0.6
@@ -68,14 +70,14 @@ def parts_for(name):
         return col, np.zeros(N, np.float32), np.full(N, 0.3, np.float32)
     def mic_c(p, n):
         z = p[:, 2]; N = len(p); col = np.tile(np.array([0.05, 0.05, 0.06], np.float32), (N, 1)); col[z > 0.083] = (0.42, 0.42, 0.45); return col, np.zeros(N, np.float32), np.full(N, 0.5, np.float32)
-    arm = lambda p: capsule(p, (0, 0, 0), (0, -UPPER_ARM, 0), 0.071, 0.060)
+    arm = lambda p: capsule(p, (0, 0, 0), (0, -UPPER_ARM, 0), 0.063, 0.059)
     def farm(p):
         d = capsule(p, (0, 0, 0), (0, -FOREARM + 0.015, 0), 0.060, 0.049); return smin(d, capsule(p, (0, -FOREARM, 0), (0, -FOREARM - 0.02, 0), 0.034), 0.006)
     hips = lambda p: smin(ellipsoid(p, (0, -0.07, 0), (0.150, 0.085, 0.108)), ellipsoid(p, (0, -0.11, 0.0), (0.135, 0.07, 0.1)), 0.03)
-    thigh = lambda p: capsule(p, (0, 0.03, 0), (0, -C.THIGH, 0.0), 0.096, 0.080)
+    thigh = lambda p: capsule(p, (0, 0.03, 0), (0, -C.THIGH, 0.0), 0.088, 0.080)
     shin = lambda p: smin(sphere(p, (0, 0, 0), 0.080), capsule(p, (0, 0, 0), (0, -C.SHIN + 0.0, 0), 0.077, 0.071), 0.02)
     lid = lambda p: np.maximum(np.linalg.norm(p, axis=1) - 0.0462, -p[:, 1])
-    P = {"torso": (torso_sdf(k), (-0.3, -0.2, -0.2), (0.3, 0.72, 0.2), 0.0075, torso_color(o)), "hips": (hips, (-.2, -.22, -.16), (.2, .06, .16), .008, solid(pa, 0, .1)),
+    P = {"torso": (torso_sdf(k), (-0.3, -0.2, -0.2), (0.3, 0.72, 0.2), 0.0042, torso_color(o)), "hips": (hips, (-.2, -.22, -.16), (.2, .06, .16), .008, solid(pa, 0, .1)),
          "thigh": (thigh, (-.13, -.58, -.13), (.13, .16, .13), .0075, solid(pa, 0, .1)), "shin": (shin, (-.11, -.5, -.11), (.11, .11, .11), .007, solid(pa, 0, .1)),
          "shoe": (C.shoe_sdf, (-.09, -.11, -.11), (.09, .09, .2), .005, shoe_c), "upper_arm": (arm, (-.09, -.37, -.09), (.09, .09, .09), .006, solid(m, 0, .12)),
          "forearm": (farm, (-.08, -.31, -.08), (.08, .08, .08), .005, fore), "lid": (lid, (-.052, -.004, -.052), (.052, .052, .052), .0022, solid(SKIN * .93, 0, .1)), "mic": (C.mic_sdf, (-.04, -.04, -.12), (.04, .04, .16), .003, mic_c)}
@@ -89,7 +91,7 @@ def desk_mesh():
         d = box(p, (0, 0.47, 0), (0.58, 0.47, 0.17), 0.05); d = smin(d, box(p, (0, 0.975, 0.0), (0.66, 0.028, 0.23), 0.02), 0.015); return d
     def c(p, n):
         N = len(p); col = np.tile(np.array([0.075, 0.05, 0.13], np.float32), (N, 1)); emi = np.zeros(N, np.float32); y = p[:, 1]
-        col[y > 0.94] = (0.30, 0.24, 0.42); s = (y > 0.955) & (y < 0.985) & (p[:, 2] > 0.2); col[s] = (1.0, 0.62, 0.2); emi[s] = 1.2
+        col[y > 0.94] = (0.16, 0.12, 0.25); s = (y > 0.955) & (y < 0.985) & (p[:, 2] > 0.2); col[s] = (1.0, 0.62, 0.2); emi[s] = 1.2
         return col, emi, np.full(N, 0.35, np.float32)
     return mesh_from_sdf(f, (-.72, -.02, -.28), (.72, 1.03, .28), .014, c)
 
@@ -112,7 +114,7 @@ REST = lambda s: ((s * .262, -.02, .075), (0, -1, .16), (-s, 0, .15), "open")
 MIC = ((.085, .405, .205), (-.95, .12, .25), (.1, .15, -1), "mic")
 def mir(h): return tuple((-v[0], v[1], v[2]) if isinstance(v, tuple) else v for v in h)
 OPEN = ((-.245, .215, .30), (-.30, .12, .92), (.15, .97, -.1), "open")
-OPEN_L = ((-.17, .16, .30), (.12, .05, 1), (.55, .8, 0), "open")
+OPEN_L = ((.18, .15, .30), (-.05, .02, 1), (-.45, .85, 0), "open")
 SHOW = ((-.30, .37, .27), (-.45, .72, .50), (.25, .25, .95), "open")
 CAM = ((-.17, .33, .37), (.10, .05, 1), (.85, -.5, 0), "point")
 UP = ((-.215, .47, .25), (-.03, 1, .12), (.25, -.1, 1), "point")
@@ -182,11 +184,11 @@ class Host:
         for s in (-1, 1):
             c = head @ T(s * .056, .172, .102); out.append(("eye", c @ Ry(ex) @ Rx(-ey), 0.))
             out.append(("lid", c @ Ry(ex * .3) @ Rx(-(43 + 9 * br) + ey * -.45 + g("lid") * 96 + 5 * max(0, g("smile") - .6)), 0.))
-            out.append(("brow", head @ T(s * .061, .233 + .015 * (br + s * bd * .8), .133) @ Rx(-12) @ Rz(s * (-5 - 5 * br)), 0.))
-        op, sm = max(0, g("open")), g("smile"); mw, mh = 1 + .25 * sm - .28 * op, .42 + 1.75 * op; out.append(("mouth", head @ T(0, .074 - .006 * op, .127) @ S(mw, mh, 1), sm * 9 + 2.))
-        if op > .12: out.append(("teeth", head @ T(0, .074 - .006 * op + .0088 * mh, .134) @ S(mw * .95, 1, 1), sm * 9 + 2.))
+            out.append(("brow", head @ T(s * .061, .233 + .015 * (br + s * bd * .55), .133) @ Rx(-12) @ Rz(s * (3 - 5 * max(0, br - .5) + 2 * abs(bd))), 0.))
+        op, sm = max(0, g("open")), g("smile"); mw, mh = 1 + .25 * sm - .28 * op, .42 + 1.75 * op; out.append(("mouth", head @ T(0, .074 - .006 * op, .127) @ S(mw, mh, 1), sm * 15 + 1.))
+        if op > .12: out.append(("teeth", head @ T(0, .074 - .006 * op + .0088 * mh, .134) @ S(mw * .95, 1, 1), sm * 15 + 1.))
         for h, s in (("R", -1), ("L", 1)):
-            p, f, q = [A[h][j] * (1 - u) + B[h][j] * u for j in range(3)]; kd = B[h][3]; sh = (hips @ np.array([s * SH_X, SH_Y + g("shrug"), 0, 1.]))[:3]
+            p, f, q = [A[h][j] * (1 - u) + B[h][j] * u for j in range(3)]; kd = B[h][3]; sh = (hips @ np.array([s * .193, .452 + g("shrug"), 0, 1.]))[:3]
             base = hb if self.desk and p[1] < .16 else hips; w = (base @ np.r_[p, 1.])[:3]; R3 = hips[:3, :3]
             d = w - sh; L = np.linalg.norm(d); mx = UPPER_ARM + FOREARM - .008; d /= L
             if L > mx: w = sh + d * mx; L = mx
