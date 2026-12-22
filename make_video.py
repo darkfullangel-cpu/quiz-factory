@@ -40,7 +40,10 @@ def main():
     r = Renderer(W, H, cache=os.path.join(here, "cache_hq" if float(os.environ.get("QF_MESH_FINE", "0.6")) < 1 else "cache"),
                  samples=int(os.environ.get("QF_SAMPLES", "4")))
     if a.long:
-        from engine.timeline_long import LongTimeline
+        if quiz.get("format") == "lives":
+            from engine.timeline_lives import LivesTimeline as LongTimeline
+        else:
+            from engine.timeline_long import LongTimeline
         tl = LongTimeline(quiz, r, voiced=not a.no_voice)
     else:
         tl = Timeline(quiz, r, compact=True, voiced=not a.no_voice)

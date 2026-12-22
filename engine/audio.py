@@ -97,6 +97,16 @@ def sfx(kind, seed=0):
             f = r.uniform(2500, 6000)
             out[i:i + m] += (np.sin(2 * np.pi * f * t[:m]) * env(m, 0.001, 0.04))[:max(0, min(m, n - i))] * 0.25
         return out
+    if kind == "heartbeat":
+        n = int(0.7 * SR); t = np.arange(n) / SR; x = np.zeros(n)
+        for t0, a in ((0.0, 1.0), (0.24, 0.7)):
+            m = n - int(t0 * SR); tk = t[:m]
+            x[n - m:] += a * np.sin(2 * np.pi * np.cumsum(48 + 40 * np.exp(-tk * 30)) / SR) * np.exp(-tk * 13)
+        return x * 0.9
+    if kind == "lose":
+        n = int(0.5 * SR); t = np.arange(n) / SR
+        f = 420 * 2 ** (-t * 1.6)
+        return lowpass(saw(1, np.cumsum(f) / SR), 1500) * env(n, 0.004, 0.16) * 0.3
     if kind == "outro_hit":
         n = int(2.2 * SR); t = np.arange(n) / SR
         x = sfx("boom") [:n] if len(sfx("boom")) >= n else np.pad(sfx("boom"), (0, n - len(sfx("boom"))))
