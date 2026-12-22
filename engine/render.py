@@ -425,9 +425,13 @@ class Renderer:
         # presentateur
         L["u_amb_top"].value = (0.40, 0.36, 0.52); L["u_amb_bot"].value = (0.16, 0.11, 0.24)
         L["u_key_col"].value = tuple(np.asarray(F["key_col"]) * 0.8)
-        for name, m, bend in pose_to_draws(F["pose"]):
+        if "draws" in F:  # présentateur v2 : contre-jour doux, sans reflets colorés
+            for k in ("u_rim1_col", "u_rim2_col"):
+                c = np.asarray(F["rim1" if k == "u_rim1_col" else "rim2"], float); L[k].value = tuple((0.18 * c + 0.82 * c.mean() * np.array([1.0, 0.93, 0.86])) * 0.38)
+        for name, m, bend in (F["draws"] if "draws" in F else pose_to_draws(F["pose"])):
             L["u_model"].write(gl(m)); L["u_bend"].value = bend
             self.parts[name].render()
+        L["u_rim1_col"].value = F["rim1"]; L["u_rim2_col"].value = F["rim2"]
         L["u_bend"].value = 0.0
         L["u_amb_top"].value = (0.36, 0.32, 0.5); L["u_amb_bot"].value = (0.14, 0.1, 0.22)
         for name, m in F.get("props", []):
