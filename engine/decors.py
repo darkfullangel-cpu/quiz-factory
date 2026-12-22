@@ -198,9 +198,9 @@ def d_rapus():
     for x in (x0, (x0 + x1) / 2, x1): c.rectangle(x - 13, y0 - 13, 26, y1 - y0 + 26); c.fill()
     for y in (y0, y0 + (y1 - y0) * .36, y0 + (y1 - y0) * .70, y1): c.rectangle(x0 - 13, y - 11, x1 - x0 + 26, 22); c.fill()
     for x, y, r, col, lab in ((.98, 2.14, 180, (.96, .72, .22), (.60, .10, .14)), (1.36, 1.44, 165, (.80, .82, .88), (.13, .22, .52)), (.66, 1.46, 122, (.96, .72, .22), (.10, .10, .12)), (-.1, 3.5, 170, (.96, .72, .22), (.13, .22, .52))): disc(c, X(x), Y(y), r, col, lab)
-    im = finish(img(s), 2.6, .32); N = Image.new("RGBA", (W, H)); text(N, .93, 2.74, "HIP-HOP", 118, (255, 240, 250), (255, 40, 150)); T2, t = surf(); rn = random.Random(8)
+    im = finish(img(s), 2.6, .32); T2, t = surf(); rn = random.Random(8)
     for k in range(34): u = k / 33; t.arc(X(-2.4) + u * W, Y(3.06) + 60 * abs(math.sin(u * math.pi * 5)), 13, 0, 7); t.set_source_rgb(1, .80, .45); t.fill()
-    return [lay(im), lay(lights(T2, 34, 1.3), anim=("tw", 1.1, 0)), lay(N, anim=("tw", 2.3, 1.))]
+    return [lay(im), lay(lights(T2, 34, 1.3), anim=("tw", 1.1, 0))]
 
 
 def d_rapnoms():

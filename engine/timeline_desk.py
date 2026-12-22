@@ -82,7 +82,7 @@ class DeskTimeline(Timeline):
             if n.startswith("hand"):
                 x, y, z = m[:3, 3] + m[:3, :3] @ np.array([0, -.08, 0]); h = y - 1.128
                 if h < .22 and z > .2: k = max(0, 1 - h / .22); sh.append(dict(tex="ombre", pos=(x + .02, 1.1305, z + .01), yaw=0, pitch=-90, w=.30 + .25 * h, gain=1., alpha=.85 * k))
-        F["screens_desk"] = [dict(tex="ombre", pos=(0, 1.130, .27), yaw=0, pitch=-90, w=.95, gain=1., alpha=.8)] + sh + [dict(tex="logo_desk", pos=(0, .84, .665), yaw=0, w=.52, gain=1.15)]
+        F["screens_desk"] = [dict(tex="ombre", pos=(0, 1.130, .27), yaw=0, pitch=-90, w=.95, gain=1., alpha=.8)] + sh + [dict(tex="logo_desk", pos=(0, .84, .665), yaw=0, w=.52, gain=1.4)]
         return decors.apply9(F, self.layers, self.q["decor"], t)
 
     def ui(self, t):

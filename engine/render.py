@@ -34,12 +34,13 @@ void main(){
   float diff = smoothstep(-0.25, 0.55, ndl) * 0.8 + 0.2 * max(ndl, 0.0);
   vec3 amb = mix(u_amb_bot, u_amb_top, n.y*0.5+0.5);
   vec3 col = v_col * (amb + u_key_col * diff);
-  float fres = pow(1.0 - max(dot(n,v),0.0), 2.6);
+  float fres = pow(clamp(1.0 - dot(n,v), 0.0, 1.0), 2.6);   // sans borne : valeur negative -> NaN -> rectangle noir apres le flou
   col += fres * (u_rim1_col * max(dot(n,-u_rim1_dir),0.0) + u_rim2_col * max(dot(n,-u_rim2_dir),0.0));
   vec3 h = normalize(-u_key_dir + v);
   col += u_key_col * pow(max(dot(n,h),0.0), 48.0) * v_spec * 0.7;
   col += v_col * v_emi * u_emi_gain;
   col += u_flash * v_col * 0.4;
+  if(!(dot(col,col) < 1e6)) col = v_col;
   frag = vec4(col, 1.0);
 }"""
 
@@ -186,7 +187,7 @@ in vec2 in_p; out vec2 v_uv; void main(){ v_uv=in_p*0.5+0.5; gl_Position=vec4(in
 BRIGHT_FS = """
 #version 330
 uniform sampler2D u_tex; in vec2 v_uv; out vec4 frag;
-void main(){ vec3 c = texture(u_tex, v_uv).rgb; float l = max(c.r,max(c.g,c.b));
+void main(){ vec3 c = texture(u_tex, v_uv).rgb; if(!(dot(c,c) < 1e6)) c = vec3(0.0); float l = max(c.r,max(c.g,c.b));
   frag = vec4(c * smoothstep(1.05, 2.2, l), 1.0); }"""
 BLUR_FS = """
 #version 330
@@ -202,7 +203,7 @@ uniform float u_flash; uniform float u_exposure; in vec2 v_uv; out vec4 frag;
 vec3 aces(vec3 x){ return clamp((x*(2.51*x+0.03))/(x*(2.43*x+0.59)+0.14),0.0,1.0); }
 float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
 void main(){
-  vec3 c = texture(u_scene, v_uv).rgb;
+  vec3 c = texture(u_scene, v_uv).rgb; if(!(dot(c,c) < 1e6)) c = vec3(0.0);
   c += texture(u_b1, v_uv).rgb * 0.9 + texture(u_b2, v_uv).rgb * 0.8;
   // brume douce vers le haut
   c += vec3(0.05,0.03,0.11) * smoothstep(0.2, 1.0, v_uv.y) * 0.6;

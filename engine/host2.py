@@ -47,12 +47,12 @@ def torso_color(o):
             col = mix(front * (y <= .14) * np.clip(1 - np.abs(x) / .005, 0, 1), main * .45)
             for by in (0.10, 0.02): col = mix(front * np.clip((.0095 - np.hypot(x - .018, y - by)) / .004, 0, 1), main * .3)
             col = mix(front * e(.04 - np.abs(ax - .105)) * np.clip(1 - np.abs(y + .01) / .006, 0, 1), main * .5)
-            col[(y > 0.49) & (y < 0.522) & (neck < 0.085)] = TEE
+            col = mix(e(y - .488) * e(.522 - y) * e(.090 - neck), TEE)
         else:
             col[y < -0.095] = main * 0.8; pk = front & (np.abs(np.abs(x) - (0.115 - 0.25 * np.clip(y - 0.0, 0, .12))) < 0.0035) & (y > -0.02) & (y < 0.10); col[pk] = main * 0.6
             for s in (-1, 1): col[front & (np.abs(x - s * 0.035) < 0.0045) & (y > 0.33) & (y < 0.475)] = TEE
             col[(y > 0.49) & (y < 0.528) & (neck < 0.09)] = main * 0.8
-        skin = (y >= 0.522) & (neck < 0.085); col[skin] = SKIN; col[y < -0.119] = main * 0.4
+        sk = np.clip((y - .522) / .004 + .5, 0, 1) * np.clip((.090 - neck) / .005 + .5, 0, 1); col = sk[:, None] * SKIN + (1 - sk[:, None]) * col; col[y < -0.119] = main * 0.4
         return col, np.zeros(N, np.float32), spec
     return c
 

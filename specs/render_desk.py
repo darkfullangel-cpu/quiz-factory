@@ -13,11 +13,8 @@ r = Renderer(W, H, cache="cache_hq", samples=4); tl = DeskTimeline(quiz, r); pri
 
 
 def frame(t):
-    global again; F = tl.frame(t); last = None
-    for _ in range(8):
-        b = r.render(F); a = np.frombuffer(b, np.uint8).reshape(H, W, 3); n = int((a[::16, ::16].max(2) < 10).sum())
-        if n < 12 or (last is not None and abs(n - last) <= 2): return b, a       # propre, ou zone sombre normale (identique deux fois de suite)
-        last = n; again += 1
+    global again; F = tl.frame(t); b = r.render(F); a = np.frombuffer(b, np.uint8).reshape(H, W, 3)
+    if (a[::16, ::16].max(2) < 5).sum() > 30: again += 1        # sert d'alerte : ne doit plus arriver
     return b, a
 
 
@@ -32,7 +29,7 @@ p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt
 N = int(tl.duration * 30); t0 = time.time()
 for f in range(N):
     p.stdin.write(frame(f / 30)[0])
-    if f % 150 == 0: print(f"image {f}/{N} ({time.time()-t0:.0f} s) recalculées {again}", flush=True)
+    if f % 150 == 0: print(f"image {f}/{N} ({time.time()-t0:.0f} s) suspectes {again}", flush=True)
 p.stdin.close(); assert p.wait() == 0
 for o in (a1, a2): subprocess.run(["ffmpeg", "-v", "error", "-i", o, "-f", "null", "-"], check=True); os.replace(o, f"publish/{os.path.basename(o)}")
-print("===", k, "TERMINÉ", round(time.time() - t0), "s ; images recalculées :", again, flush=True)
+print("===", k, "TERMINÉ", round(time.time() - t0), "s ; images suspectes :", again, flush=True)
