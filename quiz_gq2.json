@@ -1,0 +1,4938 @@
+{
+ "format": "lives",
+ "title": "Tu as 3 vies. Survivras-tu à ces 30 questions ?",
+ "hook": [
+  "",
+  ""
+ ],
+ "theme": "fete",
+ "questions": [
+  {
+   "q": "Combien de joueurs par équipe sur un terrain de basket ?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Cinq ! On s'échauffe.",
+   "type": "qcm",
+   "tag": "QUESTION 1/30"
+  },
+  {
+   "q": "Quel animal est sur le logo de Ferrari ?",
+   "choices": [
+    "Taureau",
+    "Jaguar",
+    "Lion",
+    "Cheval"
+   ],
+   "answer": 3,
+   "explain": "Un cheval cabré ! Le taureau, c'est Lamborghini.",
+   "type": "qcm",
+   "tag": "QUESTION 2/30"
+  },
+  {
+   "q": "Dans quel pays se trouve le Machu Picchu ?",
+   "choices": [
+    "Pérou",
+    "Mexique",
+    "Chili",
+    "Bolivie"
+   ],
+   "answer": 0,
+   "explain": "Au Pérou !",
+   "type": "qcm",
+   "tag": "QUESTION 3/30"
+  },
+  {
+   "q": "Quel métal est liquide à température ambiante ?",
+   "choices": [
+    "Plomb",
+    "Étain",
+    "Mercure",
+    "Zinc"
+   ],
+   "answer": 2,
+   "explain": "Le mercure !",
+   "type": "qcm",
+   "tag": "QUESTION 4/30"
+  },
+  {
+   "q": "Qui a peint « Guernica » ?",
+   "choices": [
+    "Dalí",
+    "Picasso",
+    "Miró",
+    "Matisse"
+   ],
+   "answer": 1,
+   "explain": "Pablo Picasso, en 1937 !",
+   "type": "qcm",
+   "tag": "QUESTION 5/30"
+  },
+  {
+   "q": "Combien de touches a un piano classique ?",
+   "choices": [
+    "72",
+    "78",
+    "84",
+    "88"
+   ],
+   "answer": 3,
+   "explain": "88 : 52 blanches et 36 noires !",
+   "type": "qcm",
+   "tag": "QUESTION 6/30"
+  },
+  {
+   "q": "Dans quelle ville se trouve la Sagrada Família ?",
+   "choices": [
+    "Madrid",
+    "Séville",
+    "Barcelone",
+    "Valence"
+   ],
+   "answer": 2,
+   "explain": "À Barcelone ! Son chantier a commencé en 1882.",
+   "type": "qcm",
+   "tag": "QUESTION 7/30"
+  },
+  {
+   "q": "Quelle est la plus grande planète du système solaire ?",
+   "choices": [
+    "Jupiter",
+    "Saturne",
+    "Neptune",
+    "Uranus"
+   ],
+   "answer": 0,
+   "explain": "Jupiter ! Plus de mille Terres tiendraient dedans.",
+   "type": "qcm",
+   "tag": "QUESTION 8/30"
+  },
+  {
+   "q": "Quel est ce pays ?",
+   "choices": [
+    "Grèce",
+    "Italie",
+    "Portugal",
+    "Croatie"
+   ],
+   "answer": 1,
+   "explain": "L'Italie, la célèbre botte !",
+   "type": "img",
+   "tag": "QUESTION 9/30",
+   "img": "map_380"
+  },
+  {
+   "q": "Quel est ce drapeau ?",
+   "choices": [
+    "Jamaïque",
+    "Portugal",
+    "Sénégal",
+    "Brésil"
+   ],
+   "answer": 3,
+   "explain": "Le Brésil !",
+   "type": "img",
+   "tag": "QUESTION 10/30",
+   "img": "flag_br"
+  },
+  {
+   "q": "Quel est cet animal ?",
+   "choices": [
+    "Cigogne",
+    "Héron",
+    "Flamant rose",
+    "Autruche"
+   ],
+   "answer": 2,
+   "explain": "Le flamant rose ! Il naît gris.",
+   "type": "img",
+   "tag": "QUESTION 11/30",
+   "img": "bird"
+  },
+  {
+   "q": "Quel est ce drapeau ?",
+   "choices": [
+    "Corée du Sud",
+    "Japon",
+    "Taïwan",
+    "Singapour"
+   ],
+   "answer": 0,
+   "explain": "La Corée du Sud !",
+   "type": "img",
+   "tag": "QUESTION 12/30",
+   "img": "flag_kr"
+  },
+  {
+   "q": "Quel est ce pays ?",
+   "choices": [
+    "Argentine",
+    "Norvège",
+    "Chili",
+    "Vietnam"
+   ],
+   "answer": 2,
+   "explain": "Le Chili : plus de 4 000 km de long !",
+   "type": "img",
+   "tag": "QUESTION 13/30",
+   "img": "map_152"
+  },
+  {
+   "q": "Quelle est cette île ?",
+   "choices": [
+    "Irlande",
+    "Islande",
+    "Cuba",
+    "Sri Lanka"
+   ],
+   "answer": 1,
+   "explain": "L'Islande !",
+   "type": "img",
+   "tag": "QUESTION 14/30",
+   "img": "map_352"
+  },
+  {
+   "q": "On voit la Grande Muraille de Chine à l'œil nu depuis la Lune.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 1,
+   "explain": "Faux ! Elle est bien trop étroite.",
+   "type": "tf",
+   "tag": "QUESTION 15/30"
+  },
+  {
+   "q": "La tomate est un fruit.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 0,
+   "explain": "Vrai ! Pour les botanistes, c'est un fruit.",
+   "type": "tf",
+   "tag": "QUESTION 16/30"
+  },
+  {
+   "q": "Le bananier est un arbre.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 1,
+   "explain": "Faux ! C'est une herbe géante.",
+   "type": "tf",
+   "tag": "QUESTION 17/30"
+  },
+  {
+   "q": "Vénus met plus de temps à tourner sur elle-même qu'à faire le tour du Soleil.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 0,
+   "explain": "Vrai ! 243 jours contre 225.",
+   "type": "tf",
+   "tag": "QUESTION 18/30"
+  },
+  {
+   "q": "Napoléon était plus petit que la moyenne de son époque.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 1,
+   "explain": "Faux ! Environ 1,69 m : dans la moyenne.",
+   "type": "tf",
+   "tag": "QUESTION 19/30"
+  },
+  {
+   "q": "On n'utilise que 10 % de notre cerveau.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 1,
+   "explain": "Faux ! On se sert de tout le cerveau.",
+   "type": "tf",
+   "tag": "QUESTION 20/30"
+  },
+  {
+   "q": "Cléopâtre a vécu plus près de nous que de la construction de la pyramide de Khéops.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 0,
+   "explain": "Vrai ! 2 500 ans d'un côté, 2 000 de l'autre.",
+   "type": "tf",
+   "tag": "QUESTION 21/30"
+  },
+  {
+   "q": "L'Australie est plus large que la Lune.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 0,
+   "explain": "Vrai ! Environ 4 000 km contre 3 474.",
+   "type": "tf",
+   "tag": "QUESTION 22/30"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "Harpe",
+    "Violon",
+    "Clarinette",
+    "Guitare"
+   ],
+   "answer": 2,
+   "explain": "La clarinette : un instrument à vent !",
+   "type": "qcm",
+   "tag": "QUESTION 23/30"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "Dauphin",
+    "Requin",
+    "Baleine",
+    "Orque"
+   ],
+   "answer": 1,
+   "explain": "Le requin : c'est un poisson !",
+   "type": "qcm",
+   "tag": "QUESTION 24/30"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "Zurich",
+    "Vienne",
+    "Lisbonne",
+    "Varsovie"
+   ],
+   "answer": 0,
+   "explain": "Zurich ! Les autres sont des capitales.",
+   "type": "qcm",
+   "tag": "QUESTION 25/30"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "Molière",
+    "Racine",
+    "Corneille",
+    "Zola"
+   ],
+   "answer": 3,
+   "explain": "Zola ! Les autres sont du XVIIe siècle.",
+   "type": "qcm",
+   "tag": "QUESTION 26/30"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "17",
+    "21",
+    "29",
+    "31"
+   ],
+   "answer": 1,
+   "explain": "21 = 3 × 7. Les autres sont premiers.",
+   "type": "qcm",
+   "tag": "QUESTION 27/30"
+  },
+  {
+   "q": "Quelle est la capitale du Kazakhstan ?",
+   "choices": [
+    "Almaty",
+    "Tachkent",
+    "Astana",
+    "Bichkek"
+   ],
+   "answer": 2,
+   "explain": "Astana ! Noursoultan de 2019 à 2022.",
+   "type": "qcm",
+   "tag": "QUESTION 28/30"
+  },
+  {
+   "q": "Quel métal a pour symbole W ?",
+   "choices": [
+    "Titane",
+    "Tungstène",
+    "Vanadium",
+    "Zirconium"
+   ],
+   "answer": 1,
+   "explain": "Le tungstène ! W comme wolfram.",
+   "type": "qcm",
+   "tag": "QUESTION 29/30"
+  },
+  {
+   "q": "Avec quel pays la France a-t-elle sa plus longue frontière terrestre ?",
+   "choices": [
+    "Espagne",
+    "Allemagne",
+    "Belgique",
+    "Brésil"
+   ],
+   "answer": 3,
+   "explain": "Le Brésil ! 730 km, grâce à la Guyane.",
+   "type": "qcm",
+   "tag": "QUESTION 30/30"
+  },
+  {
+   "q": "Combien de minutes dure un match de rugby à XV ?",
+   "choices": [
+    "60",
+    "70",
+    "80",
+    "90"
+   ],
+   "answer": 2,
+   "explain": "80 minutes ! +1 vie",
+   "type": "qcm",
+   "tag": "RATTRAPAGE"
+  },
+  {
+   "q": "Quel est ce pays ?",
+   "choices": [
+    "Inde",
+    "Afrique du Sud",
+    "Mexique",
+    "Australie"
+   ],
+   "answer": 3,
+   "explain": "L'Australie ! +1 vie",
+   "type": "img",
+   "tag": "RATTRAPAGE",
+   "img": "map_036"
+  },
+  {
+   "q": "Les chauves-souris sont aveugles.",
+   "choices": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer": 1,
+   "explain": "Faux, elles voient ! +1 vie",
+   "type": "tf",
+   "tag": "RATTRAPAGE"
+  },
+  {
+   "q": "Trouve l'intrus !",
+   "choices": [
+    "Terre",
+    "Mars",
+    "Lune",
+    "Saturne"
+   ],
+   "answer": 2,
+   "explain": "La Lune : c'est un satellite ! +1 vie",
+   "type": "qcm",
+   "tag": "RATTRAPAGE"
+  }
+ ],
+ "steps": [
+  {
+   "kind": "manche",
+   "line": "m1",
+   "title": "MANCHE 1",
+   "sub": "L'ÉCHAUFFEMENT",
+   "theme": "fete",
+   "pal": "ocean",
+   "dark": false
+  },
+  {
+   "kind": "q",
+   "i": 0,
+   "ql": "q1",
+   "rl": "r1",
+   "cd": 5,
+   "pal": "ocean"
+  },
+  {
+   "kind": "q",
+   "i": 1,
+   "ql": "q2",
+   "rl": "r2",
+   "cd": 5,
+   "pal": "intro"
+  },
+  {
+   "kind": "q",
+   "i": 2,
+   "ql": "q3",
+   "rl": "r3",
+   "cd": 5,
+   "pal": "sky"
+  },
+  {
+   "kind": "q",
+   "i": 3,
+   "ql": "q4",
+   "rl": "r4",
+   "cd": 5,
+   "pal": "neon"
+  },
+  {
+   "kind": "q",
+   "i": 4,
+   "ql": "q5",
+   "rl": "r5",
+   "cd": 5,
+   "pal": "ocean"
+  },
+  {
+   "kind": "q",
+   "i": 5,
+   "ql": "q6",
+   "rl": "r6",
+   "cd": 5,
+   "pal": "intro"
+  },
+  {
+   "kind": "q",
+   "i": 6,
+   "ql": "q7",
+   "rl": "r7",
+   "cd": 5,
+   "pal": "sky"
+  },
+  {
+   "kind": "q",
+   "i": 7,
+   "ql": "q8",
+   "rl": "r8",
+   "cd": 5,
+   "pal": "neon"
+  },
+  {
+   "kind": "bonus_in",
+   "line": "bt1",
+   "title": "RATTRAPAGE",
+   "sub": "REGAGNE UNE VIE !"
+  },
+  {
+   "kind": "bonus",
+   "i": 30,
+   "ql": "bq1",
+   "rl": "br1",
+   "cd": 5
+  },
+  {
+   "kind": "manche",
+   "line": "m2",
+   "title": "MANCHE 2",
+   "sub": "L'IMAGE MYSTÈRE",
+   "theme": "electrique",
+   "pal": "neon",
+   "dark": false
+  },
+  {
+   "kind": "q",
+   "i": 8,
+   "ql": "q9",
+   "rl": "r9",
+   "cd": 7,
+   "pal": "neon"
+  },
+  {
+   "kind": "q",
+   "i": 9,
+   "ql": "q10",
+   "rl": "r10",
+   "cd": 7,
+   "pal": "vice"
+  },
+  {
+   "kind": "q",
+   "i": 10,
+   "ql": "q11",
+   "rl": "r11",
+   "cd": 7,
+   "pal": "royal"
+  },
+  {
+   "kind": "q",
+   "i": 11,
+   "ql": "q12",
+   "rl": "r12",
+   "cd": 7,
+   "pal": "neon"
+  },
+  {
+   "kind": "q",
+   "i": 12,
+   "ql": "q13",
+   "rl": "r13",
+   "cd": 7,
+   "pal": "vice"
+  },
+  {
+   "kind": "q",
+   "i": 13,
+   "ql": "q14",
+   "rl": "r14",
+   "cd": 7,
+   "pal": "royal"
+  },
+  {
+   "kind": "bonus_in",
+   "line": "bt2",
+   "title": "RATTRAPAGE",
+   "sub": "REGAGNE UNE VIE !"
+  },
+  {
+   "kind": "bonus",
+   "i": 31,
+   "ql": "bq2",
+   "rl": "br2",
+   "cd": 7
+  },
+  {
+   "kind": "manche",
+   "line": "m3",
+   "title": "MANCHE 3",
+   "sub": "VRAI OU FAUX",
+   "theme": "rap",
+   "pal": "lagoon",
+   "dark": false
+  },
+  {
+   "kind": "q",
+   "i": 14,
+   "ql": "q15",
+   "rl": "r15",
+   "cd": 5,
+   "pal": "lagoon"
+  },
+  {
+   "kind": "q",
+   "i": 15,
+   "ql": "q16",
+   "rl": "r16",
+   "cd": 5,
+   "pal": "pitch"
+  },
+  {
+   "kind": "q",
+   "i": 16,
+   "ql": "q17",
+   "rl": "r17",
+   "cd": 5,
+   "pal": "intro"
+  },
+  {
+   "kind": "q",
+   "i": 17,
+   "ql": "q18",
+   "rl": "r18",
+   "cd": 5,
+   "pal": "ice"
+  },
+  {
+   "kind": "q",
+   "i": 18,
+   "ql": "q19",
+   "rl": "r19",
+   "cd": 5,
+   "pal": "lagoon"
+  },
+  {
+   "kind": "q",
+   "i": 19,
+   "ql": "q20",
+   "rl": "r20",
+   "cd": 5,
+   "pal": "pitch"
+  },
+  {
+   "kind": "q",
+   "i": 20,
+   "ql": "q21",
+   "rl": "r21",
+   "cd": 5,
+   "pal": "intro"
+  },
+  {
+   "kind": "q",
+   "i": 21,
+   "ql": "q22",
+   "rl": "r22",
+   "cd": 5,
+   "pal": "ice"
+  },
+  {
+   "kind": "bonus_in",
+   "line": "bt3",
+   "title": "RATTRAPAGE",
+   "sub": "REGAGNE UNE VIE !"
+  },
+  {
+   "kind": "bonus",
+   "i": 32,
+   "ql": "bq3",
+   "rl": "br3",
+   "cd": 5
+  },
+  {
+   "kind": "manche",
+   "line": "m4",
+   "title": "MANCHE 4",
+   "sub": "TROUVE L'INTRUS",
+   "theme": "voxel",
+   "pal": "sunset",
+   "dark": false
+  },
+  {
+   "kind": "q",
+   "i": 22,
+   "ql": "q23",
+   "rl": "r23",
+   "cd": 8,
+   "pal": "sunset"
+  },
+  {
+   "kind": "q",
+   "i": 23,
+   "ql": "q24",
+   "rl": "r24",
+   "cd": 8,
+   "pal": "gold"
+  },
+  {
+   "kind": "q",
+   "i": 24,
+   "ql": "q25",
+   "rl": "r25",
+   "cd": 8,
+   "pal": "vice"
+  },
+  {
+   "kind": "q",
+   "i": 25,
+   "ql": "q26",
+   "rl": "r26",
+   "cd": 8,
+   "pal": "sunset"
+  },
+  {
+   "kind": "q",
+   "i": 26,
+   "ql": "q27",
+   "rl": "r27",
+   "cd": 8,
+   "pal": "gold"
+  },
+  {
+   "kind": "bonus_in",
+   "line": "bt4",
+   "title": "RATTRAPAGE",
+   "sub": "REGAGNE UNE VIE !"
+  },
+  {
+   "kind": "bonus",
+   "i": 33,
+   "ql": "bq4",
+   "rl": "br4",
+   "cd": 8
+  },
+  {
+   "kind": "manche",
+   "line": "m5",
+   "title": "LA FINALE",
+   "sub": "MORT SUBITE",
+   "theme": "electrique",
+   "pal": "danger",
+   "dark": true
+  },
+  {
+   "kind": "q",
+   "i": 27,
+   "ql": "q28",
+   "rl": "r28",
+   "cd": 10,
+   "pal": "danger"
+  },
+  {
+   "kind": "q",
+   "i": 28,
+   "ql": "q29",
+   "rl": "r29",
+   "cd": 10,
+   "pal": "danger"
+  },
+  {
+   "kind": "line",
+   "line": "pre30",
+   "title": "QUESTION 30",
+   "sub": "TU L'ATTENDAIS !"
+  },
+  {
+   "kind": "q",
+   "i": 29,
+   "ql": "q30",
+   "rl": "r30",
+   "cd": 10,
+   "pal": "danger"
+  }
+ ],
+ "score_grid": [
+  [
+   "1 à 10",
+   "ÉCHAUFFÉ"
+  ],
+  [
+   "11 à 20",
+   "RÉSISTANT"
+  ],
+  [
+   "21 à 29",
+   "SI PROCHE !"
+  ],
+  [
+   "30 réussies",
+   "SURVIVANT"
+  ]
+ ],
+ "outro": [
+  "TOMBÉ À QUELLE QUESTION ?",
+  "Abonne-toi pour le prochain Grand Quiz !"
+ ],
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Avec quel pays la France a-t-elle sa plus longue frontière ? La réponse va te surprendre ! C'est la question trente. Mais il va falloir survivre jusque-là.",
+    "file": "voice_gq2/00_intro.mp3",
+    "dur": 7.791,
+    "words": [
+     [
+      0.06,
+      0.311,
+      "Avec"
+     ],
+     [
+      0.431,
+      0.551,
+      "quel"
+     ],
+     [
+      0.591,
+      0.711,
+      "pays"
+     ],
+     [
+      0.791,
+      0.871,
+      "la"
+     ],
+     [
+      0.951,
+      1.111,
+      "France"
+     ],
+     [
+      1.191,
+      1.431,
+      "a-t-elle"
+     ],
+     [
+      1.511,
+      1.591,
+      "sa"
+     ],
+     [
+      1.671,
+      1.831,
+      "plus"
+     ],
+     [
+      1.911,
+      2.071,
+      "longue"
+     ],
+     [
+      2.151,
+      2.631,
+      "frontière"
+     ],
+     [
+      2.951,
+      3.031,
+      "La"
+     ],
+     [
+      3.111,
+      3.351,
+      "réponse"
+     ],
+     [
+      3.431,
+      3.471,
+      "va"
+     ],
+     [
+      3.511,
+      3.671,
+      "te"
+     ],
+     [
+      3.751,
+      4.311,
+      "surprendre"
+     ],
+     [
+      4.684,
+      4.751,
+      "C'est"
+     ],
+     [
+      4.791,
+      4.871,
+      "la"
+     ],
+     [
+      5.031,
+      5.191,
+      "question"
+     ],
+     [
+      5.271,
+      5.911,
+      "trente."
+     ],
+     [
+      5.951,
+      5.991,
+      "Mais"
+     ],
+     [
+      6.031,
+      6.071,
+      "il"
+     ],
+     [
+      6.151,
+      6.231,
+      "va"
+     ],
+     [
+      6.284,
+      6.551,
+      "falloir"
+     ],
+     [
+      6.671,
+      7.031,
+      "survivre"
+     ],
+     [
+      7.111,
+      7.778,
+      "jusque-là."
+     ]
+    ]
+   },
+   "rules": {
+    "text": "Tu as trois vies. Une erreur, une vie en moins. Trois erreurs, t'es éliminé ! Compte bien tes vies, c'est parti !",
+    "file": "voice_gq2/01_rules.mp3",
+    "dur": 5.87,
+    "words": [
+     [
+      0.013,
+      0.04,
+      "Tu"
+     ],
+     [
+      0.12,
+      0.2,
+      "as"
+     ],
+     [
+      0.28,
+      0.44,
+      "trois"
+     ],
+     [
+      0.48,
+      0.96,
+      "vies."
+     ],
+     [
+      1.0,
+      1.08,
+      "Une"
+     ],
+     [
+      1.36,
+      1.68,
+      "erreur,"
+     ],
+     [
+      1.72,
+      1.8,
+      "une"
+     ],
+     [
+      1.88,
+      1.96,
+      "vie"
+     ],
+     [
+      2.0,
+      2.04,
+      "en"
+     ],
+     [
+      2.12,
+      2.547,
+      "moins."
+     ],
+     [
+      2.573,
+      2.76,
+      "Trois"
+     ],
+     [
+      2.88,
+      3.3,
+      "erreurs,"
+     ],
+     [
+      3.36,
+      3.48,
+      "t'es"
+     ],
+     [
+      3.56,
+      3.96,
+      "éliminé"
+     ],
+     [
+      4.36,
+      4.52,
+      "Compte"
+     ],
+     [
+      4.573,
+      4.68,
+      "bien"
+     ],
+     [
+      4.76,
+      4.84,
+      "tes"
+     ],
+     [
+      4.88,
+      5.28,
+      "vies,"
+     ],
+     [
+      5.32,
+      5.4,
+      "c'est"
+     ],
+     [
+      5.52,
+      5.72,
+      "parti"
+     ]
+    ]
+   },
+   "m1": {
+    "text": "[excited] Manche un : l'échauffement. Cinq secondes par question !",
+    "file": "voice_gq2/02_m1.mp3",
+    "dur": 2.71,
+    "words": [
+     [
+      0.06,
+      0.24,
+      "Manche"
+     ],
+     [
+      0.32,
+      0.4,
+      "un"
+     ],
+     [
+      0.693,
+      1.44,
+      "l'échauffement."
+     ],
+     [
+      1.52,
+      1.68,
+      "Cinq"
+     ],
+     [
+      1.76,
+      2.08,
+      "secondes"
+     ],
+     [
+      2.12,
+      2.16,
+      "par"
+     ],
+     [
+      2.24,
+      2.56,
+      "question"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question un ! Combien de joueurs par équipe sur un terrain de basket ?",
+    "file": "voice_gq2/03_q1.mp3",
+    "dur": 3.223,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.353,
+      "un"
+     ],
+     [
+      0.833,
+      0.993,
+      "Combien"
+     ],
+     [
+      1.073,
+      1.113,
+      "de"
+     ],
+     [
+      1.153,
+      1.473,
+      "joueurs"
+     ],
+     [
+      1.553,
+      1.633,
+      "par"
+     ],
+     [
+      1.793,
+      1.953,
+      "équipe"
+     ],
+     [
+      2.033,
+      2.113,
+      "sur"
+     ],
+     [
+      2.193,
+      2.273,
+      "un"
+     ],
+     [
+      2.393,
+      2.513,
+      "terrain"
+     ],
+     [
+      2.553,
+      2.593,
+      "de"
+     ],
+     [
+      2.833,
+      3.073,
+      "basket"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Cinq ! Facile, on s'échauffe.",
+    "file": "voice_gq2/04_r1.mp3",
+    "dur": 2.267,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Cinq"
+     ],
+     [
+      0.86,
+      1.287,
+      "Facile,"
+     ],
+     [
+      1.327,
+      1.367,
+      "on"
+     ],
+     [
+      1.447,
+      2.167,
+      "s'échauffe."
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel animal est sur le logo de Ferrari ?",
+    "file": "voice_gq2/05_q2.mp3",
+    "dur": 2.806,
+    "words": [
+     [
+      0.06,
+      0.26,
+      "Question"
+     ],
+     [
+      0.3,
+      0.5,
+      "deux"
+     ],
+     [
+      0.74,
+      0.82,
+      "Quel"
+     ],
+     [
+      1.02,
+      1.22,
+      "animal"
+     ],
+     [
+      1.3,
+      1.46,
+      "est"
+     ],
+     [
+      1.54,
+      1.62,
+      "sur"
+     ],
+     [
+      1.66,
+      1.7,
+      "le"
+     ],
+     [
+      1.78,
+      2.02,
+      "logo"
+     ],
+     [
+      2.1,
+      2.18,
+      "de"
+     ],
+     [
+      2.26,
+      2.66,
+      "Ferrari"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Un cheval cabré ! Le taureau, c'est Lamborghini.",
+    "file": "voice_gq2/06_r2.mp3",
+    "dur": 3.127,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Un"
+     ],
+     [
+      0.247,
+      0.487,
+      "cheval"
+     ],
+     [
+      0.647,
+      1.047,
+      "cabré"
+     ],
+     [
+      1.34,
+      1.367,
+      "Le"
+     ],
+     [
+      1.527,
+      2.007,
+      "taureau,"
+     ],
+     [
+      2.06,
+      2.167,
+      "c'est"
+     ],
+     [
+      2.207,
+      3.047,
+      "Lamborghini."
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Dans quel pays se trouve le Machu Picchu ?",
+    "file": "voice_gq2/07_q3.mp3",
+    "dur": 2.846,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.46,
+      "trois"
+     ],
+     [
+      0.887,
+      0.94,
+      "Dans"
+     ],
+     [
+      1.06,
+      1.18,
+      "quel"
+     ],
+     [
+      1.22,
+      1.42,
+      "pays"
+     ],
+     [
+      1.5,
+      1.58,
+      "se"
+     ],
+     [
+      1.66,
+      1.82,
+      "trouve"
+     ],
+     [
+      1.9,
+      1.98,
+      "le"
+     ],
+     [
+      2.02,
+      2.3,
+      "Machu"
+     ],
+     [
+      2.38,
+      2.7,
+      "Picchu"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Au Pérou !",
+    "file": "voice_gq2/08_r3.mp3",
+    "dur": 0.717,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Au"
+     ],
+     [
+      0.247,
+      0.567,
+      "Pérou"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel métal est liquide à température ambiante ?",
+    "file": "voice_gq2/09_q4.mp3",
+    "dur": 3.14,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.513,
+      "quatre"
+     ],
+     [
+      0.806,
+      0.913,
+      "Quel"
+     ],
+     [
+      0.993,
+      1.393,
+      "métal"
+     ],
+     [
+      1.473,
+      1.553,
+      "est"
+     ],
+     [
+      1.673,
+      1.873,
+      "liquide"
+     ],
+     [
+      1.953,
+      2.033,
+      "à"
+     ],
+     [
+      2.113,
+      2.513,
+      "température"
+     ],
+     [
+      2.593,
+      2.993,
+      "ambiante"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Le mercure !",
+    "file": "voice_gq2/10_r4.mp3",
+    "dur": 0.877,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.727,
+      "mercure"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Question cinq ! Qui a peint Guernica ?",
+    "file": "voice_gq2/11_q5.mp3",
+    "dur": 2.019,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.273,
+      0.433,
+      "cinq"
+     ],
+     [
+      0.86,
+      0.913,
+      "Qui"
+     ],
+     [
+      0.993,
+      1.073,
+      "a"
+     ],
+     [
+      1.153,
+      1.313,
+      "peint"
+     ],
+     [
+      1.393,
+      1.873,
+      "Guernica"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Pablo Picasso, en mille neuf cent trente-sept !",
+    "file": "voice_gq2/12_r5.mp3",
+    "dur": 2.157,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Pablo"
+     ],
+     [
+      0.447,
+      0.967,
+      "Picasso,"
+     ],
+     [
+      1.047,
+      1.127,
+      "en"
+     ],
+     [
+      1.167,
+      1.247,
+      "mille"
+     ],
+     [
+      1.287,
+      1.407,
+      "neuf"
+     ],
+     [
+      1.447,
+      1.527,
+      "cent"
+     ],
+     [
+      1.607,
+      2.007,
+      "trente-sept"
+     ]
+    ]
+   },
+   "q6": {
+    "text": "Question six ! Combien de touches a un piano classique ?",
+    "file": "voice_gq2/13_q6.mp3",
+    "dur": 2.739,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.353,
+      0.513,
+      "six"
+     ],
+     [
+      0.913,
+      1.073,
+      "Combien"
+     ],
+     [
+      1.153,
+      1.233,
+      "de"
+     ],
+     [
+      1.313,
+      1.553,
+      "touches"
+     ],
+     [
+      1.633,
+      1.673,
+      "a"
+     ],
+     [
+      1.713,
+      1.793,
+      "un"
+     ],
+     [
+      1.833,
+      2.033,
+      "piano"
+     ],
+     [
+      2.113,
+      2.593,
+      "classique"
+     ]
+    ]
+   },
+   "r6": {
+    "text": "Quatre-vingt-huit ! Cinquante-deux blanches et trente-six noires.",
+    "file": "voice_gq2/14_r6.mp3",
+    "dur": 3.047,
+    "words": [
+     [
+      0.06,
+      0.647,
+      "Quatre-vingt-huit"
+     ],
+     [
+      1.047,
+      1.447,
+      "Cinquante-deux"
+     ],
+     [
+      1.527,
+      1.847,
+      "blanches"
+     ],
+     [
+      1.927,
+      2.007,
+      "et"
+     ],
+     [
+      2.087,
+      2.407,
+      "trente-six"
+     ],
+     [
+      2.487,
+      2.967,
+      "noires."
+     ]
+    ]
+   },
+   "q7": {
+    "text": "Question sept ! Dans quelle ville se trouve la Sagrada Família ?",
+    "file": "voice_gq2/15_q7.mp3",
+    "dur": 3.087,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.54,
+      "sept"
+     ],
+     [
+      0.887,
+      0.94,
+      "Dans"
+     ],
+     [
+      1.02,
+      1.18,
+      "quelle"
+     ],
+     [
+      1.26,
+      1.5,
+      "ville"
+     ],
+     [
+      1.54,
+      1.58,
+      "se"
+     ],
+     [
+      1.66,
+      1.82,
+      "trouve"
+     ],
+     [
+      1.9,
+      1.98,
+      "la"
+     ],
+     [
+      2.06,
+      2.46,
+      "Sagrada"
+     ],
+     [
+      2.5,
+      2.94,
+      "Família"
+     ]
+    ]
+   },
+   "r7": {
+    "text": "À Barcelone ! Son chantier a commencé en mille huit cent quatre-vingt-deux.",
+    "file": "voice_gq2/16_r7.mp3",
+    "dur": 3.607,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "À"
+     ],
+     [
+      0.167,
+      0.727,
+      "Barcelone"
+     ],
+     [
+      1.074,
+      1.127,
+      "Son"
+     ],
+     [
+      1.247,
+      1.447,
+      "chantier"
+     ],
+     [
+      1.487,
+      1.527,
+      "a"
+     ],
+     [
+      1.607,
+      2.007,
+      "commencé"
+     ],
+     [
+      2.087,
+      2.247,
+      "en"
+     ],
+     [
+      2.287,
+      2.407,
+      "mille"
+     ],
+     [
+      2.447,
+      2.567,
+      "huit"
+     ],
+     [
+      2.647,
+      2.727,
+      "cent"
+     ],
+     [
+      2.807,
+      3.527,
+      "quatre-vingt-deux."
+     ]
+    ]
+   },
+   "q8": {
+    "text": "Question huit ! Quelle est la plus grande planète du système solaire ?",
+    "file": "voice_gq2/17_q8.mp3",
+    "dur": 3.09,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.46,
+      "huit"
+     ],
+     [
+      0.833,
+      0.94,
+      "Quelle"
+     ],
+     [
+      0.98,
+      1.02,
+      "est"
+     ],
+     [
+      1.1,
+      1.18,
+      "la"
+     ],
+     [
+      1.26,
+      1.34,
+      "plus"
+     ],
+     [
+      1.42,
+      1.66,
+      "grande"
+     ],
+     [
+      1.74,
+      2.06,
+      "planète"
+     ],
+     [
+      2.1,
+      2.14,
+      "du"
+     ],
+     [
+      2.22,
+      2.54,
+      "système"
+     ],
+     [
+      2.58,
+      2.94,
+      "solaire"
+     ]
+    ]
+   },
+   "r8": {
+    "text": "Jupiter ! Plus de mille Terres tiendraient dedans.",
+    "file": "voice_gq2/18_r8.mp3",
+    "dur": 2.66,
+    "words": [
+     [
+      0.06,
+      0.62,
+      "Jupiter"
+     ],
+     [
+      0.967,
+      1.02,
+      "Plus"
+     ],
+     [
+      1.14,
+      1.26,
+      "de"
+     ],
+     [
+      1.3,
+      1.58,
+      "mille"
+     ],
+     [
+      1.66,
+      1.82,
+      "Terres"
+     ],
+     [
+      1.9,
+      2.18,
+      "tiendraient"
+     ],
+     [
+      2.22,
+      2.62,
+      "dedans."
+     ]
+    ]
+   },
+   "bt1": {
+    "text": "[excited] Question de rattrapage ! Si tu trouves, tu regagnes une vie.",
+    "file": "voice_gq2/19_bt1.mp3",
+    "dur": 3.274,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Question"
+     ],
+     [
+      0.36,
+      0.4,
+      "de"
+     ],
+     [
+      0.44,
+      1.0,
+      "rattrapage"
+     ],
+     [
+      1.293,
+      1.32,
+      "Si"
+     ],
+     [
+      1.4,
+      1.48,
+      "tu"
+     ],
+     [
+      1.56,
+      1.96,
+      "trouves,"
+     ],
+     [
+      2.0,
+      2.04,
+      "tu"
+     ],
+     [
+      2.12,
+      2.52,
+      "regagnes"
+     ],
+     [
+      2.6,
+      2.68,
+      "une"
+     ],
+     [
+      2.76,
+      3.24,
+      "vie."
+     ]
+    ]
+   },
+   "bq1": {
+    "text": "Combien de minutes dure un match de rugby à quinze ?",
+    "file": "voice_gq2/20_bq1.mp3",
+    "dur": 2.63,
+    "words": [
+     [
+      0.0,
+      0.32,
+      "Combien"
+     ],
+     [
+      0.4,
+      0.44,
+      "de"
+     ],
+     [
+      0.48,
+      0.88,
+      "minutes"
+     ],
+     [
+      0.96,
+      1.2,
+      "dure"
+     ],
+     [
+      1.24,
+      1.28,
+      "un"
+     ],
+     [
+      1.36,
+      1.52,
+      "match"
+     ],
+     [
+      1.6,
+      1.68,
+      "de"
+     ],
+     [
+      1.76,
+      2.0,
+      "rugby"
+     ],
+     [
+      2.08,
+      2.16,
+      "à"
+     ],
+     [
+      2.28,
+      2.48,
+      "quinze"
+     ]
+    ]
+   },
+   "br1": {
+    "text": "Quatre-vingts minutes ! Bien joué, tu récupères une vie.",
+    "file": "voice_gq2/21_br1.mp3",
+    "dur": 2.81,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Quatre-vingts"
+     ],
+     [
+      0.34,
+      0.74,
+      "minutes"
+     ],
+     [
+      1.06,
+      1.22,
+      "Bien"
+     ],
+     [
+      1.3,
+      1.7,
+      "joué,"
+     ],
+     [
+      1.74,
+      1.78,
+      "tu"
+     ],
+     [
+      1.86,
+      2.26,
+      "récupères"
+     ],
+     [
+      2.3,
+      2.34,
+      "une"
+     ],
+     [
+      2.42,
+      2.66,
+      "vie."
+     ]
+    ]
+   },
+   "m2": {
+    "text": "[excited] Manche deux : l'image mystère. Ouvre grand les yeux !",
+    "file": "voice_gq2/22_m2.mp3",
+    "dur": 3.117,
+    "words": [
+     [
+      0.06,
+      0.247,
+      "Manche"
+     ],
+     [
+      0.287,
+      0.407,
+      "deux"
+     ],
+     [
+      0.727,
+      1.127,
+      "l'image"
+     ],
+     [
+      1.207,
+      1.887,
+      "mystère."
+     ],
+     [
+      2.007,
+      2.247,
+      "Ouvre"
+     ],
+     [
+      2.327,
+      2.567,
+      "grand"
+     ],
+     [
+      2.647,
+      2.727,
+      "les"
+     ],
+     [
+      2.807,
+      2.967,
+      "yeux"
+     ]
+    ]
+   },
+   "q9": {
+    "text": "Question neuf ! Quel est ce pays ?",
+    "file": "voice_gq2/23_q9.mp3",
+    "dur": 1.89,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "neuf"
+     ],
+     [
+      1.02,
+      1.1,
+      "Quel"
+     ],
+     [
+      1.18,
+      1.26,
+      "est"
+     ],
+     [
+      1.34,
+      1.42,
+      "ce"
+     ],
+     [
+      1.5,
+      1.74,
+      "pays"
+     ]
+    ]
+   },
+   "r9": {
+    "text": "L'Italie, la célèbre botte !",
+    "file": "voice_gq2/24_r9.mp3",
+    "dur": 1.89,
+    "words": [
+     [
+      0.06,
+      0.7,
+      "L'Italie,"
+     ],
+     [
+      0.78,
+      0.86,
+      "la"
+     ],
+     [
+      1.02,
+      1.42,
+      "célèbre"
+     ],
+     [
+      1.54,
+      1.74,
+      "botte"
+     ]
+    ]
+   },
+   "q10": {
+    "text": "Question dix ! Quel est ce drapeau ?",
+    "file": "voice_gq2/25_q10.mp3",
+    "dur": 1.783,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Question"
+     ],
+     [
+      0.233,
+      0.513,
+      "dix"
+     ],
+     [
+      0.873,
+      0.913,
+      "Quel"
+     ],
+     [
+      0.993,
+      1.073,
+      "est"
+     ],
+     [
+      1.153,
+      1.233,
+      "ce"
+     ],
+     [
+      1.273,
+      1.633,
+      "drapeau"
+     ]
+    ]
+   },
+   "r10": {
+    "text": "Le Brésil !",
+    "file": "voice_gq2/26_r10.mp3",
+    "dur": 0.797,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.167,
+      0.647,
+      "Brésil"
+     ]
+    ]
+   },
+   "q11": {
+    "text": "Question onze ! Quel est cet animal ?",
+    "file": "voice_gq2/27_q11.mp3",
+    "dur": 1.913,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.567,
+      "onze"
+     ],
+     [
+      0.86,
+      0.967,
+      "Quel"
+     ],
+     [
+      1.007,
+      1.047,
+      "est"
+     ],
+     [
+      1.127,
+      1.207,
+      "cet"
+     ],
+     [
+      1.287,
+      1.767,
+      "animal"
+     ]
+    ]
+   },
+   "r11": {
+    "text": "Le flamant rose ! Il naît gris : sa couleur vient de ce qu'il mange.",
+    "file": "voice_gq2/28_r11.mp3",
+    "dur": 3.927,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.567,
+      "flamant"
+     ],
+     [
+      0.767,
+      0.967,
+      "rose"
+     ],
+     [
+      1.26,
+      1.287,
+      "Il"
+     ],
+     [
+      1.367,
+      1.607,
+      "naît"
+     ],
+     [
+      1.647,
+      1.847,
+      "gris"
+     ],
+     [
+      2.194,
+      2.247,
+      "sa"
+     ],
+     [
+      2.327,
+      2.647,
+      "couleur"
+     ],
+     [
+      2.7,
+      2.807,
+      "vient"
+     ],
+     [
+      2.887,
+      2.967,
+      "de"
+     ],
+     [
+      3.007,
+      3.047,
+      "ce"
+     ],
+     [
+      3.087,
+      3.287,
+      "qu'il"
+     ],
+     [
+      3.394,
+      3.847,
+      "mange."
+     ]
+    ]
+   },
+   "q12": {
+    "text": "Question douze ! Quel est ce drapeau ?",
+    "file": "voice_gq2/29_q12.mp3",
+    "dur": 1.81,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.54,
+      "douze"
+     ],
+     [
+      0.98,
+      1.02,
+      "Quel"
+     ],
+     [
+      1.1,
+      1.18,
+      "est"
+     ],
+     [
+      1.22,
+      1.26,
+      "ce"
+     ],
+     [
+      1.3,
+      1.66,
+      "drapeau"
+     ]
+    ]
+   },
+   "r12": {
+    "text": "La Corée du Sud !",
+    "file": "voice_gq2/30_r12.mp3",
+    "dur": 1.117,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.247,
+      0.487,
+      "Corée"
+     ],
+     [
+      0.527,
+      0.567,
+      "du"
+     ],
+     [
+      0.647,
+      0.967,
+      "Sud"
+     ]
+    ]
+   },
+   "q13": {
+    "text": "Question treize ! Quel est ce pays ?",
+    "file": "voice_gq2/31_q13.mp3",
+    "dur": 1.757,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.567,
+      "treize"
+     ],
+     [
+      0.927,
+      0.967,
+      "Quel"
+     ],
+     [
+      1.047,
+      1.127,
+      "est"
+     ],
+     [
+      1.207,
+      1.287,
+      "ce"
+     ],
+     [
+      1.327,
+      1.607,
+      "pays"
+     ]
+    ]
+   },
+   "r13": {
+    "text": "Le Chili ! Plus de quatre mille kilomètres de long.",
+    "file": "voice_gq2/32_r13.mp3",
+    "dur": 2.993,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "Le"
+     ],
+     [
+      0.273,
+      0.593,
+      "Chili"
+     ],
+     [
+      0.993,
+      1.073,
+      "Plus"
+     ],
+     [
+      1.193,
+      1.313,
+      "de"
+     ],
+     [
+      1.353,
+      1.553,
+      "quatre"
+     ],
+     [
+      1.713,
+      1.793,
+      "mille"
+     ],
+     [
+      1.873,
+      2.353,
+      "kilomètres"
+     ],
+     [
+      2.393,
+      2.433,
+      "de"
+     ],
+     [
+      2.513,
+      2.913,
+      "long."
+     ]
+    ]
+   },
+   "q14": {
+    "text": "Question quatorze ! Quelle est cette île ?",
+    "file": "voice_gq2/33_q14.mp3",
+    "dur": 1.89,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.7,
+      "quatorze"
+     ],
+     [
+      1.06,
+      1.1,
+      "Quelle"
+     ],
+     [
+      1.18,
+      1.26,
+      "est"
+     ],
+     [
+      1.3,
+      1.5,
+      "cette"
+     ],
+     [
+      1.54,
+      1.74,
+      "île"
+     ]
+    ]
+   },
+   "r14": {
+    "text": "L'Islande !",
+    "file": "voice_gq2/34_r14.mp3",
+    "dur": 0.823,
+    "words": [
+     [
+      0.06,
+      0.727,
+      "L'Islande"
+     ]
+    ]
+   },
+   "bt2": {
+    "text": "T'as perdu des vies ? Voilà de quoi te rattraper !",
+    "file": "voice_gq2/35_bt2.mp3",
+    "dur": 2.258,
+    "words": [
+     [
+      0.06,
+      0.108,
+      "T'as"
+     ],
+     [
+      0.188,
+      0.428,
+      "perdu"
+     ],
+     [
+      0.468,
+      0.508,
+      "des"
+     ],
+     [
+      0.588,
+      0.748,
+      "vies"
+     ],
+     [
+      1.095,
+      1.308,
+      "Voilà"
+     ],
+     [
+      1.348,
+      1.388,
+      "de"
+     ],
+     [
+      1.468,
+      1.548,
+      "quoi"
+     ],
+     [
+      1.588,
+      1.628,
+      "te"
+     ],
+     [
+      1.668,
+      2.108,
+      "rattraper"
+     ]
+    ]
+   },
+   "bq2": {
+    "text": "Quel est ce pays ?",
+    "file": "voice_gq2/36_bq2.mp3",
+    "dur": 0.89,
+    "words": [
+     [
+      0.06,
+      0.1,
+      "Quel"
+     ],
+     [
+      0.18,
+      0.26,
+      "est"
+     ],
+     [
+      0.34,
+      0.42,
+      "ce"
+     ],
+     [
+      0.5,
+      0.74,
+      "pays"
+     ]
+    ]
+   },
+   "br2": {
+    "text": "L'Australie ! Une vie de plus.",
+    "file": "voice_gq2/37_br2.mp3",
+    "dur": 1.961,
+    "words": [
+     [
+      0.06,
+      0.647,
+      "L'Australie"
+     ],
+     [
+      0.967,
+      1.047,
+      "Une"
+     ],
+     [
+      1.127,
+      1.207,
+      "vie"
+     ],
+     [
+      1.247,
+      1.287,
+      "de"
+     ],
+     [
+      1.367,
+      2.007,
+      "plus."
+     ]
+    ]
+   },
+   "m3": {
+    "text": "[excited] Manche trois : vrai ou faux. Attention, c'est plein de pièges !",
+    "file": "voice_gq2/38_m3.mp3",
+    "dur": 3.41,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Manche"
+     ],
+     [
+      0.38,
+      0.54,
+      "trois"
+     ],
+     [
+      0.86,
+      1.1,
+      "vrai"
+     ],
+     [
+      1.18,
+      1.26,
+      "ou"
+     ],
+     [
+      1.34,
+      1.74,
+      "faux."
+     ],
+     [
+      1.98,
+      2.38,
+      "Attention,"
+     ],
+     [
+      2.46,
+      2.62,
+      "c'est"
+     ],
+     [
+      2.7,
+      2.82,
+      "plein"
+     ],
+     [
+      2.86,
+      2.94,
+      "de"
+     ],
+     [
+      2.98,
+      3.26,
+      "pièges"
+     ]
+    ]
+   },
+   "q15": {
+    "text": "Question quinze ! On voit la Grande Muraille de Chine à l'œil nu depuis la Lune.",
+    "file": "voice_gq2/39_q15.mp3",
+    "dur": 4.047,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.487,
+      "quinze"
+     ],
+     [
+      0.94,
+      0.967,
+      "On"
+     ],
+     [
+      1.047,
+      1.127,
+      "voit"
+     ],
+     [
+      1.207,
+      1.287,
+      "la"
+     ],
+     [
+      1.367,
+      1.527,
+      "Grande"
+     ],
+     [
+      1.607,
+      1.847,
+      "Muraille"
+     ],
+     [
+      1.887,
+      1.927,
+      "de"
+     ],
+     [
+      2.007,
+      2.327,
+      "Chine"
+     ],
+     [
+      2.407,
+      2.447,
+      "à"
+     ],
+     [
+      2.487,
+      2.727,
+      "l'œil"
+     ],
+     [
+      2.847,
+      2.967,
+      "nu"
+     ],
+     [
+      3.047,
+      3.207,
+      "depuis"
+     ],
+     [
+      3.287,
+      3.367,
+      "la"
+     ],
+     [
+      3.447,
+      4.007,
+      "Lune."
+     ]
+    ]
+   },
+   "r15": {
+    "text": "Faux ! Elle est bien trop étroite.",
+    "file": "voice_gq2/40_r15.mp3",
+    "dur": 2.12,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Faux"
+     ],
+     [
+      0.573,
+      0.64,
+      "Elle"
+     ],
+     [
+      0.68,
+      0.84,
+      "est"
+     ],
+     [
+      0.88,
+      1.08,
+      "bien"
+     ],
+     [
+      1.133,
+      1.24,
+      "trop"
+     ],
+     [
+      1.32,
+      2.04,
+      "étroite."
+     ]
+    ]
+   },
+   "q16": {
+    "text": "Question seize ! La tomate est un fruit.",
+    "file": "voice_gq2/41_q16.mp3",
+    "dur": 2.5,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.54,
+      "seize"
+     ],
+     [
+      0.993,
+      1.02,
+      "La"
+     ],
+     [
+      1.1,
+      1.58,
+      "tomate"
+     ],
+     [
+      1.66,
+      1.74,
+      "est"
+     ],
+     [
+      1.82,
+      1.9,
+      "un"
+     ],
+     [
+      2.02,
+      2.46,
+      "fruit."
+     ]
+    ]
+   },
+   "r16": {
+    "text": "Vrai ! Pour les botanistes, c'est un fruit.",
+    "file": "voice_gq2/42_r16.mp3",
+    "dur": 2.36,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Vrai"
+     ],
+     [
+      0.573,
+      0.6,
+      "Pour"
+     ],
+     [
+      0.68,
+      0.76,
+      "les"
+     ],
+     [
+      0.84,
+      1.48,
+      "botanistes,"
+     ],
+     [
+      1.533,
+      1.64,
+      "c'est"
+     ],
+     [
+      1.68,
+      1.72,
+      "un"
+     ],
+     [
+      1.8,
+      2.28,
+      "fruit."
+     ]
+    ]
+   },
+   "q17": {
+    "text": "Question dix-sept ! Le bananier est un arbre.",
+    "file": "voice_gq2/43_q17.mp3",
+    "dur": 2.74,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.62,
+      "dix-sept"
+     ],
+     [
+      1.127,
+      1.18,
+      "Le"
+     ],
+     [
+      1.26,
+      1.74,
+      "bananier"
+     ],
+     [
+      1.82,
+      1.9,
+      "est"
+     ],
+     [
+      1.98,
+      2.06,
+      "un"
+     ],
+     [
+      2.14,
+      2.7,
+      "arbre."
+     ]
+    ]
+   },
+   "r17": {
+    "text": "Faux ! C'est une herbe géante.",
+    "file": "voice_gq2/44_r17.mp3",
+    "dur": 2.04,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Faux"
+     ],
+     [
+      0.6,
+      0.68,
+      "C'est"
+     ],
+     [
+      0.76,
+      0.84,
+      "une"
+     ],
+     [
+      0.92,
+      1.16,
+      "herbe"
+     ],
+     [
+      1.24,
+      1.96,
+      "géante."
+     ]
+    ]
+   },
+   "q18": {
+    "text": "Question dix-huit ! Vénus met plus de temps à tourner sur elle-même qu'à faire le tour du Soleil.",
+    "file": "voice_gq2/45_q18.mp3",
+    "dur": 4.98,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.7,
+      "dix-huit"
+     ],
+     [
+      1.073,
+      1.5,
+      "Vénus"
+     ],
+     [
+      1.58,
+      1.74,
+      "met"
+     ],
+     [
+      1.86,
+      1.98,
+      "plus"
+     ],
+     [
+      2.06,
+      2.14,
+      "de"
+     ],
+     [
+      2.22,
+      2.3,
+      "temps"
+     ],
+     [
+      2.38,
+      2.46,
+      "à"
+     ],
+     [
+      2.54,
+      2.78,
+      "tourner"
+     ],
+     [
+      2.86,
+      2.94,
+      "sur"
+     ],
+     [
+      3.02,
+      3.34,
+      "elle-même"
+     ],
+     [
+      3.42,
+      3.58,
+      "qu'à"
+     ],
+     [
+      3.66,
+      3.74,
+      "faire"
+     ],
+     [
+      3.82,
+      3.98,
+      "le"
+     ],
+     [
+      4.06,
+      4.14,
+      "tour"
+     ],
+     [
+      4.22,
+      4.3,
+      "du"
+     ],
+     [
+      4.38,
+      4.94,
+      "Soleil."
+     ]
+    ]
+   },
+   "r18": {
+    "text": "Vrai ! Deux cent quarante-trois jours, contre deux cent vingt-cinq.",
+    "file": "voice_gq2/46_r18.mp3",
+    "dur": 3.24,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Vrai"
+     ],
+     [
+      0.653,
+      0.76,
+      "Deux"
+     ],
+     [
+      0.84,
+      0.92,
+      "cent"
+     ],
+     [
+      1.0,
+      1.4,
+      "quarante-trois"
+     ],
+     [
+      1.48,
+      1.8,
+      "jours,"
+     ],
+     [
+      1.96,
+      2.12,
+      "contre"
+     ],
+     [
+      2.2,
+      2.253,
+      "deux"
+     ],
+     [
+      2.28,
+      2.36,
+      "cent"
+     ],
+     [
+      2.44,
+      3.16,
+      "vingt-cinq."
+     ]
+    ]
+   },
+   "q19": {
+    "text": "Question dix-neuf ! Napoléon était plus petit que la moyenne de son époque.",
+    "file": "voice_gq2/47_q19.mp3",
+    "dur": 4.0,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.62,
+      "dix-neuf"
+     ],
+     [
+      1.073,
+      1.58,
+      "Napoléon"
+     ],
+     [
+      1.66,
+      1.98,
+      "était"
+     ],
+     [
+      2.06,
+      2.14,
+      "plus"
+     ],
+     [
+      2.22,
+      2.46,
+      "petit"
+     ],
+     [
+      2.5,
+      2.54,
+      "que"
+     ],
+     [
+      2.62,
+      2.66,
+      "la"
+     ],
+     [
+      2.7,
+      3.02,
+      "moyenne"
+     ],
+     [
+      3.06,
+      3.1,
+      "de"
+     ],
+     [
+      3.18,
+      3.26,
+      "son"
+     ],
+     [
+      3.34,
+      3.98,
+      "époque."
+     ]
+    ]
+   },
+   "r19": {
+    "text": "Faux ! Avec un mètre soixante-neuf environ, il était dans la moyenne.",
+    "file": "voice_gq2/48_r19.mp3",
+    "dur": 3.58,
+    "words": [
+     [
+      0.02,
+      0.22,
+      "Faux"
+     ],
+     [
+      0.513,
+      0.78,
+      "Avec"
+     ],
+     [
+      0.86,
+      0.9,
+      "un"
+     ],
+     [
+      0.94,
+      1.1,
+      "mètre"
+     ],
+     [
+      1.18,
+      1.66,
+      "soixante-neuf"
+     ],
+     [
+      1.82,
+      2.38,
+      "environ,"
+     ],
+     [
+      2.42,
+      2.46,
+      "il"
+     ],
+     [
+      2.54,
+      2.7,
+      "était"
+     ],
+     [
+      2.727,
+      2.78,
+      "dans"
+     ],
+     [
+      2.82,
+      2.86,
+      "la"
+     ],
+     [
+      2.94,
+      3.5,
+      "moyenne."
+     ]
+    ]
+   },
+   "q20": {
+    "text": "Question vingt ! On n'utilise que dix pour cent de notre cerveau.",
+    "file": "voice_gq2/49_q20.mp3",
+    "dur": 3.22,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.62,
+      "vingt"
+     ],
+     [
+      0.833,
+      0.86,
+      "On"
+     ],
+     [
+      0.967,
+      1.34,
+      "n'utilise"
+     ],
+     [
+      1.42,
+      1.5,
+      "que"
+     ],
+     [
+      1.66,
+      1.74,
+      "dix"
+     ],
+     [
+      1.82,
+      1.98,
+      "pour"
+     ],
+     [
+      2.06,
+      2.14,
+      "cent"
+     ],
+     [
+      2.22,
+      2.3,
+      "de"
+     ],
+     [
+      2.38,
+      2.54,
+      "notre"
+     ],
+     [
+      2.62,
+      3.18,
+      "cerveau."
+     ]
+    ]
+   },
+   "r20": {
+    "text": "Faux ! On se sert de tout le cerveau.",
+    "file": "voice_gq2/50_r20.mp3",
+    "dur": 2.2,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Faux"
+     ],
+     [
+      0.493,
+      0.52,
+      "On"
+     ],
+     [
+      0.6,
+      0.68,
+      "se"
+     ],
+     [
+      0.76,
+      1.0,
+      "sert"
+     ],
+     [
+      1.12,
+      1.24,
+      "de"
+     ],
+     [
+      1.32,
+      1.4,
+      "tout"
+     ],
+     [
+      1.44,
+      1.48,
+      "le"
+     ],
+     [
+      1.56,
+      2.12,
+      "cerveau."
+     ]
+    ]
+   },
+   "q21": {
+    "text": "Question vingt-et-un ! Cléopâtre a vécu plus près de nous que de la construction de la pyramide de Khéops.",
+    "file": "voice_gq2/51_q21.mp3",
+    "dur": 5.28,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.82,
+      "vingt-et-un"
+     ],
+     [
+      1.073,
+      1.58,
+      "Cléopâtre"
+     ],
+     [
+      1.66,
+      1.74,
+      "a"
+     ],
+     [
+      1.78,
+      2.06,
+      "vécu"
+     ],
+     [
+      2.18,
+      2.3,
+      "plus"
+     ],
+     [
+      2.34,
+      2.46,
+      "près"
+     ],
+     [
+      2.54,
+      2.62,
+      "de"
+     ],
+     [
+      2.673,
+      2.78,
+      "nous"
+     ],
+     [
+      2.86,
+      2.94,
+      "que"
+     ],
+     [
+      2.98,
+      3.02,
+      "de"
+     ],
+     [
+      3.1,
+      3.18,
+      "la"
+     ],
+     [
+      3.26,
+      3.74,
+      "construction"
+     ],
+     [
+      3.78,
+      3.82,
+      "de"
+     ],
+     [
+      3.86,
+      3.9,
+      "la"
+     ],
+     [
+      3.98,
+      4.38,
+      "pyramide"
+     ],
+     [
+      4.42,
+      4.46,
+      "de"
+     ],
+     [
+      4.54,
+      5.26,
+      "Khéops."
+     ]
+    ]
+   },
+   "r21": {
+    "text": "Vrai ! Il y a environ deux mille cinq cents ans entre la pyramide et elle, et deux mille entre elle et nous.",
+    "file": "voice_gq2/52_r21.mp3",
+    "dur": 5.42,
+    "words": [
+     [
+      0.02,
+      0.22,
+      "Vrai"
+     ],
+     [
+      0.567,
+      0.62,
+      "Il"
+     ],
+     [
+      0.647,
+      0.673,
+      "y"
+     ],
+     [
+      0.7,
+      0.74,
+      "a"
+     ],
+     [
+      0.78,
+      1.1,
+      "environ"
+     ],
+     [
+      1.26,
+      1.313,
+      "deux"
+     ],
+     [
+      1.34,
+      1.5,
+      "mille"
+     ],
+     [
+      1.58,
+      1.66,
+      "cinq"
+     ],
+     [
+      1.78,
+      1.9,
+      "cents"
+     ],
+     [
+      1.98,
+      2.06,
+      "ans"
+     ],
+     [
+      2.14,
+      2.3,
+      "entre"
+     ],
+     [
+      2.34,
+      2.38,
+      "la"
+     ],
+     [
+      2.46,
+      2.94,
+      "pyramide"
+     ],
+     [
+      3.02,
+      3.1,
+      "et"
+     ],
+     [
+      3.18,
+      3.5,
+      "elle,"
+     ],
+     [
+      3.54,
+      3.58,
+      "et"
+     ],
+     [
+      3.74,
+      3.86,
+      "deux"
+     ],
+     [
+      3.9,
+      4.14,
+      "mille"
+     ],
+     [
+      4.22,
+      4.46,
+      "entre"
+     ],
+     [
+      4.54,
+      4.7,
+      "elle"
+     ],
+     [
+      4.86,
+      4.94,
+      "et"
+     ],
+     [
+      4.993,
+      5.34,
+      "nous."
+     ]
+    ]
+   },
+   "q22": {
+    "text": "Question vingt-deux ! L'Australie est plus large que la Lune.",
+    "file": "voice_gq2/53_q22.mp3",
+    "dur": 3.12,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.62,
+      "vingt-deux"
+     ],
+     [
+      0.993,
+      1.58,
+      "L'Australie"
+     ],
+     [
+      1.66,
+      1.74,
+      "est"
+     ],
+     [
+      1.86,
+      1.98,
+      "plus"
+     ],
+     [
+      2.1,
+      2.22,
+      "large"
+     ],
+     [
+      2.3,
+      2.38,
+      "que"
+     ],
+     [
+      2.42,
+      2.46,
+      "la"
+     ],
+     [
+      2.54,
+      3.1,
+      "Lune."
+     ]
+    ]
+   },
+   "r22": {
+    "text": "Vrai ! Environ quatre mille kilomètres, contre trois mille quatre cent soixante-quatorze pour la Lune.",
+    "file": "voice_gq2/54_r22.mp3",
+    "dur": 4.426,
+    "words": [
+     [
+      0.02,
+      0.3,
+      "Vrai"
+     ],
+     [
+      0.567,
+      0.94,
+      "Environ"
+     ],
+     [
+      0.98,
+      1.1,
+      "quatre"
+     ],
+     [
+      1.18,
+      1.26,
+      "mille"
+     ],
+     [
+      1.34,
+      1.9,
+      "kilomètres,"
+     ],
+     [
+      2.06,
+      2.22,
+      "contre"
+     ],
+     [
+      2.3,
+      2.42,
+      "trois"
+     ],
+     [
+      2.46,
+      2.62,
+      "mille"
+     ],
+     [
+      2.66,
+      2.74,
+      "quatre"
+     ],
+     [
+      2.78,
+      2.86,
+      "cent"
+     ],
+     [
+      2.94,
+      3.58,
+      "soixante-quatorze"
+     ],
+     [
+      3.66,
+      3.74,
+      "pour"
+     ],
+     [
+      3.82,
+      3.9,
+      "la"
+     ],
+     [
+      3.94,
+      4.391,
+      "Lune."
+     ]
+    ]
+   },
+   "bt3": {
+    "text": "[excited] Rattrapage ! Même si t'es à zéro, tu peux revenir dans la partie.",
+    "file": "voice_gq2/55_bt3.mp3",
+    "dur": 3.474,
+    "words": [
+     [
+      0.035,
+      0.675,
+      "Rattrapage"
+     ],
+     [
+      0.968,
+      1.075,
+      "Même"
+     ],
+     [
+      1.154,
+      1.194,
+      "si"
+     ],
+     [
+      1.234,
+      1.314,
+      "t'es"
+     ],
+     [
+      1.395,
+      1.434,
+      "à"
+     ],
+     [
+      1.474,
+      1.874,
+      "zéro,"
+     ],
+     [
+      1.954,
+      2.035,
+      "tu"
+     ],
+     [
+      2.075,
+      2.274,
+      "peux"
+     ],
+     [
+      2.355,
+      2.594,
+      "revenir"
+     ],
+     [
+      2.675,
+      2.727,
+      "dans"
+     ],
+     [
+      2.755,
+      2.834,
+      "la"
+     ],
+     [
+      2.954,
+      3.447,
+      "partie."
+     ]
+    ]
+   },
+   "bq3": {
+    "text": "Les chauves-souris sont aveugles.",
+    "file": "voice_gq2/56_bq3.mp3",
+    "dur": 1.64,
+    "words": [
+     [
+      0.027,
+      0.08,
+      "Les"
+     ],
+     [
+      0.12,
+      0.64,
+      "chauves-souris"
+     ],
+     [
+      0.68,
+      0.88,
+      "sont"
+     ],
+     [
+      0.96,
+      1.6,
+      "aveugles."
+     ]
+    ]
+   },
+   "br3": {
+    "text": "Faux, elles voient ! Et toi, tu reprends une vie.",
+    "file": "voice_gq2/57_br3.mp3",
+    "dur": 2.646,
+    "words": [
+     [
+      0.04,
+      0.36,
+      "Faux,"
+     ],
+     [
+      0.44,
+      0.6,
+      "elles"
+     ],
+     [
+      0.64,
+      1.16,
+      "voient"
+     ],
+     [
+      1.22,
+      1.24,
+      "Et"
+     ],
+     [
+      1.32,
+      1.747,
+      "toi,"
+     ],
+     [
+      1.773,
+      1.8,
+      "tu"
+     ],
+     [
+      1.88,
+      2.16,
+      "reprends"
+     ],
+     [
+      2.2,
+      2.28,
+      "une"
+     ],
+     [
+      2.36,
+      2.68,
+      "vie."
+     ]
+    ]
+   },
+   "m4": {
+    "text": "[excited] Manche quatre : trouve l'intrus. Un seul n'a rien à faire là !",
+    "file": "voice_gq2/58_m4.mp3",
+    "dur": 3.33,
+    "words": [
+     [
+      0.06,
+      0.3,
+      "Manche"
+     ],
+     [
+      0.38,
+      0.62,
+      "quatre"
+     ],
+     [
+      0.967,
+      1.18,
+      "trouve"
+     ],
+     [
+      1.233,
+      1.82,
+      "l'intrus."
+     ],
+     [
+      1.94,
+      2.06,
+      "Un"
+     ],
+     [
+      2.14,
+      2.3,
+      "seul"
+     ],
+     [
+      2.34,
+      2.54,
+      "n'a"
+     ],
+     [
+      2.66,
+      2.78,
+      "rien"
+     ],
+     [
+      2.82,
+      2.86,
+      "à"
+     ],
+     [
+      2.94,
+      3.02,
+      "faire"
+     ],
+     [
+      3.1,
+      3.18,
+      "là"
+     ]
+    ]
+   },
+   "q23": {
+    "text": "Question vingt-trois ! Trouve l'intrus !",
+    "file": "voice_gq2/59_q23.mp3",
+    "dur": 1.677,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.567,
+      "vingt-trois"
+     ],
+     [
+      0.994,
+      1.127,
+      "Trouve"
+     ],
+     [
+      1.18,
+      1.527,
+      "l'intrus"
+     ]
+    ]
+   },
+   "r23": {
+    "text": "La clarinette ! C'est un instrument à vent, les autres ont des cordes.",
+    "file": "voice_gq2/60_r23.mp3",
+    "dur": 3.767,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.247,
+      0.807,
+      "clarinette"
+     ],
+     [
+      1.127,
+      1.207,
+      "C'est"
+     ],
+     [
+      1.247,
+      1.287,
+      "un"
+     ],
+     [
+      1.367,
+      1.767,
+      "instrument"
+     ],
+     [
+      1.807,
+      1.847,
+      "à"
+     ],
+     [
+      1.927,
+      2.247,
+      "vent,"
+     ],
+     [
+      2.367,
+      2.487,
+      "les"
+     ],
+     [
+      2.567,
+      2.807,
+      "autres"
+     ],
+     [
+      2.847,
+      2.887,
+      "ont"
+     ],
+     [
+      2.967,
+      3.047,
+      "des"
+     ],
+     [
+      3.127,
+      3.687,
+      "cordes."
+     ]
+    ]
+   },
+   "q24": {
+    "text": "Question vingt-quatre ! Trouve l'intrus !",
+    "file": "voice_gq2/61_q24.mp3",
+    "dur": 1.81,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.7,
+      "vingt-quatre"
+     ],
+     [
+      1.02,
+      1.26,
+      "Trouve"
+     ],
+     [
+      1.313,
+      1.66,
+      "l'intrus"
+     ]
+    ]
+   },
+   "r24": {
+    "text": "Le requin ! C'est un poisson, les autres sont des mammifères.",
+    "file": "voice_gq2/62_r24.mp3",
+    "dur": 3.427,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.167,
+      0.567,
+      "requin"
+     ],
+     [
+      0.887,
+      0.967,
+      "C'est"
+     ],
+     [
+      1.047,
+      1.127,
+      "un"
+     ],
+     [
+      1.167,
+      1.687,
+      "poisson,"
+     ],
+     [
+      1.807,
+      1.927,
+      "les"
+     ],
+     [
+      2.007,
+      2.247,
+      "autres"
+     ],
+     [
+      2.3,
+      2.407,
+      "sont"
+     ],
+     [
+      2.447,
+      2.487,
+      "des"
+     ],
+     [
+      2.527,
+      3.367,
+      "mammifères."
+     ]
+    ]
+   },
+   "q25": {
+    "text": "Question vingt-cinq ! Trouve l'intrus !",
+    "file": "voice_gq2/63_q25.mp3",
+    "dur": 1.77,
+    "words": [
+     [
+      0.06,
+      0.18,
+      "Question"
+     ],
+     [
+      0.26,
+      0.74,
+      "vingt-cinq"
+     ],
+     [
+      1.087,
+      1.22,
+      "Trouve"
+     ],
+     [
+      1.273,
+      1.62,
+      "l'intrus"
+     ]
+    ]
+   },
+   "r25": {
+    "text": "Zurich ! Les autres sont des capitales.",
+    "file": "voice_gq2/64_r25.mp3",
+    "dur": 2.46,
+    "words": [
+     [
+      0.06,
+      0.54,
+      "Zurich"
+     ],
+     [
+      0.887,
+      0.94,
+      "Les"
+     ],
+     [
+      1.02,
+      1.26,
+      "autres"
+     ],
+     [
+      1.3,
+      1.42,
+      "sont"
+     ],
+     [
+      1.46,
+      1.5,
+      "des"
+     ],
+     [
+      1.58,
+      2.38,
+      "capitales."
+     ]
+    ]
+   },
+   "q26": {
+    "text": "Question vingt-six ! Trouve l'intrus !",
+    "file": "voice_gq2/65_q26.mp3",
+    "dur": 1.81,
+    "words": [
+     [
+      0.06,
+      0.22,
+      "Question"
+     ],
+     [
+      0.3,
+      0.78,
+      "vingt-six"
+     ],
+     [
+      1.127,
+      1.26,
+      "Trouve"
+     ],
+     [
+      1.3,
+      1.66,
+      "l'intrus"
+     ]
+    ]
+   },
+   "r26": {
+    "text": "Zola ! Il écrit au dix-neuvième siècle, les autres au dix-septième.",
+    "file": "voice_gq2/66_r26.mp3",
+    "dur": 3.72,
+    "words": [
+     [
+      0.06,
+      0.38,
+      "Zola"
+     ],
+     [
+      0.673,
+      0.7,
+      "Il"
+     ],
+     [
+      0.78,
+      1.02,
+      "écrit"
+     ],
+     [
+      1.06,
+      1.1,
+      "au"
+     ],
+     [
+      1.18,
+      1.66,
+      "dix-neuvième"
+     ],
+     [
+      1.7,
+      2.14,
+      "siècle,"
+     ],
+     [
+      2.22,
+      2.3,
+      "les"
+     ],
+     [
+      2.38,
+      2.62,
+      "autres"
+     ],
+     [
+      2.7,
+      2.78,
+      "au"
+     ],
+     [
+      2.82,
+      3.66,
+      "dix-septième."
+     ]
+    ]
+   },
+   "q27": {
+    "text": "Question vingt-sept ! Trouve l'intrus !",
+    "file": "voice_gq2/67_q27.mp3",
+    "dur": 1.77,
+    "words": [
+     [
+      0.06,
+      0.18,
+      "Question"
+     ],
+     [
+      0.26,
+      0.74,
+      "vingt-sept"
+     ],
+     [
+      1.087,
+      1.22,
+      "Trouve"
+     ],
+     [
+      1.273,
+      1.62,
+      "l'intrus"
+     ]
+    ]
+   },
+   "r27": {
+    "text": "Vingt et un ! C'est trois fois sept, les autres sont des nombres premiers.",
+    "file": "voice_gq2/68_r27.mp3",
+    "dur": 3.567,
+    "words": [
+     [
+      0.06,
+      0.247,
+      "Vingt"
+     ],
+     [
+      0.327,
+      0.367,
+      "et"
+     ],
+     [
+      0.407,
+      0.567,
+      "un"
+     ],
+     [
+      0.78,
+      0.887,
+      "C'est"
+     ],
+     [
+      0.967,
+      1.087,
+      "trois"
+     ],
+     [
+      1.127,
+      1.367,
+      "fois"
+     ],
+     [
+      1.407,
+      1.767,
+      "sept,"
+     ],
+     [
+      1.847,
+      2.007,
+      "les"
+     ],
+     [
+      2.087,
+      2.327,
+      "autres"
+     ],
+     [
+      2.38,
+      2.487,
+      "sont"
+     ],
+     [
+      2.527,
+      2.567,
+      "des"
+     ],
+     [
+      2.607,
+      2.887,
+      "nombres"
+     ],
+     [
+      2.967,
+      3.527,
+      "premiers."
+     ]
+    ]
+   },
+   "bt4": {
+    "text": "Dernier rattrapage avant la finale. Ne le rate pas !",
+    "file": "voice_gq2/69_bt4.mp3",
+    "dur": 2.35,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Dernier"
+     ],
+     [
+      0.36,
+      0.76,
+      "rattrapage"
+     ],
+     [
+      0.8,
+      0.92,
+      "avant"
+     ],
+     [
+      1.0,
+      1.08,
+      "la"
+     ],
+     [
+      1.2,
+      1.64,
+      "finale."
+     ],
+     [
+      1.68,
+      1.72,
+      "Ne"
+     ],
+     [
+      1.76,
+      1.8,
+      "le"
+     ],
+     [
+      1.92,
+      2.04,
+      "rate"
+     ],
+     [
+      2.12,
+      2.2,
+      "pas"
+     ]
+    ]
+   },
+   "bq4": {
+    "text": "Trouve l'intrus !",
+    "file": "voice_gq2/70_bq4.mp3",
+    "dur": 0.743,
+    "words": [
+     [
+      0.06,
+      0.193,
+      "Trouve"
+     ],
+     [
+      0.233,
+      0.593,
+      "l'intrus"
+     ]
+    ]
+   },
+   "br4": {
+    "text": "La Lune ! C'est un satellite.",
+    "file": "voice_gq2/71_br4.mp3",
+    "dur": 1.8,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "La"
+     ],
+     [
+      0.193,
+      0.513,
+      "Lune"
+     ],
+     [
+      0.726,
+      0.833,
+      "C'est"
+     ],
+     [
+      0.913,
+      0.993,
+      "un"
+     ],
+     [
+      1.073,
+      1.673,
+      "satellite."
+     ]
+    ]
+   },
+   "m5": {
+    "text": "[excited] La finale ! Mort subite : tes vies ne comptent plus. Une seule erreur, et c'est fini !",
+    "file": "voice_gq2/72_m5.mp3",
+    "dur": 4.557,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "La"
+     ],
+     [
+      0.167,
+      0.567,
+      "finale"
+     ],
+     [
+      0.94,
+      1.047,
+      "Mort"
+     ],
+     [
+      1.127,
+      1.527,
+      "subite"
+     ],
+     [
+      1.794,
+      1.847,
+      "tes"
+     ],
+     [
+      1.927,
+      2.007,
+      "vies"
+     ],
+     [
+      2.087,
+      2.167,
+      "ne"
+     ],
+     [
+      2.247,
+      2.487,
+      "comptent"
+     ],
+     [
+      2.607,
+      2.967,
+      "plus."
+     ],
+     [
+      3.047,
+      3.127,
+      "Une"
+     ],
+     [
+      3.167,
+      3.287,
+      "seule"
+     ],
+     [
+      3.487,
+      3.767,
+      "erreur,"
+     ],
+     [
+      3.847,
+      3.927,
+      "et"
+     ],
+     [
+      3.98,
+      4.087,
+      "c'est"
+     ],
+     [
+      4.167,
+      4.407,
+      "fini"
+     ]
+    ]
+   },
+   "q28": {
+    "text": "Question vingt-huit ! Quelle est la capitale du Kazakhstan ?",
+    "file": "voice_gq2/73_q28.mp3",
+    "dur": 2.557,
+    "words": [
+     [
+      0.06,
+      0.167,
+      "Question"
+     ],
+     [
+      0.247,
+      0.647,
+      "vingt-huit"
+     ],
+     [
+      0.94,
+      1.047,
+      "Quelle"
+     ],
+     [
+      1.087,
+      1.127,
+      "est"
+     ],
+     [
+      1.167,
+      1.207,
+      "la"
+     ],
+     [
+      1.287,
+      1.687,
+      "capitale"
+     ],
+     [
+      1.767,
+      1.847,
+      "du"
+     ],
+     [
+      1.927,
+      2.407,
+      "Kazakhstan"
+     ]
+    ]
+   },
+   "r28": {
+    "text": "Astana ! Elle s'est appelée Noursoultan de deux mille dix-neuf à deux mille vingt-deux.",
+    "file": "voice_gq2/74_r28.mp3",
+    "dur": 3.78,
+    "words": [
+     [
+      0.06,
+      0.46,
+      "Astana"
+     ],
+     [
+      0.673,
+      0.78,
+      "Elle"
+     ],
+     [
+      0.833,
+      0.94,
+      "s'est"
+     ],
+     [
+      0.98,
+      1.18,
+      "appelée"
+     ],
+     [
+      1.26,
+      1.9,
+      "Noursoultan"
+     ],
+     [
+      1.98,
+      2.06,
+      "de"
+     ],
+     [
+      2.1,
+      2.18,
+      "deux"
+     ],
+     [
+      2.22,
+      2.3,
+      "mille"
+     ],
+     [
+      2.38,
+      2.74,
+      "dix-neuf"
+     ],
+     [
+      2.86,
+      2.94,
+      "à"
+     ],
+     [
+      2.98,
+      3.06,
+      "deux"
+     ],
+     [
+      3.1,
+      3.18,
+      "mille"
+     ],
+     [
+      3.26,
+      3.74,
+      "vingt-deux."
+     ]
+    ]
+   },
+   "q29": {
+    "text": "Question vingt-neuf ! Quel métal a pour symbole la lettre double vé ?",
+    "file": "voice_gq2/75_q29.mp3",
+    "dur": 3.466,
+    "words": [
+     [
+      0.04,
+      0.28,
+      "Question"
+     ],
+     [
+      0.36,
+      0.76,
+      "vingt-neuf"
+     ],
+     [
+      1.053,
+      1.24,
+      "Quel"
+     ],
+     [
+      1.28,
+      1.56,
+      "métal"
+     ],
+     [
+      1.64,
+      1.72,
+      "a"
+     ],
+     [
+      1.8,
+      1.88,
+      "pour"
+     ],
+     [
+      2.0,
+      2.28,
+      "symbole"
+     ],
+     [
+      2.32,
+      2.36,
+      "la"
+     ],
+     [
+      2.44,
+      2.68,
+      "lettre"
+     ],
+     [
+      2.84,
+      3.08,
+      "double"
+     ],
+     [
+      3.16,
+      3.32,
+      "vé"
+     ]
+    ]
+   },
+   "r29": {
+    "text": "Le tungstène ! Double vé, comme wolfram, son autre nom.",
+    "file": "voice_gq2/76_r29.mp3",
+    "dur": 3.307,
+    "words": [
+     [
+      0.06,
+      0.087,
+      "Le"
+     ],
+     [
+      0.247,
+      0.807,
+      "tungstène"
+     ],
+     [
+      1.26,
+      1.367,
+      "Double"
+     ],
+     [
+      1.447,
+      1.767,
+      "vé,"
+     ],
+     [
+      1.807,
+      1.927,
+      "comme"
+     ],
+     [
+      1.967,
+      2.487,
+      "wolfram,"
+     ],
+     [
+      2.567,
+      2.647,
+      "son"
+     ],
+     [
+      2.727,
+      2.887,
+      "autre"
+     ],
+     [
+      2.967,
+      3.287,
+      "nom."
+     ]
+    ]
+   },
+   "pre30": {
+    "text": "Et voilà la question trente. Tu l'attendais !",
+    "file": "voice_gq2/77_pre30.mp3",
+    "dur": 2.047,
+    "words": [
+     [
+      0.02,
+      0.06,
+      "Et"
+     ],
+     [
+      0.14,
+      0.38,
+      "voilà"
+     ],
+     [
+      0.42,
+      0.46,
+      "la"
+     ],
+     [
+      0.54,
+      0.78,
+      "question"
+     ],
+     [
+      0.86,
+      1.34,
+      "trente."
+     ],
+     [
+      1.38,
+      1.42,
+      "Tu"
+     ],
+     [
+      1.46,
+      1.9,
+      "l'attendais"
+     ]
+    ]
+   },
+   "q30": {
+    "text": "Avec quel pays la France a-t-elle sa plus longue frontière terrestre ?",
+    "file": "voice_gq2/78_q30.mp3",
+    "dur": 3.277,
+    "words": [
+     [
+      0.06,
+      0.327,
+      "Avec"
+     ],
+     [
+      0.407,
+      0.487,
+      "quel"
+     ],
+     [
+      0.567,
+      0.727,
+      "pays"
+     ],
+     [
+      0.807,
+      0.887,
+      "la"
+     ],
+     [
+      0.967,
+      1.207,
+      "France"
+     ],
+     [
+      1.287,
+      1.607,
+      "a-t-elle"
+     ],
+     [
+      1.687,
+      1.767,
+      "sa"
+     ],
+     [
+      1.847,
+      1.927,
+      "plus"
+     ],
+     [
+      2.007,
+      2.247,
+      "longue"
+     ],
+     [
+      2.367,
+      2.567,
+      "frontière"
+     ],
+     [
+      2.647,
+      3.127,
+      "terrestre"
+     ]
+    ]
+   },
+   "r30": {
+    "text": "Le Brésil ! Sept cent trente kilomètres, grâce à la Guyane.",
+    "file": "voice_gq2/79_r30.mp3",
+    "dur": 3.382,
+    "words": [
+     [
+      0.06,
+      0.113,
+      "Le"
+     ],
+     [
+      0.193,
+      0.673,
+      "Brésil"
+     ],
+     [
+      1.02,
+      1.073,
+      "Sept"
+     ],
+     [
+      1.233,
+      1.313,
+      "cent"
+     ],
+     [
+      1.393,
+      1.553,
+      "trente"
+     ],
+     [
+      1.633,
+      2.273,
+      "kilomètres,"
+     ],
+     [
+      2.313,
+      2.513,
+      "grâce"
+     ],
+     [
+      2.54,
+      2.566,
+      "à"
+     ],
+     [
+      2.593,
+      2.673,
+      "la"
+     ],
+     [
+      2.793,
+      3.313,
+      "Guyane."
+     ]
+    ]
+   },
+   "outro": {
+    "text": "[excited] Alors, t'as survécu ? Dis-moi en commentaire à quelle question t'es tombé ! Et abonne-toi pour le prochain Grand Quiz.",
+    "file": "voice_gq2/80_outro.mp3",
+    "dur": 5.25,
+    "words": [
+     [
+      0.06,
+      0.323,
+      "Alors,"
+     ],
+     [
+      0.403,
+      0.563,
+      "t'as"
+     ],
+     [
+      0.643,
+      0.963,
+      "survécu"
+     ],
+     [
+      1.323,
+      1.523,
+      "Dis-moi"
+     ],
+     [
+      1.563,
+      1.603,
+      "en"
+     ],
+     [
+      1.723,
+      2.003,
+      "commentaire"
+     ],
+     [
+      2.083,
+      2.163,
+      "à"
+     ],
+     [
+      2.243,
+      2.323,
+      "quelle"
+     ],
+     [
+      2.403,
+      2.643,
+      "question"
+     ],
+     [
+      2.696,
+      2.803,
+      "t'es"
+     ],
+     [
+      2.856,
+      3.043,
+      "tombé"
+     ],
+     [
+      3.336,
+      3.363,
+      "Et"
+     ],
+     [
+      3.443,
+      3.843,
+      "abonne-toi"
+     ],
+     [
+      3.923,
+      4.003,
+      "pour"
+     ],
+     [
+      4.083,
+      4.163,
+      "le"
+     ],
+     [
+      4.243,
+      4.483,
+      "prochain"
+     ],
+     [
+      4.563,
+      4.643,
+      "Grand"
+     ],
+     [
+      4.723,
+      5.283,
+      "Quiz."
+     ]
+    ]
+   }
+  }
+ }
+}

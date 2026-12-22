@@ -73,7 +73,7 @@ class LivesTimeline(LongTimeline):
         V = self.voice; self.lines, self.poses, self.cams, self.ui_ev, self.sfx, self.blocks = [], [], [], [], [], []
         self.rng = rng = random.Random(22); self.entrance = "walk"; self.stance = 0.118
         self.moves, self.spins, self.jumps, self.ball_windows = [(0.05, 1.35, -1.8, 0.0)], [], [], []
-        self.segs, self.theme_spans, self.dark_spans = [], [(0.0, "electrique")], []
+        self.segs, self.theme_spans, self.dark_spans = [], [(0.0, "aucun")], []
         # --- teaser
         a0 = 0.45; d = V["intro"]["dur"]; self.lines.append((a0, "intro", a0 + d))
         self.t_lock = self.wt("intro", a0, "question", 0, 6) - 0.35; self.t_surv = self.wt("intro", a0, "survivre", 0, 9) - 0.7
@@ -139,7 +139,7 @@ class LivesTimeline(LongTimeline):
         r.texture("logo", ui.logo("LE GRAND QUIZ")); r.texture("lock", lock_card())
         q30 = self.allq[29]["q"]; r.texture("teaser", qpanel("QUESTION 30", q30, RED, border=(255, 90, 90)))
         r.texture("surv", ui.big_text("SURVIVRAS-TU ?", 120, glow=(255, 30, 60), h=230)); r.texture("trente", ui.big_text("30 QUESTIONS • 3 VIES", 76, fill=(255, 225, 60), glow=(255, 60, 30), h=180))
-        r.texture("ru0", ui.big_text("3 VIES", 170, glow=(255, 30, 70), h=260)); r.texture("ru1", ui.title_card("1 erreur = 1 vie en moins")); r.texture("ru2", ui.big_text("3 ERREURS : ÉLIMINÉ !", 84, fill=(255, 90, 90), glow=(255, 0, 30), h=200))
+        r.texture("ru0", ui.big_text("3 VIES", 170, glow=(255, 30, 70), h=260)); r.texture("ru1", ui.title_card("1 erreur = −1 vie")); r.texture("ru2", ui.big_text("3 ERREURS : ÉLIMINÉ !", 84, fill=(255, 90, 90), glow=(255, 0, 30), h=200))
         for k in range(1, 11): r.texture(f"cd{k}", ui.countdown_number(k))
         for s in ("on", "off", "gold"): r.texture("h_" + s, hearts.flat(s))
         r.texture("p_lose", pill("FAUX ? −1 VIE", RED)); r.texture("p_win", pill("JUSTE ? +1 VIE", (30, 175, 90))); r.texture("p_out", pill("FAUX ? ÉLIMINÉ !", (190, 10, 30))); r.texture("p_mort", pill("MORT SUBITE", (190, 10, 30))); r.texture("p_vies", pill("COMPTE TES VIES", (90, 50, 190)))
@@ -157,10 +157,10 @@ class LivesTimeline(LongTimeline):
                     for s in ("normal", "correct", "dim"): r.texture(f"a{i}{L}{s}", ui.answer_panel_big(L, qq["choices"][k], s))
             if qq["type"] == "img":
                 im = Image.open(f"{ROOT}/assets/mystere/{qq['img']}.png").convert("RGBA")
-                for k, bl in enumerate((75, 60, 47, 36, 27, 19, 12, 6)): r.texture(f"im{i}_{k}", frame_img(im.filter(ImageFilter.GaussianBlur(bl)), bd))
+                for k, bl in enumerate((75, 60, 47, 36, 27, 19, 12, 6)): r.texture(f"im{i}_{k}", frame_img(im.filter(ImageFilter.GaussianBlur(bl * (.4 if qq["img"] == "map_152" else 1))), bd))
                 r.texture(f"im{i}_r", frame_img(Image.open(f"{ROOT}/assets/mystere/{qq['img']}_r.png").convert("RGBA"), (90, 255, 140)))
         r.texture("grid", score_grid(self.q["score_grid"])); o = self.q["outro"]
-        r.texture("o1", ui.big_text(o[0], 96, glow=(255, 80, 200), h=240)); r.texture("o3", ui.big_text(o[1], 60, fill=(255, 235, 140), glow=(255, 120, 40), h=200))
+        r.texture("o1", ui.big_text(o[0], 96, glow=(255, 80, 200), h=240)); r.texture("o3", ui.big_text(o[1], 60, fill=(255, 235, 140), glow=(255, 120, 40), w=1500, h=200))
 
     def palette(self, t):
         cur = prev = self.pal[0][1]; ts = 0.0
@@ -182,11 +182,11 @@ class LivesTimeline(LongTimeline):
                 u = t - th
                 if u < 0: continue
                 y = 2.05 + 2.2 * max(0, 1 - u / .35) ** 2 + .16 * abs(math.sin(min(u, 1.2) * 8)) * math.exp(-u * 4) + .03 * math.sin(t * 2 + k) + 2 * out
-                x = .62 + k * .56; yaw = 14 * math.sin(t * 1.6 + k)
+                x = .72 + k * .66; yaw = 14 * math.sin(t * 1.6 + k)
                 lost = (k == 2 and t >= self.t_1) or (t >= self.t_3 + .12 * (2 - k) and t < self.t_go - .15)
                 if lost:
-                    t_l = self.t_1 if k == 2 and t < self.t_3 else self.t_3 + .12 * (2 - k); o = ease_out_back(min(1, (t - t_l) / .25)); P += hearts.broken(x, y, .1, .2, yaw * .4, 0, "off", 9 * o, .09 * o)
-                else: P += hearts.whole(x, y, .1, .2 * (1 + .06 * max(0, math.sin(t * 6))), yaw)
+                    t_l = self.t_1 if k == 2 and t < self.t_3 else self.t_3 + .12 * (2 - k); o = ease_out_back(min(1, (t - t_l) / .25)); P += hearts.broken(x, y, .1, .26, yaw * .4, 0, "off", 9 * o, .09 * o)
+                else: P += hearts.whole(x, y, .1, .26 * (1 + .06 * max(0, math.sin(t * 6))), yaw)
         for t0, t1, k, st in self.segs:
             if k == "bonus_in" and t0 <= t < t1 + .3:
                 u = (t - t0) / max(.1, t1 - t0 - .5); s = .3 * ease_out_back(min(1, (t - t0) / .4)) * (1 - ease((t - t1) / .3)); 
@@ -221,12 +221,12 @@ class LivesTimeline(LongTimeline):
             if not b["S"] - .1 <= t < b["E"] + .4: continue
             i, qq, CD, tp = b["i"], b["q"], b["cd"], b["q"]["type"]
             if not b["bonus"]: pop(b["S"] + .02, b["panel"] - .12, dict(tex=f"qn{i}", cx=X, cy=.3, w=.48))
-            qy, xt, end = .1 if tp == "img" else .235, b["R"] + 1.1, b["E"] - .22; zz = .03 * math.sin(t * 1.7)
+            qy, xt, end = .118 if tp == "img" else .235, b["R"] + 1.1, b["E"] - .22; zz = .03 * math.sin(t * 1.7)
             if t < xt: pop(b["panel"], end, dict(tex=f"q{i}", cx=X, cy=qy, w=.5, z=zz), "flipx")
             else: pop(xt, end, dict(tex=f"x{i}", cx=X, cy=qy, w=.5, z=zz), "flipx")
             if tp == "img":
                 u = 0 if t < b["C"] else (t - b["C"]) / CD * 7.99; k = min(7, int(u)); fr = u - k
-                el = dict(tex=f"im{i}_r" if t >= b["R"] else f"im{i}_{k}", cx=X, cy=.4, w=.345, z=zz)
+                el = dict(tex=f"im{i}_r" if t >= b["R"] else f"im{i}_{k}", cx=X, cy=.41, w=.335, z=zz)
                 if t >= b["R"]: el["scale"] = 1 + .1 * math.sin(min((t - b["R"]) / .35, 1) * math.pi)
                 pop(b["panel"] + .15, end, el, "flipy")
                 if b["C"] <= t < b["R"] and k < 7 and fr > .5: E.append(dict(el, tex=f"im{i}_{k + 1}", alpha=(fr - .5) * 2))
@@ -259,5 +259,5 @@ class LivesTimeline(LongTimeline):
                 u = min(1, (t - b["R"] - .5) / .25); y = .09 if fin else .215
                 E.append(dict(tex="p_out" if fin else ("p_win" if b["bonus"] else "p_lose"), cx=.12, cy=y, w=.2, scale=.4 + .6 * ease_out_back(u, 2), alpha=u * min(1, max(0, (b["E"] - t) / .2))))
         O = self.outro_start; D = self.duration + 1
-        pop(O + .25, D, dict(tex="o1", cx=X, cy=.13, w=.55)); pop(O + 1.5, D, dict(tex="grid", cx=X, cy=.5, w=.46), "flipx"); pop(self.t_sub, D, dict(tex="o3", cx=X, cy=.87, w=.56, scale=1 + .04 * math.sin(t * 7)))
+        pop(O + .25, D, dict(tex="o1", cx=X, cy=.13, w=.55)); pop(O + 1.5, D, dict(tex="grid", cx=X, cy=.5, w=.46), "flipx"); pop(self.t_sub, D, dict(tex="o3", cx=X, cy=.87, w=.66, scale=1 + .02 * math.sin(t * 7)))
         return E
