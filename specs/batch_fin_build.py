@@ -5,6 +5,7 @@ Entrées : specs/fin_media.json ({clé: {prompt, gid, words (ou null), url}}), s
 Usage : python3 specs/batch_fin_build.py
 """
 import json, os, re, subprocess, sys
+import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "specs"))
 from batch_fin import QUIZZES, KEYS, VOICE_ID, VOICE_NAME, OUTRO
@@ -20,7 +21,7 @@ def is_word(w):
 
 def cut(src, dst, a, b):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-ss", f"{a:.3f}", "-to", f"{b:.3f}",
-                    "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse", "-c:a", "libmp3lame", "-q:a", "2", dst], check=True)
+                    "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse", "-c:a", "libmp3lame", "-b:a", "256k", dst], check=True)
 
 
 def dur_of(f):
@@ -38,18 +39,38 @@ def split_take(words, paragraphs, src, out_paths):
             acc += norm(ws[j]["text"]); grp.append(ws[j]); j += 1
         assert acc == target, (acc, target)
         segs.append(grp)
-    total = dur_of(src); res = []
-    for n, grp in enumerate(segs):
-        real = [w for w in grp if is_word(w)]
-        a = real[0]["start"] - 0.06; b = real[-1]["end"] + 0.15
-        if n > 0:
-            pe = [w for w in segs[n - 1] if is_word(w)][-1]["end"]; a = max(a, (pe + real[0]["start"]) / 2)
-        if n + 1 < len(segs):
-            ns = [w for w in segs[n + 1] if is_word(w)][0]["start"]; b = min(b, (real[-1]["end"] + ns) / 2)
-        a = max(a, 0.0); b = min(b, total)
-        cut(src, os.path.join(ROOT, out_paths[n]), a, b)
-        res.append(dict(dur=round(b - a, 3), words=[[round(w["start"] - a, 3), round(w["end"] - a, 3), w["text"]] for w in real]))
+    # Les horodatages placent souvent le debut du mot 0,1 a 0,25 s trop tard (« estion deux ») :
+    # on cherche le vrai silence autour de chaque replique dans le son lui-meme.
+    total = dur_of(src); res = []; e = levels(src); quiet = e < max(-46.0, float(np.percentile(e, 3)) + 6)
+    real_ = [[w for w in g if is_word(w)] for g in segs]; N = len(e)
+
+    def gap(lo, hi):                                              # plus longue plage calme de [lo, hi[ (en centiemes)
+        best = (0, lo, lo); i = max(lo, 0); hi = min(hi, N)
+        while i < hi:
+            if quiet[i]:
+                j = i
+                while j < N and quiet[j]: j += 1
+                best = max(best, (j - i, i, j)); i = j
+            i += 1
+        return best
+    B = []
+    for n, g in enumerate(real_):
+        lo = int(real_[n - 1][-1]["start"] * 100) + 5 if n else 0; ln, g0, g1 = gap(lo, int(g[0]["start"] * 100) + 6)
+        if n and ln < 6: print("ATTENTION pause courte", src, n, ln)
+        B.append((g0, g1) if ln else (0, 0))
+    i = min(int(real_[-1][-1]["end"] * 100) - 3, N - 1)
+    while i < N and not quiet[i:i + 12].all(): i += 1
+    B.append((i, N))
+    for n, real in enumerate(real_):
+        on = B[n][1] / 100; a = max(0.0, on - min(0.07, (B[n][1] - B[n][0]) / 200)); g0, g1 = B[n + 1]; b = min(total, g0 / 100 + min(0.12, (g1 - g0) / 200))
+        cut(src, os.path.join(ROOT, out_paths[n]), a, b); ws_ = [[round(w["start"] - a, 3), round(w["end"] - a, 3), w["text"]] for w in real]
+        ws_[0][0] = round(min(ws_[0][0], on - a), 3); res.append(dict(dur=round(b - a, 3), words=ws_))
     return res
+
+
+def levels(src):
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-ac", "1", "-ar", "24000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+    n = len(x) // 240; return 20 * np.log10(np.sqrt((x[:n * 240].reshape(n, 240) ** 2).mean(1)) + 1e-6)
 
 
 def hook2(raw_words):

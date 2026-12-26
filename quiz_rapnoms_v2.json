@@ -75,8 +75,8 @@
  ],
  "hook2_word": 3,
  "outro_site": "Rejoue sur notre site : lien en bio !",
- "outro_site_t": 2.92,
- "outro_sub_t": 6.107,
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
  "voice": {
   "engine": "ElevenLabs eleven_v4",
   "voice_name": "Julien",
@@ -85,508 +85,508 @@
    "intro": {
     "text": "[excited] Spécial Nouvel An ! Quiz rap français !",
     "file": "voice_desk/intro_rapnoms.mp3",
-    "dur": 2.08,
+    "dur": 2.4,
     "words": [
      [
-      0.06,
-      0.33,
+      0.07,
+      0.59,
       "Spécial"
      ],
      [
-      0.41,
-      0.65,
+      0.67,
+      0.91,
       "Nouvel"
      ],
      [
-      0.73,
-      0.81,
+      0.99,
+      1.07,
       "An"
      ],
      [
-      1.21,
-      1.29,
+      1.47,
+      1.55,
       "Quiz"
      ],
      [
-      1.37,
-      1.53,
+      1.63,
+      1.79,
       "rap"
      ],
      [
-      1.57,
-      1.93,
+      1.83,
+      2.19,
       "français"
      ]
     ]
    },
    "q1": {
     "text": "Question une ! Quel rappeur s'appelle en réalité Aurélien Cotentin ?",
-    "file": "voice_rapnoms/01_q1.mp3",
-    "dur": 3.703,
+    "file": "voice_desk/rapnoms_q1.mp3",
+    "dur": 3.89,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.38,
       "Question"
      ],
      [
-      0.273,
-      0.513,
+      0.46,
+      0.7,
       "une"
      ],
      [
-      0.833,
-      0.993,
+      1.02,
+      1.18,
       "Quel"
      ],
      [
-      1.073,
-      1.313,
+      1.26,
+      1.5,
       "rappeur"
      ],
      [
-      1.393,
-      1.713,
+      1.58,
+      1.9,
       "s'appelle"
      ],
      [
-      1.753,
-      1.793,
+      1.94,
+      1.98,
       "en"
      ],
      [
-      1.873,
-      2.353,
+      2.06,
+      2.54,
       "réalité"
      ],
      [
-      2.513,
-      2.993,
+      2.7,
+      3.18,
       "Aurélien"
      ],
      [
-      3.073,
-      3.553,
+      3.26,
+      3.74,
       "Cotentin"
      ]
     ]
    },
    "r1": {
     "text": "Orelsan !",
-    "file": "voice_rapnoms/02_r1.mp3",
-    "dur": 0.797,
+    "file": "voice_desk/rapnoms_r1.mp3",
+    "dur": 0.89,
     "words": [
      [
-      0.06,
-      0.647,
+      0.07,
+      0.69,
       "Orelsan"
      ]
     ]
    },
    "q2": {
     "text": "Question deux ! Quel rappeur s'appelle en réalité Julien Mari ?",
-    "file": "voice_rapnoms/03_q2.mp3",
-    "dur": 3.383,
+    "file": "voice_desk/rapnoms_q2.mp3",
+    "dur": 3.65,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.43,
       "Question"
      ],
      [
-      0.273,
-      0.553,
+      0.51,
+      0.79,
       "deux"
      ],
      [
-      0.806,
-      0.913,
+      1.043,
+      1.15,
       "Quel"
      ],
      [
-      0.993,
-      1.313,
+      1.23,
+      1.55,
       "rappeur"
      ],
      [
-      1.393,
-      1.713,
+      1.63,
+      1.95,
       "s'appelle"
      ],
      [
-      1.753,
-      1.793,
+      1.99,
+      2.03,
       "en"
      ],
      [
-      1.833,
-      2.353,
+      2.07,
+      2.59,
       "réalité"
      ],
      [
-      2.593,
-      2.833,
+      2.83,
+      3.07,
       "Julien"
      ],
      [
-      2.913,
-      3.233,
+      3.15,
+      3.47,
       "Mari"
      ]
     ]
    },
    "r2": {
     "text": "Jul, le Marseillais !",
-    "file": "voice_rapnoms/04_r2.mp3",
-    "dur": 1.33,
+    "file": "voice_desk/rapnoms_r2.mp3",
+    "dur": 1.47,
     "words": [
      [
-      0.06,
-      0.54,
+      0.07,
+      0.64,
       "Jul,"
      ],
      [
-      0.58,
-      0.62,
+      0.68,
+      0.72,
       "le"
      ],
      [
-      0.7,
-      1.18,
+      0.8,
+      1.28,
       "Marseillais"
      ]
     ]
    },
    "q3": {
     "text": "Question trois ! Quel rappeur s'appelle en réalité Élie Yaffa ?",
-    "file": "voice_rapnoms/05_q3.mp3",
-    "dur": 3.357,
+    "file": "voice_desk/rapnoms_q3.mp3",
+    "dur": 3.565,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.37,
       "Question"
      ],
      [
-      0.247,
-      0.407,
+      0.45,
+      0.61,
       "trois"
      ],
      [
-      0.887,
-      0.967,
+      1.09,
+      1.17,
       "Quel"
      ],
      [
-      1.047,
-      1.287,
+      1.25,
+      1.49,
       "rappeur"
      ],
      [
-      1.367,
-      1.687,
+      1.57,
+      1.89,
       "s'appelle"
      ],
      [
-      1.727,
-      1.767,
+      1.93,
+      1.97,
       "en"
      ],
      [
-      1.847,
-      2.327,
+      2.05,
+      2.53,
       "réalité"
      ],
      [
-      2.487,
-      2.807,
+      2.69,
+      3.01,
       "Élie"
      ],
      [
-      2.847,
-      3.207,
+      3.05,
+      3.41,
       "Yaffa"
      ]
     ]
    },
    "r3": {
     "text": "Booba !",
-    "file": "voice_rapnoms/06_r3.mp3",
-    "dur": 0.557,
+    "file": "voice_desk/rapnoms_r3.mp3",
+    "dur": 0.72,
     "words": [
      [
-      0.06,
-      0.407,
+      0.07,
+      0.52,
       "Booba"
      ]
     ]
    },
    "q4": {
     "text": "Question quatre ! Quel rappeur s'appelle en réalité Ken Samaras ?",
-    "file": "voice_rapnoms/07_q4.mp3",
-    "dur": 3.597,
+    "file": "voice_desk/rapnoms_q4.mp3",
+    "dur": 3.8,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.36,
       "Question"
      ],
      [
-      0.247,
-      0.567,
+      0.44,
+      0.76,
       "quatre"
      ],
      [
-      0.86,
-      0.967,
+      1.053,
+      1.16,
       "Quel"
      ],
      [
-      1.047,
-      1.367,
+      1.24,
+      1.56,
       "rappeur"
      ],
      [
-      1.447,
-      1.767,
+      1.64,
+      1.96,
       "s'appelle"
      ],
      [
-      1.807,
-      1.847,
+      2.0,
+      2.04,
       "en"
      ],
      [
-      1.927,
-      2.407,
+      2.12,
+      2.6,
       "réalité"
      ],
      [
-      2.567,
-      2.807,
+      2.76,
+      3.0,
       "Ken"
      ],
      [
-      2.847,
-      3.447,
+      3.04,
+      3.64,
       "Samaras"
      ]
     ]
    },
    "r4": {
     "text": "Nekfeu !",
-    "file": "voice_rapnoms/08_r4.mp3",
-    "dur": 0.637,
+    "file": "voice_desk/rapnoms_r4.mp3",
+    "dur": 0.795,
     "words": [
      [
-      0.06,
-      0.487,
+      0.07,
+      0.6,
       "Nekfeu"
      ]
     ]
    },
    "q5": {
     "text": "Dernière question, la plus dure ! Quel rappeur s'appelle en réalité William Nzobazola ?",
-    "file": "voice_rapnoms/09_q5.mp3",
-    "dur": 5.117,
+    "file": "voice_desk/rapnoms_q5.mp3",
+    "dur": 5.2,
     "words": [
      [
-      0.06,
-      0.327,
+      0.07,
+      0.4,
       "Dernière"
      ],
      [
-      0.407,
-      0.967,
+      0.48,
+      1.04,
       "question,"
      ],
      [
-      1.007,
-      1.047,
+      1.08,
+      1.12,
       "la"
      ],
      [
-      1.207,
-      1.367,
+      1.28,
+      1.44,
       "plus"
      ],
      [
-      1.407,
-      1.687,
+      1.48,
+      1.76,
       "dure"
      ],
      [
-      1.98,
-      2.087,
+      2.053,
+      2.16,
       "Quel"
      ],
      [
-      2.167,
-      2.487,
+      2.24,
+      2.56,
       "rappeur"
      ],
      [
-      2.567,
-      2.887,
+      2.64,
+      2.96,
       "s'appelle"
      ],
      [
-      2.927,
-      2.967,
+      3.0,
+      3.04,
       "en"
      ],
      [
-      3.047,
-      3.527,
+      3.12,
+      3.6,
       "réalité"
      ],
      [
-      3.767,
-      4.167,
+      3.84,
+      4.24,
       "William"
      ],
      [
-      4.247,
-      4.967,
+      4.32,
+      5.04,
       "Nzobazola"
      ]
     ]
    },
    "r5": {
     "text": "Ninho !",
-    "file": "voice_rapnoms/10_r5.mp3",
-    "dur": 0.637,
+    "file": "voice_desk/rapnoms_r5.mp3",
+    "dur": 0.74,
     "words": [
      [
-      0.06,
-      0.487,
+      0.07,
+      0.58,
       "Ninho"
      ]
     ]
    },
    "outro": {
     "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
-    "file": "voice_common/outro_site_julien.mp3",
+    "file": "voice_desk/outro.mp3",
     "dur": 7.51,
     "words": [
      [
-      0.0,
-      0.56,
+      -0.02,
+      0.54,
       "Alors,"
      ],
      [
-      0.64,
-      0.8,
+      0.62,
+      0.78,
       "combien"
      ],
      [
-      0.88,
-      0.96,
+      0.86,
+      0.94,
       "sur"
      ],
      [
-      1.04,
-      1.28,
+      1.02,
+      1.26,
       "cinq"
      ],
      [
-      1.6,
-      1.76,
+      1.58,
+      1.74,
       "Dis-le"
      ],
      [
-      1.84,
-      1.92,
+      1.82,
+      1.9,
       "en"
      ],
      [
-      2.04,
-      2.4,
+      2.02,
+      2.38,
       "commentaire"
      ],
      [
-      2.827,
-      2.88,
+      2.807,
+      2.86,
       "Et"
      ],
      [
-      2.92,
-      3.12,
+      2.9,
+      3.1,
       "viens"
      ],
      [
-      3.173,
-      3.36,
+      3.153,
+      3.34,
       "battre"
      ],
      [
-      3.44,
-      3.52,
+      3.42,
+      3.5,
       "les"
      ],
      [
-      3.6,
-      3.84,
+      3.58,
+      3.82,
       "autres"
      ],
      [
-      3.92,
-      4.16,
+      3.9,
+      4.14,
       "joueurs"
      ],
      [
-      4.24,
-      4.32,
+      4.22,
+      4.3,
       "sur"
      ],
      [
-      4.4,
-      4.64,
+      4.38,
+      4.62,
       "notre"
      ],
      [
-      4.76,
-      4.88,
+      4.74,
+      4.86,
       "site"
      ],
      [
-      5.28,
-      5.36,
+      5.26,
+      5.34,
       "lien"
      ],
      [
-      5.4,
-      5.44,
+      5.38,
+      5.42,
       "en"
      ],
      [
-      5.52,
-      5.68,
+      5.5,
+      5.66,
       "bio"
      ],
      [
-      6.107,
-      6.48,
+      6.087,
+      6.46,
       "Abonne-toi"
      ],
      [
-      6.56,
-      6.64,
+      6.54,
+      6.62,
       "pour"
      ],
      [
-      6.68,
-      6.72,
+      6.66,
+      6.7,
       "le"
      ],
      [
-      6.8,
-      7.04,
+      6.78,
+      7.02,
       "prochain"
      ],
      [
-      7.2,
-      7.36,
+      7.18,
+      7.34,
       "quiz"
      ]
     ]

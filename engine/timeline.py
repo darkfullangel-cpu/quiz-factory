@@ -479,6 +479,7 @@ class Timeline:
         hx = self.host_x(t) * 0.7
         pos = pos + np.array([hx, 0.1, 0]); tg = tg + np.array([hx, 0.1, 0])
         # camera "a l'epaule" legere
+        if getattr(self, 'steady', False): return dict(pos=tuple(pos), target=tuple(tg), fov=float(fov))
         pos = pos + np.array([noise(t * 0.5, 11) * 0.03, noise(t * 0.6, 12) * 0.02, 0])
         tg = tg + np.array([noise(t * 0.4, 13) * 0.015, noise(t * 0.5, 14) * 0.012, 0])
         # secousse a la revelation

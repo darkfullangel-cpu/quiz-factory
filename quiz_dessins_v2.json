@@ -75,8 +75,8 @@
  ],
  "hook2_word": 6,
  "outro_site": "Rejoue sur notre site : lien en bio !",
- "outro_site_t": 2.92,
- "outro_sub_t": 6.107,
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
  "voice": {
   "engine": "ElevenLabs eleven_v4",
   "voice_name": "Julien",
@@ -85,568 +85,568 @@
    "intro": {
     "text": "[excited] Quiz dessins animés !",
     "file": "voice_desk/intro_dessins.mp3",
-    "dur": 0.89,
+    "dur": 1.225,
     "words": [
      [
-      0.06,
-      0.1,
+      0.07,
+      0.39,
       "Quiz"
      ],
      [
-      0.22,
-      0.42,
+      0.51,
+      0.71,
       "dessins"
      ],
      [
-      0.54,
-      0.74,
+      0.83,
+      1.03,
       "animés"
      ]
     ]
    },
    "q1": {
     "text": "Question une ! Dans Le Roi lion, comment s'appelle le père de Simba ?",
-    "file": "voice_dessins/01_q1.mp3",
-    "dur": 3.703,
+    "file": "voice_desk/dessins_q1.mp3",
+    "dur": 3.99,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.42,
       "Question"
      ],
      [
-      0.353,
-      0.593,
+      0.58,
+      0.82,
       "une"
      ],
      [
-      0.993,
-      1.073,
+      1.22,
+      1.3,
       "Dans"
      ],
      [
-      1.153,
-      1.193,
+      1.38,
+      1.42,
       "Le"
      ],
      [
-      1.233,
-      1.393,
+      1.46,
+      1.62,
       "Roi"
      ],
      [
-      1.553,
-      1.873,
+      1.78,
+      2.1,
       "lion,"
      ],
      [
-      1.993,
-      2.113,
+      2.22,
+      2.34,
       "comment"
      ],
      [
-      2.193,
-      2.593,
+      2.42,
+      2.82,
       "s'appelle"
      ],
      [
-      2.633,
-      2.673,
+      2.86,
+      2.9,
       "le"
      ],
      [
-      2.833,
-      2.993,
+      3.06,
+      3.22,
       "père"
      ],
      [
-      3.033,
-      3.073,
+      3.26,
+      3.3,
       "de"
      ],
      [
-      3.233,
-      3.553,
+      3.46,
+      3.78,
       "Simba"
      ]
     ]
    },
    "r1": {
     "text": "Mufasa !",
-    "file": "voice_dessins/02_r1.mp3",
-    "dur": 0.77,
+    "file": "voice_desk/dessins_r1.mp3",
+    "dur": 0.89,
     "words": [
      [
-      0.06,
-      0.62,
+      0.07,
+      0.69,
       "Mufasa"
      ]
     ]
    },
    "q2": {
     "text": "Question deux ! Comment s'appelle le père de Nemo ?",
-    "file": "voice_dessins/03_q2.mp3",
-    "dur": 2.423,
+    "file": "voice_desk/dessins_q2.mp3",
+    "dur": 2.7,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.42,
       "Question"
      ],
      [
-      0.273,
-      0.553,
+      0.5,
+      0.78,
       "deux"
      ],
      [
-      0.86,
-      0.913,
+      1.087,
+      1.14,
       "Comment"
      ],
      [
-      0.993,
-      1.313,
+      1.22,
+      1.54,
       "s'appelle"
      ],
      [
-      1.393,
-      1.473,
+      1.62,
+      1.7,
       "le"
      ],
      [
-      1.633,
-      1.793,
+      1.86,
+      2.02,
       "père"
      ],
      [
-      1.833,
-      1.873,
+      2.06,
+      2.1,
       "de"
      ],
      [
-      1.953,
-      2.273,
+      2.18,
+      2.5,
       "Nemo"
      ]
     ]
    },
    "r2": {
     "text": "Marin, le poisson-clown !",
-    "file": "voice_dessins/04_r2.mp3",
-    "dur": 1.57,
+    "file": "voice_desk/dessins_r2.mp3",
+    "dur": 1.71,
     "words": [
      [
-      0.06,
-      0.54,
+      0.07,
+      0.62,
       "Marin,"
      ],
      [
-      0.58,
-      0.62,
+      0.66,
+      0.7,
       "le"
      ],
      [
-      0.7,
-      1.42,
+      0.78,
+      1.5,
       "poisson-clown"
      ]
     ]
    },
    "q3": {
     "text": "Question trois ! Quel studio a créé Shrek ?",
-    "file": "voice_dessins/05_q3.mp3",
-    "dur": 2.557,
+    "file": "voice_desk/dessins_q3.mp3",
+    "dur": 2.74,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.35,
       "Question"
      ],
      [
-      0.247,
-      0.607,
+      0.43,
+      0.79,
       "trois"
      ],
      [
-      0.887,
-      0.967,
+      1.07,
+      1.15,
       "Quel"
      ],
      [
-      1.207,
-      1.447,
+      1.39,
+      1.63,
       "studio"
      ],
      [
-      1.527,
-      1.687,
+      1.71,
+      1.87,
       "a"
      ],
      [
-      1.767,
-      1.927,
+      1.95,
+      2.11,
       "créé"
      ],
      [
-      2.007,
-      2.407,
+      2.19,
+      2.59,
       "Shrek"
      ]
     ]
    },
    "r3": {
     "text": "DreamWorks !",
-    "file": "voice_dessins/06_r3.mp3",
-    "dur": 0.717,
+    "file": "voice_desk/dessins_r3.mp3",
+    "dur": 0.96,
     "words": [
      [
-      0.06,
-      0.567,
+      0.07,
+      0.78,
       "DreamWorks"
      ]
     ]
    },
    "q4": {
     "text": "Question quatre ! En quelle année est sorti Toy Story ?",
-    "file": "voice_dessins/07_q4.mp3",
-    "dur": 2.877,
+    "file": "voice_desk/dessins_q4.mp3",
+    "dur": 3.085,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.36,
       "Question"
      ],
      [
-      0.327,
-      0.567,
+      0.52,
+      0.76,
       "quatre"
      ],
      [
-      0.94,
-      0.967,
+      1.133,
+      1.16,
       "En"
      ],
      [
-      1.127,
-      1.207,
+      1.32,
+      1.4,
       "quelle"
      ],
      [
-      1.287,
-      1.607,
+      1.48,
+      1.8,
       "année"
      ],
      [
-      1.687,
-      1.767,
+      1.88,
+      1.96,
       "est"
      ],
      [
-      1.887,
-      2.087,
+      2.08,
+      2.28,
       "sorti"
      ],
      [
-      2.167,
-      2.327,
+      2.36,
+      2.52,
       "Toy"
      ],
      [
-      2.407,
-      2.727,
+      2.6,
+      2.92,
       "Story"
      ]
     ]
    },
    "r4": {
     "text": "En mille neuf cent quatre-vingt-quinze, premier film entièrement en images de synthèse !",
-    "file": "voice_dessins/08_r4.mp3",
-    "dur": 3.97,
+    "file": "voice_desk/dessins_r4.mp3",
+    "dur": 4.13,
     "words": [
      [
-      0.06,
-      0.14,
+      0.07,
+      0.28,
       "En"
      ],
      [
-      0.18,
-      0.26,
+      0.32,
+      0.4,
       "mille"
      ],
      [
-      0.3,
-      0.42,
+      0.44,
+      0.56,
       "neuf"
      ],
      [
-      0.46,
-      0.54,
+      0.6,
+      0.68,
       "cent"
      ],
      [
-      0.62,
-      1.5,
+      0.76,
+      1.64,
       "quatre-vingt-quinze,"
      ],
      [
-      1.62,
-      1.9,
+      1.76,
+      2.04,
       "premier"
      ],
      [
-      1.98,
-      2.3,
+      2.12,
+      2.44,
       "film"
      ],
      [
-      2.42,
-      2.86,
+      2.56,
+      3.0,
       "entièrement"
      ],
      [
-      2.94,
-      3.02,
+      3.08,
+      3.16,
       "en"
      ],
      [
-      3.14,
-      3.26,
+      3.28,
+      3.4,
       "images"
      ],
      [
-      3.3,
-      3.34,
+      3.44,
+      3.48,
       "de"
      ],
      [
-      3.42,
-      3.82,
+      3.56,
+      3.96,
       "synthèse"
      ]
     ]
    },
    "q5": {
     "text": "Dernière question, la plus dure ! Qui a réalisé Le Voyage de Chihiro ?",
-    "file": "voice_dessins/09_q5.mp3",
-    "dur": 4.237,
+    "file": "voice_desk/dessins_q5.mp3",
+    "dur": 4.34,
     "words": [
      [
-      0.06,
-      0.327,
+      0.07,
+      0.43,
       "Dernière"
      ],
      [
-      0.407,
-      0.967,
+      0.51,
+      1.07,
       "question,"
      ],
      [
-      1.007,
-      1.047,
+      1.11,
+      1.15,
       "la"
      ],
      [
-      1.207,
-      1.367,
+      1.31,
+      1.47,
       "plus"
      ],
      [
-      1.407,
-      1.687,
+      1.51,
+      1.79,
       "dure"
      ],
      [
-      2.087,
-      2.167,
+      2.19,
+      2.27,
       "Qui"
      ],
      [
-      2.247,
-      2.327,
+      2.35,
+      2.43,
       "a"
      ],
      [
-      2.407,
-      2.887,
+      2.51,
+      2.99,
       "réalisé"
      ],
      [
-      2.927,
-      2.967,
+      3.03,
+      3.07,
       "Le"
      ],
      [
-      3.127,
-      3.447,
+      3.23,
+      3.55,
       "Voyage"
      ],
      [
-      3.487,
-      3.527,
+      3.59,
+      3.63,
       "de"
      ],
      [
-      3.607,
-      4.087,
+      3.71,
+      4.19,
       "Chihiro"
      ]
     ]
    },
    "r5": {
     "text": "Hayao Miyazaki, du studio Ghibli !",
-    "file": "voice_dessins/10_r5.mp3",
-    "dur": 2.21,
+    "file": "voice_desk/dessins_r5.mp3",
+    "dur": 2.365,
     "words": [
      [
-      0.06,
-      0.3,
+      0.07,
+      0.44,
       "Hayao"
      ],
      [
-      0.34,
-      1.1,
+      0.48,
+      1.24,
       "Miyazaki,"
      ],
      [
-      1.14,
-      1.18,
+      1.28,
+      1.32,
       "du"
      ],
      [
-      1.26,
-      1.58,
+      1.4,
+      1.72,
       "studio"
      ],
      [
-      1.66,
-      2.06,
+      1.8,
+      2.2,
       "Ghibli"
      ]
     ]
    },
    "outro": {
     "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
-    "file": "voice_common/outro_site_julien.mp3",
+    "file": "voice_desk/outro.mp3",
     "dur": 7.51,
     "words": [
      [
-      0.0,
-      0.56,
+      -0.02,
+      0.54,
       "Alors,"
      ],
      [
-      0.64,
-      0.8,
+      0.62,
+      0.78,
       "combien"
      ],
      [
-      0.88,
-      0.96,
+      0.86,
+      0.94,
       "sur"
      ],
      [
-      1.04,
-      1.28,
+      1.02,
+      1.26,
       "cinq"
      ],
      [
-      1.6,
-      1.76,
+      1.58,
+      1.74,
       "Dis-le"
      ],
      [
-      1.84,
-      1.92,
+      1.82,
+      1.9,
       "en"
      ],
      [
-      2.04,
-      2.4,
+      2.02,
+      2.38,
       "commentaire"
      ],
      [
-      2.827,
-      2.88,
+      2.807,
+      2.86,
       "Et"
      ],
      [
-      2.92,
-      3.12,
+      2.9,
+      3.1,
       "viens"
      ],
      [
-      3.173,
-      3.36,
+      3.153,
+      3.34,
       "battre"
      ],
      [
-      3.44,
-      3.52,
+      3.42,
+      3.5,
       "les"
      ],
      [
-      3.6,
-      3.84,
+      3.58,
+      3.82,
       "autres"
      ],
      [
-      3.92,
-      4.16,
+      3.9,
+      4.14,
       "joueurs"
      ],
      [
-      4.24,
-      4.32,
+      4.22,
+      4.3,
       "sur"
      ],
      [
-      4.4,
-      4.64,
+      4.38,
+      4.62,
       "notre"
      ],
      [
-      4.76,
-      4.88,
+      4.74,
+      4.86,
       "site"
      ],
      [
-      5.28,
-      5.36,
+      5.26,
+      5.34,
       "lien"
      ],
      [
-      5.4,
-      5.44,
+      5.38,
+      5.42,
       "en"
      ],
      [
-      5.52,
-      5.68,
+      5.5,
+      5.66,
       "bio"
      ],
      [
-      6.107,
-      6.48,
+      6.087,
+      6.46,
       "Abonne-toi"
      ],
      [
-      6.56,
-      6.64,
+      6.54,
+      6.62,
       "pour"
      ],
      [
-      6.68,
-      6.72,
+      6.66,
+      6.7,
       "le"
      ],
      [
-      6.8,
-      7.04,
+      6.78,
+      7.02,
       "prochain"
      ],
      [
-      7.2,
-      7.36,
+      7.18,
+      7.34,
       "quiz"
      ]
     ]

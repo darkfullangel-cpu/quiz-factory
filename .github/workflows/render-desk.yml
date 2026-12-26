@@ -25,6 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         cle: ${{ fromJson(needs.liste.outputs.cles) }}
+        net: [web, tiktok]
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -33,8 +34,9 @@ jobs:
       - env:
           LIBGL_ALWAYS_SOFTWARE: "1"
           PYTHONHASHSEED: "0"
+          QF_NET: ${{ matrix.net }}
         run: mkdir -p cache_hq sortie publish && python specs/render_desk.py ${{ matrix.cle }}
       - run: |
           git config user.name "quiz-factory-bot"; git config user.email "actions@users.noreply.github.com"
-          git add publish/${{ matrix.cle }}.mp4 publish/${{ matrix.cle }}_yt.mp4 && git commit -m "Rendu ${{ matrix.cle }}"
-          for i in $(seq 8); do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 12 + 3)); done; exit 1
+          git add publish/${{ matrix.cle }}*.mp4 && git commit -m "Rendu ${{ matrix.cle }} ${{ matrix.net }}"
+          for i in $(seq 15); do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 12 + 3)); done; exit 1

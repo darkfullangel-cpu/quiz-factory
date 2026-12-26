@@ -1,12 +1,12 @@
 """QUIZ FACTORY - Shorts « au pupitre » : démarrage direct, présentateur v2, fond peint animé selon le thème."""
-import math, random
+import math, os, random
 import numpy as np
 from PIL import Image, ImageFilter
 from . import timeline as TL, ui, host2 as H, decors
 from .timeline import Timeline, ease, ease_out_back
 from .character import T
 from .host2 import G, OPEN, SHOW, CAM, UP, FIST, CLASP, DK_R, DK_F, mir
-V0 = .12; CD = 3.0; MIN_DUR = 62.5
+TIKTOK = os.environ.get("QF_NET") == "tiktok"; V0 = .12; CD = 3.0; MIN_DUR = 62.5
 L_ = mir
 OPENW = ((-.36, .27, .27), (-.62, .22, .72), (.10, .97, -.1), "open")                       # paume ouverte, bras écarté
 DOWN = ((-.19, .26, .40), (.05, -.72, .69), (.9, -.1, -.1), "point")                          # montre le bas (commentaires)
@@ -41,6 +41,11 @@ class DeskTimeline(Timeline):
         for b in B:
             s = (-1) ** b["i"]; self.cams += [(b["S"], (.14 * s, 1.79, 3.08), (0, 1.50, 0), 45), (b["C"], (.02 * s, 1.76, 2.92), (0, 1.505, 0), 45), (b["C"] + CD, (-.05 * s, 1.74, 2.66), (0, 1.525, 0), 44), (b["R"] + .45, (-.13 * s, 1.78, 3.02), (0, 1.50, 0), 45), (b["E"] - .25, (-.18 * s, 1.80, 3.12), (0, 1.50, 0), 45)]
         self.cams += [(O + .6, (0, 1.80, 3.12), (0, 1.50, 0), 45), (D, (.06, 1.76, 2.92), (0, 1.51, 0), 45)]
+        self.steady = TIKTOK
+        if TIKTOK:                                                                    # TikTok compresse très fort : plans fixes, un seul resserrement vif au compte à rebours
+            P0, P1, G0 = (0, 1.78, 3.02), (0, 1.75, 2.74), (0, 1.505, 0); c = [(0, P0, G0, 45)]
+            for b in B: c += [(b["C"] - .1, P0, G0, 45), (b["C"] + .35, P1, G0, 45), (b["R"] - .05, P1, G0, 45), (b["R"] + .4, P0, G0, 45)]
+            self.cams = c + [(D, P0, G0, 45)]
         # --- parole
         self.syl, self.speak_spans, beats = [], [], []
         for st, k, end in self.lines:

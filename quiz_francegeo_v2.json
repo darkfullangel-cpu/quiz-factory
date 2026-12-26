@@ -75,8 +75,8 @@
  ],
  "hook2_word": 6,
  "outro_site": "Rejoue sur notre site : lien en bio !",
- "outro_site_t": 2.92,
- "outro_sub_t": 6.107,
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
  "voice": {
   "engine": "ElevenLabs eleven_v4",
   "voice_name": "Julien",
@@ -85,618 +85,618 @@
    "intro": {
     "text": "[excited] Quiz sur la France !",
     "file": "voice_desk/intro_francegeo.mp3",
-    "dur": 1.04,
+    "dur": 1.275,
     "words": [
      [
-      0.06,
-      0.09,
+      0.07,
+      0.3,
       "Quiz"
      ],
      [
-      0.17,
-      0.25,
+      0.38,
+      0.46,
       "sur"
      ],
      [
-      0.33,
-      0.41,
+      0.54,
+      0.62,
       "la"
      ],
      [
-      0.65,
-      0.89,
+      0.86,
+      1.1,
       "France"
      ]
     ]
    },
    "q1": {
     "text": "Question une ! Quel est le plus haut sommet de France ?",
-    "file": "voice_francegeo/01_q1.mp3",
-    "dur": 2.823,
+    "file": "voice_desk/francegeo_q1.mp3",
+    "dur": 3.055,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.39,
       "Question"
      ],
      [
-      0.273,
-      0.513,
+      0.47,
+      0.71,
       "une"
      ],
      [
-      0.913,
-      1.073,
+      1.11,
+      1.27,
       "Quel"
      ],
      [
-      1.113,
-      1.153,
+      1.31,
+      1.35,
       "est"
      ],
      [
-      1.233,
-      1.313,
+      1.43,
+      1.51,
       "le"
      ],
      [
-      1.433,
-      1.553,
+      1.63,
+      1.75,
       "plus"
      ],
      [
-      1.606,
-      1.713,
+      1.803,
+      1.91,
       "haut"
      ],
      [
-      1.793,
-      2.113,
+      1.99,
+      2.31,
       "sommet"
      ],
      [
-      2.153,
-      2.193,
+      2.35,
+      2.39,
       "de"
      ],
      [
-      2.273,
-      2.673,
+      2.47,
+      2.87,
       "France"
      ]
     ]
    },
    "r1": {
     "text": "Le mont Blanc, plus de quatre mille huit cents mètres !",
-    "file": "voice_francegeo/02_r1.mp3",
-    "dur": 2.397,
+    "file": "voice_desk/francegeo_r1.mp3",
+    "dur": 2.52,
     "words": [
      [
-      0.06,
-      0.087,
+      0.07,
+      0.17,
       "Le"
      ],
      [
-      0.167,
-      0.247,
+      0.25,
+      0.33,
       "mont"
      ],
      [
-      0.327,
-      0.727,
+      0.41,
+      0.81,
       "Blanc,"
      ],
      [
-      0.807,
-      0.887,
+      0.89,
+      0.97,
       "plus"
      ],
      [
-      1.007,
-      1.127,
+      1.09,
+      1.21,
       "de"
      ],
      [
-      1.167,
-      1.367,
+      1.25,
+      1.45,
       "quatre"
      ],
      [
-      1.527,
-      1.607,
+      1.61,
+      1.69,
       "mille"
      ],
      [
-      1.687,
-      1.767,
+      1.77,
+      1.85,
       "huit"
      ],
      [
-      1.847,
-      1.927,
+      1.93,
+      2.01,
       "cents"
      ],
      [
-      2.007,
-      2.247,
+      2.09,
+      2.33,
       "mètres"
      ]
     ]
    },
    "q2": {
     "text": "Question deux ! Quelle ville est surnommée la Ville rose ?",
-    "file": "voice_francegeo/03_q2.mp3",
-    "dur": 2.98,
+    "file": "voice_desk/francegeo_q2.mp3",
+    "dur": 3.26,
     "words": [
      [
-      0.06,
-      0.193,
+      0.07,
+      0.44,
       "Question"
      ],
      [
-      0.273,
-      0.353,
+      0.52,
+      0.6,
       "deux"
      ],
      [
-      0.833,
-      0.913,
+      1.08,
+      1.16,
       "Quelle"
      ],
      [
-      0.993,
-      1.233,
+      1.24,
+      1.48,
       "ville"
      ],
      [
-      1.313,
-      1.393,
+      1.56,
+      1.64,
       "est"
      ],
      [
-      1.473,
-      1.873,
+      1.72,
+      2.12,
       "surnommée"
      ],
      [
-      2.113,
-      2.193,
+      2.36,
+      2.44,
       "la"
      ],
      [
-      2.273,
-      2.433,
+      2.52,
+      2.68,
       "Ville"
      ],
      [
-      2.513,
-      2.833,
+      2.76,
+      3.08,
       "rose"
      ]
     ]
    },
    "r2": {
     "text": "Toulouse, pour ses briques !",
-    "file": "voice_francegeo/04_r2.mp3",
-    "dur": 1.437,
+    "file": "voice_desk/francegeo_r2.mp3",
+    "dur": 1.49,
     "words": [
      [
-      0.06,
-      0.647,
+      0.07,
+      0.67,
       "Toulouse,"
      ],
      [
-      0.687,
-      0.727,
+      0.71,
+      0.75,
       "pour"
      ],
      [
-      0.807,
-      0.887,
+      0.83,
+      0.91,
       "ses"
      ],
      [
-      0.967,
-      1.287,
+      0.99,
+      1.31,
       "briques"
      ]
     ]
    },
    "q3": {
     "text": "Question trois ! Combien de régions compte la France métropolitaine ?",
-    "file": "voice_francegeo/05_q3.mp3",
-    "dur": 3.517,
+    "file": "voice_desk/francegeo_q3.mp3",
+    "dur": 3.745,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.38,
       "Question"
      ],
      [
-      0.247,
-      0.407,
+      0.46,
+      0.62,
       "trois"
      ],
      [
-      0.914,
-      1.047,
+      1.127,
+      1.26,
       "Combien"
      ],
      [
-      1.127,
-      1.207,
+      1.34,
+      1.42,
       "de"
      ],
      [
-      1.287,
-      1.687,
+      1.5,
+      1.9,
       "régions"
      ],
      [
-      1.767,
-      2.007,
+      1.98,
+      2.22,
       "compte"
      ],
      [
-      2.047,
-      2.087,
+      2.26,
+      2.3,
       "la"
      ],
      [
-      2.247,
-      2.487,
+      2.46,
+      2.7,
       "France"
      ],
      [
-      2.567,
-      3.367,
+      2.78,
+      3.58,
       "métropolitaine"
      ]
     ]
    },
    "r3": {
     "text": "Treize, depuis deux mille seize !",
-    "file": "voice_francegeo/06_r3.mp3",
-    "dur": 1.57,
+    "file": "voice_desk/francegeo_r3.mp3",
+    "dur": 1.855,
     "words": [
      [
-      0.06,
-      0.54,
+      0.07,
+      0.68,
       "Treize,"
      ],
      [
-      0.62,
-      0.86,
+      0.76,
+      1.0,
       "depuis"
      ],
      [
-      0.9,
-      0.98,
+      1.04,
+      1.12,
       "deux"
      ],
      [
-      1.02,
-      1.18,
+      1.16,
+      1.32,
       "mille"
      ],
      [
-      1.26,
-      1.42,
+      1.4,
+      1.56,
       "seize"
      ]
     ]
    },
    "q4": {
     "text": "Question quatre ! Combien de départements compte la France ?",
-    "file": "voice_francegeo/07_q4.mp3",
-    "dur": 2.957,
+    "file": "voice_desk/francegeo_q4.mp3",
+    "dur": 3.2,
     "words": [
      [
-      0.06,
-      0.167,
+      0.07,
+      0.38,
       "Question"
      ],
      [
-      0.247,
-      0.487,
+      0.46,
+      0.7,
       "quatre"
      ],
      [
-      0.967,
-      1.127,
+      1.18,
+      1.34,
       "Combien"
      ],
      [
-      1.207,
-      1.287,
+      1.42,
+      1.5,
       "de"
      ],
      [
-      1.367,
-      1.927,
+      1.58,
+      2.14,
       "départements"
      ],
      [
-      2.087,
-      2.247,
+      2.3,
+      2.46,
       "compte"
      ],
      [
-      2.327,
-      2.407,
+      2.54,
+      2.62,
       "la"
      ],
      [
-      2.487,
-      2.807,
+      2.7,
+      3.02,
       "France"
      ]
     ]
    },
    "r4": {
     "text": "Cent un, outre-mer compris !",
-    "file": "voice_francegeo/08_r4.mp3",
-    "dur": 1.57,
+    "file": "voice_desk/francegeo_r4.mp3",
+    "dur": 1.75,
     "words": [
      [
-      0.06,
-      0.14,
+      0.07,
+      0.27,
       "Cent"
      ],
      [
-      0.3,
-      0.54,
+      0.43,
+      0.67,
       "un,"
      ],
      [
-      0.7,
-      1.1,
+      0.83,
+      1.23,
       "outre-mer"
      ],
      [
-      1.18,
-      1.42,
+      1.31,
+      1.55,
       "compris"
      ]
     ]
    },
    "q5": {
     "text": "Dernière question, la plus dure ! Quel est le plus grand département de France métropolitaine ?",
-    "file": "voice_francegeo/09_q5.mp3",
-    "dur": 4.797,
+    "file": "voice_desk/francegeo_q5.mp3",
+    "dur": 4.945,
     "words": [
      [
-      0.06,
-      0.327,
+      0.07,
+      0.43,
       "Dernière"
      ],
      [
-      0.407,
-      0.967,
+      0.51,
+      1.07,
       "question,"
      ],
      [
-      1.007,
-      1.047,
+      1.11,
+      1.15,
       "la"
      ],
      [
-      1.127,
-      1.287,
+      1.23,
+      1.39,
       "plus"
      ],
      [
-      1.367,
-      1.687,
+      1.47,
+      1.79,
       "dure"
      ],
      [
-      1.98,
-      2.087,
+      2.083,
+      2.19,
       "Quel"
      ],
      [
-      2.127,
-      2.167,
+      2.23,
+      2.27,
       "est"
      ],
      [
-      2.247,
-      2.327,
+      2.35,
+      2.43,
       "le"
      ],
      [
-      2.407,
-      2.567,
+      2.51,
+      2.67,
       "plus"
      ],
      [
-      2.687,
-      2.807,
+      2.79,
+      2.91,
       "grand"
      ],
      [
-      2.887,
-      3.447,
+      2.99,
+      3.55,
       "département"
      ],
      [
-      3.487,
-      3.527,
+      3.59,
+      3.63,
       "de"
      ],
      [
-      3.607,
-      3.847,
+      3.71,
+      3.95,
       "France"
      ],
      [
-      3.927,
-      4.647,
+      4.03,
+      4.75,
       "métropolitaine"
      ]
     ]
    },
    "r5": {
     "text": "La Gironde, juste devant les Landes !",
-    "file": "voice_francegeo/10_r5.mp3",
-    "dur": 1.997,
+    "file": "voice_desk/francegeo_r5.mp3",
+    "dur": 2.035,
     "words": [
      [
-      0.06,
-      0.087,
+      0.07,
+      0.17,
       "La"
      ],
      [
-      0.167,
-      0.887,
+      0.25,
+      0.97,
       "Gironde,"
      ],
      [
-      0.967,
-      1.207,
+      1.05,
+      1.29,
       "juste"
      ],
      [
-      1.247,
-      1.447,
+      1.33,
+      1.53,
       "devant"
      ],
      [
-      1.487,
-      1.527,
+      1.57,
+      1.61,
       "les"
      ],
      [
-      1.647,
-      1.847,
+      1.73,
+      1.93,
       "Landes"
      ]
     ]
    },
    "outro": {
     "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
-    "file": "voice_common/outro_site_julien.mp3",
+    "file": "voice_desk/outro.mp3",
     "dur": 7.51,
     "words": [
      [
-      0.0,
-      0.56,
+      -0.02,
+      0.54,
       "Alors,"
      ],
      [
-      0.64,
-      0.8,
+      0.62,
+      0.78,
       "combien"
      ],
      [
-      0.88,
-      0.96,
+      0.86,
+      0.94,
       "sur"
      ],
      [
-      1.04,
-      1.28,
+      1.02,
+      1.26,
       "cinq"
      ],
      [
-      1.6,
-      1.76,
+      1.58,
+      1.74,
       "Dis-le"
      ],
      [
-      1.84,
-      1.92,
+      1.82,
+      1.9,
       "en"
      ],
      [
-      2.04,
-      2.4,
+      2.02,
+      2.38,
       "commentaire"
      ],
      [
-      2.827,
-      2.88,
+      2.807,
+      2.86,
       "Et"
      ],
      [
-      2.92,
-      3.12,
+      2.9,
+      3.1,
       "viens"
      ],
      [
-      3.173,
-      3.36,
+      3.153,
+      3.34,
       "battre"
      ],
      [
-      3.44,
-      3.52,
+      3.42,
+      3.5,
       "les"
      ],
      [
-      3.6,
-      3.84,
+      3.58,
+      3.82,
       "autres"
      ],
      [
-      3.92,
-      4.16,
+      3.9,
+      4.14,
       "joueurs"
      ],
      [
-      4.24,
-      4.32,
+      4.22,
+      4.3,
       "sur"
      ],
      [
-      4.4,
-      4.64,
+      4.38,
+      4.62,
       "notre"
      ],
      [
-      4.76,
-      4.88,
+      4.74,
+      4.86,
       "site"
      ],
      [
-      5.28,
-      5.36,
+      5.26,
+      5.34,
       "lien"
      ],
      [
-      5.4,
-      5.44,
+      5.38,
+      5.42,
       "en"
      ],
      [
-      5.52,
-      5.68,
+      5.5,
+      5.66,
       "bio"
      ],
      [
-      6.107,
-      6.48,
+      6.087,
+      6.46,
       "Abonne-toi"
      ],
      [
-      6.56,
-      6.64,
+      6.54,
+      6.62,
       "pour"
      ],
      [
-      6.68,
-      6.72,
+      6.66,
+      6.7,
       "le"
      ],
      [
-      6.8,
-      7.04,
+      6.78,
+      7.02,
       "prochain"
      ],
      [
-      7.2,
-      7.36,
+      7.18,
+      7.34,
       "quiz"
      ]
     ]
