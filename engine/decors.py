@@ -411,11 +411,52 @@ def d_dessins():
     return [lay(finish(img(s), 3.5, .10)), lay(cut(N, 6), z=-3.15, anim=("dx", .16, 21)), lay(cut(O, 2), z=-2.9, anim=("dy", .05, 3.7)), lay(cut(R_, 2), z=-2.75, anim=("dx", .012, 5))]
 
 
+def d_israel():
+    """Israël : Méditerranée en fin d'après-midi, immeubles blancs Bauhaus de Tel Aviv, plage et palmiers."""
+    s, c = surf(); grad(c, [(0, (.16, .42, .82)), (.42, (.46, .70, .96)), (.62, (.86, .92, 1))]); rn = random.Random(29)
+    c.arc(X(.95), Y(3.55), 78, 0, 7); c.set_source_rgb(1, .97, .82); c.fill()
+    for k in range(10): c.arc(X(.95), Y(3.55), 78 + 16 * k, 0, 7); c.set_source_rgba(1, .96, .80, .05); c.fill()
+    hz = Y(1.55); c.set_source_rgb(.58, .66, .80)                                   # tours lointaines (brume)
+    x = X(-2.7)
+    while x < X(2.7):
+        w = rn.uniform(50, 120); h = rn.uniform(.25, .95) * PX * (1.6 if abs(x - X(-1.35)) < 260 else 1)
+        c.rectangle(x, hz - h, w, h + 2); c.fill(); x += w + rn.uniform(4, 30)
+    g = cairo.LinearGradient(0, hz, 0, Y(.55)); g.add_color_stop_rgb(0, .10, .45, .74); g.add_color_stop_rgb(1, .22, .68, .86); c.rectangle(0, hz, W, Y(.55) - hz); c.set_source(g); c.fill()
+    g = cairo.LinearGradient(0, Y(.75), 0, H); g.add_color_stop_rgb(0, .96, .86, .64); g.add_color_stop_rgb(1, .86, .72, .50); c.rectangle(0, Y(.75), W, H); c.set_source(g); c.fill()
+    c.move_to(0, Y(.75)); [c.line_to(X(-2.5 + .1 * q), Y(.75 + .025 * math.sin(q * 1.3))) for q in range(51)]; c.line_to(W, Y(.70)); c.line_to(W, Y(.80)); c.line_to(0, Y(.80)); c.set_source_rgba(1, 1, 1, .55); c.fill()
+    B, b = surf()                                                                    # immeubles Bauhaus (blancs, angles arrondis, balcons en bandeaux)
+    for x0, w, h in ((-2.55, .78, 2.05), (-1.86, .62, 1.62), (1.30, .66, 1.72), (1.92, .72, 2.20)):
+        xx, ww, yt, yb = X(x0), w * PX, Y(h), Y(.68); rad = ww * .28
+        b.new_path(); b.move_to(xx, yb); b.line_to(xx, yt); b.line_to(xx + ww - rad, yt); b.arc(xx + ww - rad, yt + rad, rad, -math.pi / 2, 0); b.line_to(xx + ww, yb); b.close_path()
+        g = cairo.LinearGradient(xx, 0, xx + ww, 0); g.add_color_stop_rgb(0, .97, .97, .95); g.add_color_stop_rgb(.7, .93, .92, .89); g.add_color_stop_rgb(1, .80, .80, .82); b.set_source(g); b.fill()
+        for yy in np.arange(yt + 70, yb - 40, 118):
+            b.rectangle(xx + 26, yy, ww - 52, 46); b.set_source_rgb(.30, .44, .62); b.fill()
+            b.rectangle(xx + 14, yy + 46, ww - 28, 16); b.set_source_rgb(1, 1, 1); b.fill(); b.rectangle(xx + 14, yy + 62, ww - 28, 6); b.set_source_rgba(0, 0, 0, .12); b.fill()
+        b.rectangle(xx + ww * .45, yt - 30, ww * .12, 30); b.set_source_rgb(.90, .90, .88); b.fill()
+    fx, fy, fw, fh = X(.74), Y(2.42), 300, 216                                     # drapeau d'Israël sur un mât (toit de l'immeuble de gauche)
+    b.rectangle(fx - 11, fy - 16, 12, Y(.78) - fy + 16); b.set_source_rgb(.62, .64, .68); b.fill(); b.arc(fx - 6, fy - 26, 14, 0, 7); b.set_source_rgb(.85, .80, .55); b.fill()
+    wave = lambda u, v: (fx + u * fw, fy + v * fh + 15 * math.sin(u * 5.2) * u)
+    def quad(u0, u1, v0, v1, col):
+        b.new_path(); b.move_to(*wave(u0, v0)); [b.line_to(*wave(u0 + (u1 - u0) * q / 30, v0)) for q in range(31)]; [b.line_to(*wave(u1 - (u1 - u0) * q / 30, v1)) for q in range(31)]; b.close_path(); b.set_source_rgb(*col); b.fill()
+    quad(0, 1, 0, 1, (.98, .98, .98)); BL = (.0, .22, .72); quad(0, 1, .10, .25, BL); quad(0, 1, .75, .90, BL)
+    cx, cy = wave(.5, .5); R = fh * .19; b.set_line_width(fh * .035); b.set_source_rgb(*BL); b.set_line_join(cairo.LINE_JOIN_MITER)
+    for a0 in (-math.pi / 2, math.pi / 2): b.new_path(); [(b.line_to if q else b.move_to)(cx + R * math.cos(a0 + q * 2 * math.pi / 3), cy + R * math.sin(a0 + q * 2 * math.pi / 3)) for q in range(3)]; b.close_path(); b.stroke()
+    for q in range(30): u = q / 30; quad(u, u + 1 / 30, 0, 1, (0, 0, 0)) if False else None; b.new_path(); b.move_to(*wave(u, 0)); b.line_to(*wave(u + 1 / 30, 0)); b.line_to(*wave(u + 1 / 30, 1)); b.line_to(*wave(u, 1)); b.close_path(); b.set_source_rgba(0, 0, 0, .10 * max(0, math.sin(u * 5.2 + 1.6))); b.fill()
+    N, n = surf()
+    for x, y, k2 in ((-1.6, 3.9, 1.0), (.1, 4.25, 1.3), (1.9, 3.95, .9), (-.6, 3.35, .8)):
+        for dx, dy, r in ((-90, 0, 48), (-35, -28, 62), (38, -20, 56), (92, 4, 42), (0, 10, 60)): n.arc(X(x) + dx * k2, Y(y) + dy * k2, r * k2, 0, 7); n.set_source_rgba(1, 1, 1, .92); n.fill()
+    L, l = surf()
+    for _ in range(70): l.rectangle(rn.uniform(0, W), rn.uniform(hz + 20, Y(.85)), rn.uniform(14, 40), 4); l.set_source_rgba(1, 1, .95, .9); l.fill()
+    P1, p = surf(); [palm(p, X(x), Y(.1), h * PX, lean, (.16, .30, .20), sc) for x, h, lean, sc in ((-1.30, 2.55, 70, 1.15), (1.62, 2.35, -60, 1.1), (-2.15, 3.05, 50, 1.3), (2.2, 2.95, -60, 1.3))]
+    return [lay(finish(img(s), 3.5, .14)), lay(cut(N, 6), z=-3.15, anim=("dx", .18, 24)), lay(lights(L, 18, 1.4), z=-3.12, anim=("tw", 1.3, 0)), lay(cut(B, 1.6), z=-2.9), lay(cut(P1, 2.2), z=-2.7, anim=("dx", .02, 3.8))]
+
+
 import os as _o
 ROOT_ = _o.path.dirname(_o.path.dirname(_o.path.abspath(__file__)))
 THEMES9 = {"rapus": (d_rapus, (1.7, .8, .6), (.9, .6, 1.5), (1.04, .94, .88)), "rapnoms": (d_rapnoms, (.5, .7, 1.8), (1.8, .5, .6), (1.0, .96, .96)), "reveillon": (d_reveillon, (1.7, 1.0, .5), (.7, .9, 1.5), (1.06, .96, .86)),
            "gta6b": (d_gta6b, (1.8, .7, .9), (1.7, .9, .5), (1.08, .96, .90)), "legendes": (d_legendes, (1.2, 1.3, 1.5), (1.2, 1.4, 1.3), (1.08, 1.05, 1.0)), "francegeo": (d_francegeo, (1.1, 1.2, 1.4), (1.3, 1.2, .9), (1.12, 1.07, 1.0)),
-           "hp": (d_hp, (1.7, 1.1, .5), (.7, .8, 1.6), (1.04, .94, .84)), "records": (d_records, (.7, 1.2, 1.7), (1.6, 1.2, .5), (1.05, 1.0, .95)), "dessins": (d_dessins, (1.3, 1.2, 1.2), (1.5, 1.1, .9), (1.12, 1.06, 1.0))}
+           "hp": (d_hp, (1.7, 1.1, .5), (.7, .8, 1.6), (1.04, .94, .84)), "records": (d_records, (.7, 1.2, 1.7), (1.6, 1.2, .5), (1.05, 1.0, .95)), "dessins": (d_dessins, (1.3, 1.2, 1.2), (1.5, 1.1, .9), (1.12, 1.06, 1.0)),
+           "israel": (d_israel, (1.2, 1.25, 1.45), (1.45, 1.25, 1.0), (1.10, 1.06, 1.0))}
 
 
 def setup(r, name):

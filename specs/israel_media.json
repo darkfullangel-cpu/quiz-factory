@@ -1,0 +1,664 @@
+{
+ "israel": {
+  "gid": "HEFjYBJe1pqaS6vNFwSs",
+  "prompt": "[excited] Quiz Israël !\n\nQuestion une ! Quelle est la monnaie d'Israël ?\n\nLe shekel !\n\nQuestion deux ! Quel lac salé est le point le plus bas de la Terre ?\n\nLa mer Morte, à plus de quatre cent trente mètres sous le niveau de la mer !\n\nQuestion trois ! Quelle actrice israélienne joue Wonder Woman ?\n\nGal Gadot !\n\nQuestion quatre ! Quelle appli GPS est née en Israël ?\n\nWaze, rachetée par Google en deux mille treize !\n\nDernière question, la plus dure ! Quelle ville israélienne est surnommée la Ville blanche ?\n\nTel Aviv, pour ses milliers de bâtiments blancs de style Bauhaus !",
+  "dur": 29.6,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.229
+   },
+   {
+    "text": "Quiz",
+    "type": "word",
+    "start": 0.274,
+    "end": 0.32
+   },
+   {
+    "text": "Israël",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.253
+   },
+   {
+    "text": "Question",
+    "type": "word",
+    "start": 1.387,
+    "end": 1.52
+   },
+   {
+    "text": "une",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.2
+   },
+   {
+    "text": "Quelle",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "est",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "monnaie",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "d'Israël",
+    "type": "word",
+    "start": 2.92,
+    "end": 3.44
+   },
+   {
+    "text": "?",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.787
+   },
+   {
+    "text": "Le",
+    "type": "word",
+    "start": 3.813,
+    "end": 3.84
+   },
+   {
+    "text": "shekel",
+    "type": "word",
+    "start": 4.0,
+    "end": 4.48
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.013
+   },
+   {
+    "text": "Question",
+    "type": "word",
+    "start": 5.147,
+    "end": 5.28
+   },
+   {
+    "text": "deux",
+    "type": "word",
+    "start": 5.32,
+    "end": 5.56
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.8
+   },
+   {
+    "text": "Quel",
+    "type": "word",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "lac",
+    "type": "word",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "text": "salé",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.56
+   },
+   {
+    "text": "est",
+    "type": "word",
+    "start": 6.6,
+    "end": 6.64
+   },
+   {
+    "text": "le",
+    "type": "word",
+    "start": 6.72,
+    "end": 6.8
+   },
+   {
+    "text": "point",
+    "type": "word",
+    "start": 6.88,
+    "end": 7.04
+   },
+   {
+    "text": "le",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.2
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 7.32,
+    "end": 7.44
+   },
+   {
+    "text": "bas",
+    "type": "word",
+    "start": 7.52,
+    "end": 7.6
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 7.64,
+    "end": 7.68
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 7.72,
+    "end": 7.76
+   },
+   {
+    "text": "Terre",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.16
+   },
+   {
+    "text": "?",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.507
+   },
+   {
+    "text": "La",
+    "type": "word",
+    "start": 8.533,
+    "end": 8.56
+   },
+   {
+    "text": "mer",
+    "type": "word",
+    "start": 8.64,
+    "end": 8.8
+   },
+   {
+    "text": "Morte,",
+    "type": "word",
+    "start": 8.88,
+    "end": 9.28
+   },
+   {
+    "text": "à",
+    "type": "word",
+    "start": 9.36,
+    "end": 9.44
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 9.52,
+    "end": 9.6
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 9.68,
+    "end": 9.76
+   },
+   {
+    "text": "quatre",
+    "type": "word",
+    "start": 9.84,
+    "end": 10.0
+   },
+   {
+    "text": "cent",
+    "type": "word",
+    "start": 10.04,
+    "end": 10.08
+   },
+   {
+    "text": "trente",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.32
+   },
+   {
+    "text": "mètres",
+    "type": "word",
+    "start": 10.4,
+    "end": 10.72
+   },
+   {
+    "text": "sous",
+    "type": "word",
+    "start": 10.747,
+    "end": 10.8
+   },
+   {
+    "text": "le",
+    "type": "word",
+    "start": 10.88,
+    "end": 10.96
+   },
+   {
+    "text": "niveau",
+    "type": "word",
+    "start": 11.0,
+    "end": 11.2
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 11.227,
+    "end": 11.253
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 11.28,
+    "end": 11.36
+   },
+   {
+    "text": "mer",
+    "type": "word",
+    "start": 11.48,
+    "end": 11.6
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 11.92,
+    "end": 12.027
+   },
+   {
+    "text": "Question",
+    "type": "word",
+    "start": 12.133,
+    "end": 12.24
+   },
+   {
+    "text": "trois",
+    "type": "word",
+    "start": 12.32,
+    "end": 12.48
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 12.8,
+    "end": 12.82
+   },
+   {
+    "text": "Quelle",
+    "type": "word",
+    "start": 12.84,
+    "end": 12.88
+   },
+   {
+    "text": "actrice",
+    "type": "word",
+    "start": 12.96,
+    "end": 13.28
+   },
+   {
+    "text": "israélienne",
+    "type": "word",
+    "start": 13.36,
+    "end": 13.84
+   },
+   {
+    "text": "joue",
+    "type": "word",
+    "start": 13.92,
+    "end": 14.16
+   },
+   {
+    "text": "Wonder",
+    "type": "word",
+    "start": 14.32,
+    "end": 14.48
+   },
+   {
+    "text": "Woman",
+    "type": "word",
+    "start": 14.56,
+    "end": 14.88
+   },
+   {
+    "text": "?",
+    "type": "word",
+    "start": 15.2,
+    "end": 15.28
+   },
+   {
+    "text": "Gal",
+    "type": "word",
+    "start": 15.36,
+    "end": 15.44
+   },
+   {
+    "text": "Gadot",
+    "type": "word",
+    "start": 15.48,
+    "end": 15.92
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 16.24,
+    "end": 16.347
+   },
+   {
+    "text": "Question",
+    "type": "word",
+    "start": 16.453,
+    "end": 16.56
+   },
+   {
+    "text": "quatre",
+    "type": "word",
+    "start": 16.64,
+    "end": 16.88
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 17.12,
+    "end": 17.16
+   },
+   {
+    "text": "Quelle",
+    "type": "word",
+    "start": 17.2,
+    "end": 17.28
+   },
+   {
+    "text": "appli",
+    "type": "word",
+    "start": 17.36,
+    "end": 17.52
+   },
+   {
+    "text": "GPS",
+    "type": "word",
+    "start": 17.6,
+    "end": 18.08
+   },
+   {
+    "text": "est",
+    "type": "word",
+    "start": 18.16,
+    "end": 18.24
+   },
+   {
+    "text": "née",
+    "type": "word",
+    "start": 18.32,
+    "end": 18.4
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 18.44,
+    "end": 18.48
+   },
+   {
+    "text": "Israël",
+    "type": "word",
+    "start": 18.56,
+    "end": 18.96
+   },
+   {
+    "text": "?",
+    "type": "word",
+    "start": 19.28,
+    "end": 19.307
+   },
+   {
+    "text": "Waze,",
+    "type": "word",
+    "start": 19.333,
+    "end": 19.84
+   },
+   {
+    "text": "rachetée",
+    "type": "word",
+    "start": 19.88,
+    "end": 20.16
+   },
+   {
+    "text": "par",
+    "type": "word",
+    "start": 20.24,
+    "end": 20.32
+   },
+   {
+    "text": "Google",
+    "type": "word",
+    "start": 20.4,
+    "end": 20.64
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 20.72,
+    "end": 20.8
+   },
+   {
+    "text": "deux",
+    "type": "word",
+    "start": 20.827,
+    "end": 20.88
+   },
+   {
+    "text": "mille",
+    "type": "word",
+    "start": 20.92,
+    "end": 21.04
+   },
+   {
+    "text": "treize",
+    "type": "word",
+    "start": 21.12,
+    "end": 21.36
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 21.68,
+    "end": 21.72
+   },
+   {
+    "text": "Dernière",
+    "type": "word",
+    "start": 21.76,
+    "end": 22.08
+   },
+   {
+    "text": "question,",
+    "type": "word",
+    "start": 22.28,
+    "end": 22.64
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 22.72,
+    "end": 22.8
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 22.88,
+    "end": 22.96
+   },
+   {
+    "text": "dure",
+    "type": "word",
+    "start": 23.0,
+    "end": 23.28
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 23.52,
+    "end": 23.547
+   },
+   {
+    "text": "Quelle",
+    "type": "word",
+    "start": 23.573,
+    "end": 23.68
+   },
+   {
+    "text": "ville",
+    "type": "word",
+    "start": 23.76,
+    "end": 23.92
+   },
+   {
+    "text": "israélienne",
+    "type": "word",
+    "start": 24.0,
+    "end": 24.56
+   },
+   {
+    "text": "est",
+    "type": "word",
+    "start": 24.64,
+    "end": 24.72
+   },
+   {
+    "text": "surnommée",
+    "type": "word",
+    "start": 24.8,
+    "end": 25.12
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 25.2,
+    "end": 25.28
+   },
+   {
+    "text": "Ville",
+    "type": "word",
+    "start": 25.36,
+    "end": 25.52
+   },
+   {
+    "text": "blanche",
+    "type": "word",
+    "start": 25.6,
+    "end": 26.0
+   },
+   {
+    "text": "?",
+    "type": "word",
+    "start": 26.24,
+    "end": 26.293
+   },
+   {
+    "text": "Tel",
+    "type": "word",
+    "start": 26.347,
+    "end": 26.4
+   },
+   {
+    "text": "Aviv,",
+    "type": "word",
+    "start": 26.48,
+    "end": 26.96
+   },
+   {
+    "text": "pour",
+    "type": "word",
+    "start": 27.04,
+    "end": 27.12
+   },
+   {
+    "text": "ses",
+    "type": "word",
+    "start": 27.24,
+    "end": 27.36
+   },
+   {
+    "text": "milliers",
+    "type": "word",
+    "start": 27.44,
+    "end": 27.68
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 27.72,
+    "end": 27.76
+   },
+   {
+    "text": "bâtiments",
+    "type": "word",
+    "start": 27.84,
+    "end": 28.16
+   },
+   {
+    "text": "blancs",
+    "type": "word",
+    "start": 28.24,
+    "end": 28.44
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 28.48,
+    "end": 28.56
+   },
+   {
+    "text": "style",
+    "type": "word",
+    "start": 28.68,
+    "end": 28.8
+   },
+   {
+    "text": "Bauhaus",
+    "type": "word",
+    "start": 28.88,
+    "end": 29.44
+   },
+   {
+    "text": "!",
+    "type": "word",
+    "start": 29.6,
+    "end": 29.68
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/c8f11918b79d4fca8df4c26c620c72f1/content_generation/L2R37hNvW22VpzMYqByf/HEFjYBJe1pqaS6vNFwSs/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20Quiz%20_2026-12-27T17%3A00%3A34.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520Quiz%2520_2026-12-27T17%253A00%253A34.mp3&Expires=1798484400&KeyName=assets-cdn-key-1&Signature=mKi8UKPuqLP3XkcihsSLrhbCPPc="
+ }
+}
