@@ -1,0 +1,753 @@
+{
+ "title": "Israël : t'es incollable ? 🇮🇱 Quiz Israël",
+ "hook": [
+  "QUIZ ISRAËL",
+  "5 QUESTIONS"
+ ],
+ "theme": "electrique",
+ "logo_sub": "ISRAËL",
+ "questions": [
+  {
+   "q": "Quelle est la monnaie d'Israël ?",
+   "choices": [
+    "Dinar",
+    "Shekel",
+    "Livre",
+    "Dirham"
+   ],
+   "answer": 1,
+   "explain": "Le shekel !",
+   "palette": "sky"
+  },
+  {
+   "q": "Quel lac salé est le point le plus bas de la Terre ?",
+   "choices": [
+    "Lac de Tibériade",
+    "Mer Rouge",
+    "Mer Morte",
+    "Mer Caspienne"
+   ],
+   "answer": 2,
+   "explain": "La mer Morte, à plus de 430 m sous le niveau de la mer !",
+   "palette": "royal"
+  },
+  {
+   "q": "Quelle actrice israélienne joue Wonder Woman ?",
+   "choices": [
+    "Natalie Portman",
+    "Scarlett Johansson",
+    "Margot Robbie",
+    "Gal Gadot"
+   ],
+   "answer": 3,
+   "explain": "Gal Gadot !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Quelle appli GPS est née en Israël ?",
+   "choices": [
+    "Waze",
+    "Google Maps",
+    "Citymapper",
+    "Mappy"
+   ],
+   "answer": 0,
+   "explain": "Waze, rachetée par Google en 2013 !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quelle ville israélienne est surnommée « la Ville blanche » ?",
+   "choices": [
+    "Haïfa",
+    "Eilat",
+    "Tel Aviv",
+    "Nazareth"
+   ],
+   "answer": 2,
+   "explain": "Tel Aviv, pour ses milliers de bâtiments Bauhaus !",
+   "palette": "pitch"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Quiz Israël !",
+    "file": "voice_israel/intro.mp3",
+    "dur": 1.06,
+    "words": [
+     [
+      0.02,
+      0.3,
+      "Quiz"
+     ],
+     [
+      0.38,
+      0.86,
+      "Israël"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quelle est la monnaie d'Israël ?",
+    "file": "voice_israel/q1.mp3",
+    "dur": 2.53,
+    "words": [
+     [
+      0.07,
+      0.43,
+      "Question"
+     ],
+     [
+      0.51,
+      0.75,
+      "une"
+     ],
+     [
+      1.15,
+      1.23,
+      "Quelle"
+     ],
+     [
+      1.27,
+      1.31,
+      "est"
+     ],
+     [
+      1.39,
+      1.47,
+      "la"
+     ],
+     [
+      1.55,
+      1.79,
+      "monnaie"
+     ],
+     [
+      1.83,
+      2.35,
+      "d'Israël"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le shekel !",
+    "file": "voice_israel/r1.mp3",
+    "dur": 0.95,
+    "words": [
+     [
+      0.07,
+      0.12,
+      "Le"
+     ],
+     [
+      0.28,
+      0.76,
+      "shekel"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Quel lac salé est le point le plus bas de la Terre ?",
+    "file": "voice_israel/q2.mp3",
+    "dur": 3.47,
+    "words": [
+     [
+      0.07,
+      0.43,
+      "Question"
+     ],
+     [
+      0.47,
+      0.71,
+      "deux"
+     ],
+     [
+      0.99,
+      1.07,
+      "Quel"
+     ],
+     [
+      1.19,
+      1.31,
+      "lac"
+     ],
+     [
+      1.39,
+      1.71,
+      "salé"
+     ],
+     [
+      1.75,
+      1.79,
+      "est"
+     ],
+     [
+      1.87,
+      1.95,
+      "le"
+     ],
+     [
+      2.03,
+      2.19,
+      "point"
+     ],
+     [
+      2.27,
+      2.35,
+      "le"
+     ],
+     [
+      2.47,
+      2.59,
+      "plus"
+     ],
+     [
+      2.67,
+      2.75,
+      "bas"
+     ],
+     [
+      2.79,
+      2.83,
+      "de"
+     ],
+     [
+      2.87,
+      2.91,
+      "la"
+     ],
+     [
+      2.99,
+      3.31,
+      "Terre"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "La mer Morte, à plus de quatre cent trente mètres sous le niveau de la mer !",
+    "file": "voice_israel/r2.mp3",
+    "dur": 3.41,
+    "words": [
+     [
+      0.07,
+      0.18,
+      "La"
+     ],
+     [
+      0.26,
+      0.42,
+      "mer"
+     ],
+     [
+      0.5,
+      0.9,
+      "Morte,"
+     ],
+     [
+      0.98,
+      1.06,
+      "à"
+     ],
+     [
+      1.14,
+      1.22,
+      "plus"
+     ],
+     [
+      1.3,
+      1.38,
+      "de"
+     ],
+     [
+      1.46,
+      1.62,
+      "quatre"
+     ],
+     [
+      1.66,
+      1.7,
+      "cent"
+     ],
+     [
+      1.78,
+      1.94,
+      "trente"
+     ],
+     [
+      2.02,
+      2.34,
+      "mètres"
+     ],
+     [
+      2.367,
+      2.42,
+      "sous"
+     ],
+     [
+      2.5,
+      2.58,
+      "le"
+     ],
+     [
+      2.62,
+      2.82,
+      "niveau"
+     ],
+     [
+      2.847,
+      2.873,
+      "de"
+     ],
+     [
+      2.9,
+      2.98,
+      "la"
+     ],
+     [
+      3.1,
+      3.22,
+      "mer"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Quelle actrice israélienne joue Wonder Woman ?",
+    "file": "voice_israel/q3.mp3",
+    "dur": 3.18,
+    "words": [
+     [
+      0.07,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.62,
+      "trois"
+     ],
+     [
+      0.98,
+      1.02,
+      "Quelle"
+     ],
+     [
+      1.1,
+      1.42,
+      "actrice"
+     ],
+     [
+      1.5,
+      1.98,
+      "israélienne"
+     ],
+     [
+      2.06,
+      2.3,
+      "joue"
+     ],
+     [
+      2.46,
+      2.62,
+      "Wonder"
+     ],
+     [
+      2.7,
+      3.02,
+      "Woman"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Gal Gadot !",
+    "file": "voice_israel/r3.mp3",
+    "dur": 1.03,
+    "words": [
+     [
+      0.07,
+      0.38,
+      "Gal"
+     ],
+     [
+      0.42,
+      0.86,
+      "Gadot"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quelle appli GPS est née en Israël ?",
+    "file": "voice_israel/q4.mp3",
+    "dur": 2.965,
+    "words": [
+     [
+      0.07,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "quatre"
+     ],
+     [
+      1.02,
+      1.1,
+      "Quelle"
+     ],
+     [
+      1.18,
+      1.34,
+      "appli"
+     ],
+     [
+      1.42,
+      1.9,
+      "GPS"
+     ],
+     [
+      1.98,
+      2.06,
+      "est"
+     ],
+     [
+      2.14,
+      2.22,
+      "née"
+     ],
+     [
+      2.26,
+      2.3,
+      "en"
+     ],
+     [
+      2.38,
+      2.78,
+      "Israël"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Waze, rachetée par Google en deux mille treize !",
+    "file": "voice_israel/r4.mp3",
+    "dur": 2.395,
+    "words": [
+     [
+      0.07,
+      0.67,
+      "Waze,"
+     ],
+     [
+      0.71,
+      0.99,
+      "rachetée"
+     ],
+     [
+      1.07,
+      1.15,
+      "par"
+     ],
+     [
+      1.23,
+      1.47,
+      "Google"
+     ],
+     [
+      1.55,
+      1.63,
+      "en"
+     ],
+     [
+      1.657,
+      1.71,
+      "deux"
+     ],
+     [
+      1.75,
+      1.87,
+      "mille"
+     ],
+     [
+      1.95,
+      2.19,
+      "treize"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quelle ville israélienne est surnommée la Ville blanche ?",
+    "file": "voice_israel/q5.mp3",
+    "dur": 4.56,
+    "words": [
+     [
+      0.07,
+      0.5,
+      "Dernière"
+     ],
+     [
+      0.7,
+      1.06,
+      "question,"
+     ],
+     [
+      1.14,
+      1.22,
+      "la"
+     ],
+     [
+      1.3,
+      1.38,
+      "plus"
+     ],
+     [
+      1.42,
+      1.7,
+      "dure"
+     ],
+     [
+      1.993,
+      2.1,
+      "Quelle"
+     ],
+     [
+      2.18,
+      2.34,
+      "ville"
+     ],
+     [
+      2.42,
+      2.98,
+      "israélienne"
+     ],
+     [
+      3.06,
+      3.14,
+      "est"
+     ],
+     [
+      3.22,
+      3.54,
+      "surnommée"
+     ],
+     [
+      3.62,
+      3.7,
+      "la"
+     ],
+     [
+      3.78,
+      3.94,
+      "Ville"
+     ],
+     [
+      4.02,
+      4.42,
+      "blanche"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Tel Aviv, pour ses milliers de bâtiments blancs de style Bauhaus !",
+    "file": "voice_israel/r5.mp3",
+    "dur": 3.375,
+    "words": [
+     [
+      0.07,
+      0.22,
+      "Tel"
+     ],
+     [
+      0.3,
+      0.78,
+      "Aviv,"
+     ],
+     [
+      0.86,
+      0.94,
+      "pour"
+     ],
+     [
+      1.06,
+      1.18,
+      "ses"
+     ],
+     [
+      1.26,
+      1.5,
+      "milliers"
+     ],
+     [
+      1.54,
+      1.58,
+      "de"
+     ],
+     [
+      1.66,
+      1.98,
+      "bâtiments"
+     ],
+     [
+      2.06,
+      2.26,
+      "blancs"
+     ],
+     [
+      2.3,
+      2.38,
+      "de"
+     ],
+     [
+      2.5,
+      2.62,
+      "style"
+     ],
+     [
+      2.7,
+      3.26,
+      "Bauhaus"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_desk/outro.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      -0.02,
+      0.54,
+      "Alors,"
+     ],
+     [
+      0.62,
+      0.78,
+      "combien"
+     ],
+     [
+      0.86,
+      0.94,
+      "sur"
+     ],
+     [
+      1.02,
+      1.26,
+      "cinq"
+     ],
+     [
+      1.58,
+      1.74,
+      "Dis-le"
+     ],
+     [
+      1.82,
+      1.9,
+      "en"
+     ],
+     [
+      2.02,
+      2.38,
+      "commentaire"
+     ],
+     [
+      2.807,
+      2.86,
+      "Et"
+     ],
+     [
+      2.9,
+      3.1,
+      "viens"
+     ],
+     [
+      3.153,
+      3.34,
+      "battre"
+     ],
+     [
+      3.42,
+      3.5,
+      "les"
+     ],
+     [
+      3.58,
+      3.82,
+      "autres"
+     ],
+     [
+      3.9,
+      4.14,
+      "joueurs"
+     ],
+     [
+      4.22,
+      4.3,
+      "sur"
+     ],
+     [
+      4.38,
+      4.62,
+      "notre"
+     ],
+     [
+      4.74,
+      4.86,
+      "site"
+     ],
+     [
+      5.26,
+      5.34,
+      "lien"
+     ],
+     [
+      5.38,
+      5.42,
+      "en"
+     ],
+     [
+      5.5,
+      5.66,
+      "bio"
+     ],
+     [
+      6.087,
+      6.46,
+      "Abonne-toi"
+     ],
+     [
+      6.54,
+      6.62,
+      "pour"
+     ],
+     [
+      6.66,
+      6.7,
+      "le"
+     ],
+     [
+      6.78,
+      7.02,
+      "prochain"
+     ],
+     [
+      7.18,
+      7.34,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ },
+ "format": "desk",
+ "decor": "israel"
+}
