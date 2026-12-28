@@ -75,7 +75,7 @@ class LivesTimeline(LongTimeline):
         self.moves, self.spins, self.jumps, self.ball_windows = [(0.05, 1.35, -1.8, 0.0)], [], [], []
         self.segs, self.theme_spans, self.dark_spans = [], [(0.0, "aucun")], []
         # --- teaser
-        a0 = 0.45; d = V["intro"]["dur"]; self.lines.append((a0, "intro", a0 + d))
+        a0 = getattr(self, "A0", 0.45); d = V["intro"]["dur"]; self.lines.append((a0, "intro", a0 + d))
         self.t_lock = self.wt("intro", a0, "question", 0, 6) - 0.35; self.t_surv = self.wt("intro", a0, "survivre", 0, 9) - 0.7
         self.intro_end = a0 + d + 0.5; IE = self.intro_end
         self.poses += [(0.0, "idle", .2), (1.2, "present", .35), (3.6, "point_cam", .3), (self.t_lock, "suspense", .3), (self.t_surv, "point_cam", .3)]

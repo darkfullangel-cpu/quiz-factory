@@ -3,6 +3,7 @@
 - ressorts par articulation (buste, puis épaule, puis main) : départs et arrêts décalés, léger rebond ;
 - regard vivant (caméra, question, réflexion), paupières, respiration, poids qui passe d'une jambe à l'autre ;
 - tenue sans néon."""
+from bisect import bisect_right
 import math, os
 import numpy as np
 from .meshgen import sphere, ellipsoid, capsule, box, smin, smax, mesh_from_sdf, solid
@@ -135,22 +136,24 @@ class Host:
 
     def __init__(self, events, words, speak, syl, dur, desk=False, fps=60, seed=3):
         self.fps = fps; rng = np.random.default_rng(seed); n = int((dur + 1) * fps) + 2; sub = 4; dt = 1 / (fps * sub)
-        ks = list(self.KEYS); st = {k: [0., 0.] for k in ks}; vec = {}; self.rows = []; events = sorted(events, key=lambda e: e[0])
-        shift = np.cumsum(np.r_[0, rng.uniform(2.2, 3.6, 30)]); blink = np.cumsum(np.r_[.9, rng.uniform(1.8, 4.2, 60)]); glance = [e[0] for e in events if "look" in e[1]]
+        ks = list(self.KEYS); st = {k: [0., 0.] for k in ks}; vec = {}; self.rows = []; events = sorted(events, key=lambda e: e[0]); tm = [e[0] for e in events]; NB = (30, 60) if dur < 100 else (int(dur / 2) + 30, int(dur / 1.8) + 60)
+        words = sorted(words); wt = [a for a, _ in words]; syl = sorted(syl); st_ = [a for a, _, _ in syl]; speak = sorted(speak); sk = [a for a, _ in speak]
+        shift = np.cumsum(np.r_[0, rng.uniform(2.2, 3.6, NB[0])]); blink = np.cumsum(np.r_[.9, rng.uniform(1.8, 4.2, NB[1])]); glance = [e[0] for e in events if "look" in e[1]]; bl = sorted(list(blink) + glance)
         for h in "RL":
             p, f, q, _ = self.hand(events[0][1], h)
             vec[h] = [np.array(p, float), np.zeros(3), unit(f), np.zeros(3), unit(q), np.zeros(3)]
         for i in range(n * sub):
-            t = i * dt; ev = lambda d: next((e[1] for e in reversed(events) if e[0] <= t - d), events[0][1]); e = ev(0); eh = ev(.07)
-            w = -1 if int(np.searchsorted(shift, t)) % 2 else 1; br = math.sin(t * 2 * math.pi / 3.9); sp = any(a <= t <= b for a, b in speak)
-            beat = max([math.sin(min(max((t - a + .10) / .30, 0), 1) * math.pi) * am for a, am in words if -.1 < t - a < .2] or [0.])
+            t = i * dt; ev = lambda d: events[max(0, bisect_right(tm, t - d) - 1)][1]; e = ev(0); eh = ev(.07)
+            w = -1 if int(np.searchsorted(shift, t)) % 2 else 1; br = math.sin(t * 2 * math.pi / 3.9); js = bisect_right(sk, t); sp = any(a <= t <= b for a, b in speak[max(0, js - 4):js])
+            beat = max([math.sin(min(max((t - a + .10) / .30, 0), 1) * math.pi) * am for a, am in words[bisect_right(wt, t - .2):bisect_right(wt, t + .1)] if -.1 < t - a < .2] or [0.])
             lk = e.get("look", (0, 0)); dr = .5 * math.sin(t * .7) + .5 * math.sin(t * 1.13 + 2)
             tg = dict(spine_x=e.get("lean", 0) + .5 * br + 1.2 * beat, spine_y=e.get("turn", 0) + 1.5 * dr, spine_z=(0 if desk else -1.6 * w) + e.get("tilt", 0) * .3, pelvis=0 if desk else .034 * w, crouch=.022 + e.get("crouch", 0) + .006 * beat,
                       head_x=e.get("head", 0) + 3.4 * beat + .8 * dr - .45 * lk[1], head_y=.5 * lk[0] - .3 * e.get("turn", 0) + 2.2 * math.sin(t * .9 + 1), head_z=e.get("tilt", 0) + 1.4 * math.sin(t * .63), shrug=.006 * br + e.get("shrug", 0),
                       smile=e.get("smile", .45), brow=e.get("brow", .15) + .45 * beat, brow_d=e.get("brow_d", 0), gx=lk[0], gy=lk[1], lid=0, open=0)
-            for b in list(blink) + glance:
+            for b in bl[bisect_right(bl, t - .12):bisect_right(bl, t)]:
                 if 0 <= t - b < .11: tg["lid"] = 1
-            for a, b, am in syl:
+            js = bisect_right(st_, t + .03)
+            for a, b, am in syl[max(0, js - 12):js]:
                 if a - .03 <= t <= b + .03: tg["open"] = max(tg["open"], am * math.sin(min(max((t - a + .03) / (b - a + .06), 0), 1) * math.pi) ** .7)
             for k in ks:
                 x, v = st[k]; om, z = self.KEYS[k]; v += dt * (om * om * (tg[k] - x) - 2 * z * om * v); st[k] = [x + dt * v, v]

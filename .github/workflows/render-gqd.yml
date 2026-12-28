@@ -1,0 +1,51 @@
+name: render-gqd
+
+# Grand Quiz au pupitre : morceaux en parallèle, puis assemblage, encodage YouTube (< 100 Mo) et contrôle.
+on:
+  push:
+    paths: ["jobs/render/gqd.json"]
+permissions:
+  contents: write
+env:
+  LIBGL_ALWAYS_SOFTWARE: "1"
+  PYTHONHASHSEED: "0"
+jobs:
+  morceau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libgles2 libegl-mesa0 libgl1-mesa-dri libcairo2 fonts-dejavu-core
+          pip install -r requirements.txt cairocffi scikit-image scipy pyloudnorm soundfile
+          mkdir -p cache_hq sortie
+      - run: python specs/render_gqd.py $(python3 -c "import json;print(json.load(open('jobs/render/gqd.json'))['quiz'])") ${{ matrix.k }} 16
+      - uses: actions/upload-artifact@v4
+        with: {name: "m-${{ matrix.k }}", path: "sortie/gqd_*.mp4", retention-days: 5, compression-level: 0}
+  montage:
+    needs: morceau
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: sortie, merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libcairo2 fonts-dejavu-core
+          pip install -r requirements.txt cairocffi scikit-image scipy pyloudnorm soundfile
+      - run: |
+          Q=$(python3 -c "import json;print(json.load(open('jobs/render/gqd.json'))['quiz'])"); K=$(python3 -c "import json;print(json.load(open('jobs/render/gqd.json'))['sortie'])")
+          python specs/render_gqd.py $Q son
+          for f in sortie/gqd_??.mp4; do echo "file '$PWD/$f'"; done > l.txt; cat l.txt
+          ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy sortie/image.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 sortie/image.mp4); BR=$(python3 -c "print(int(96*8000/$D*0.985-192))"); echo "$D s, $BR kb/s"
+          C="-c:v libx265 -preset medium -b:v ${BR}k -pix_fmt yuv420p -tag:v hvc1 -color_primaries bt709 -color_trc bt709 -colorspace bt709"
+          ffmpeg -v error -y -i sortie/image.mp4 $C -x265-params pass=1:log-level=error:vbv-maxrate=$((BR*5)):vbv-bufsize=$((BR*8)) -an -f null -
+          ffmpeg -v error -y -i sortie/image.mp4 -i sortie/gqd.wav -map 0:v -map 1:a $C -x265-params pass=2:log-level=error:vbv-maxrate=$((BR*5)):vbv-bufsize=$((BR*8)) -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart publish/$K.mp4
+          ls -la publish/$K.mp4; ffmpeg -v error -i publish/$K.mp4 -f null -; python specs/deglitch.py sortie/image.mp4 --wh 1920x1080 2>&1 | tail -1 || true
+          git config user.name "quiz-factory-bot"; git config user.email "actions@users.noreply.github.com"
+          git add publish/$K.mp4 && git commit -m "Rendu $K"; for i in $(seq 10); do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1
