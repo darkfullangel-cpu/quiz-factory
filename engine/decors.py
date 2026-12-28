@@ -458,6 +458,9 @@ THEMES9 = {"rapus": (d_rapus, (1.7, .8, .6), (.9, .6, 1.5), (1.04, .94, .88)), "
            "hp": (d_hp, (1.7, 1.1, .5), (.7, .8, 1.6), (1.04, .94, .84)), "records": (d_records, (.7, 1.2, 1.7), (1.6, 1.2, .5), (1.05, 1.0, .95)), "dessins": (d_dessins, (1.3, 1.2, 1.2), (1.5, 1.1, .9), (1.12, 1.06, 1.0)),
            "israel": (d_israel, (1.2, 1.25, 1.45), (1.45, 1.25, 1.0), (1.10, 1.06, 1.0))}
 
+from .decors_jan import THEMES_JAN
+THEMES9.update(THEMES_JAN)
+
 
 def setup(r, name):
     fn = THEMES9[name][0]; L = fn(); bw = W / PX
