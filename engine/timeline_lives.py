@@ -17,7 +17,7 @@ PINK, GOLD, RED = (255, 60, 190), (235, 160, 20), (235, 30, 50)
 
 def qpanel(tag, text, col=PINK, h=380, border=(90, 220, 255)):
     w = 960; img = ui.panel(w, h, border=border); d = ImageDraw.Draw(img); small = h < 250
-    for sz in ((60, 54) if small else (64, 58, 52)):
+    for sz in ((60, 54, 48, 43) if small else (64, 58, 52)):
         f = ui.font(sz, 800)
         if len(ui.wrap(d, text, f, w - 90)) <= (1 if small else 3): break
     ui.text_center(img, text, f, 28 + w / 2, 28 + h / 2 + (16 if small else 22), max_w=w - 90)

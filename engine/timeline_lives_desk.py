@@ -72,7 +72,7 @@ class LivesDeskTimeline(LivesTimeline):
             if n.startswith("hand"):
                 x, y, z = m[:3, 3] + m[:3, :3] @ np.array([0, -.08, 0]); h = y - 1.128
                 if h < .22 and z > .2: k = max(0, 1 - h / .22); sh.append(dict(tex="ombre", pos=(x + .02, 1.1305, z + .01), yaw=0, pitch=-90, w=.30 + .25 * h, gain=1., alpha=.85 * k))
-        dk = [dict(tex="ombre", pos=(0, 1.130, .27), yaw=0, pitch=-90, w=.95, gain=1., alpha=.8)] + sh + [dict(tex="logo_desk", pos=(0, .925, .665), yaw=0, w=.52, gain=1.4)]
+        dk = [dict(tex="ombre", pos=(0, 1.130, .27), yaw=0, pitch=-90, w=.95, gain=1., alpha=.8)] + sh
         i = max(j for j, (a, _) in enumerate(self.fonds) if a <= t); a, n = self.fonds[i]; p = self.fonds[i - 1][1] if i else n; k = ease((t - a) / .5) if p != n else 1.; cz = F["cam"]["pos"][2]
         F["screens"] = (DL.layers(self.LY, p, t, cz) if k < 1 else []) + DL.layers(self.LY, n, t, cz, k) + dk; F["beams"] = []; F["podiums"] = []; F["decor"] = True
         A, B = DL.THEMES[p], DL.THEMES[n]; F["rim1"], F["rim2"], F["key_col"] = [tuple(np.array(x) * (1 - k) + np.array(y) * k) for x, y in zip(A[1:], B[1:])]; return F
@@ -81,4 +81,5 @@ class LivesDeskTimeline(LivesTimeline):
         E = super().ui(t)
         for e in E:
             if e["tex"] == "o3": e["w"] = .60; e["cx"] = .655
+        E.append(dict(tex="logo_desk", cx=.066, cy=.925, w=.105, alpha=.92 * min(1, t / .4)))       # logo discret, jamais coupé
         return E
