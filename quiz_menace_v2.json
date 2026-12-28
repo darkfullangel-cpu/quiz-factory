@@ -1,0 +1,668 @@
+{
+ "title": "T'es un vrai fan de Menace Santana ? 🎭",
+ "hook": [
+  "MENACE SANTANA",
+  "SEULS LES FANS ONT LA 5"
+ ],
+ "theme": "electrique",
+ "logo_sub": "MENACE SANTANA",
+ "questions": [
+  {
+   "q": "Que porte-t-il pour cacher son visage ?",
+   "choices": [
+    "Un casque",
+    "Une capuche",
+    "Un masque",
+    "Un foulard"
+   ],
+   "answer": 2,
+   "explain": "Un masque ! Personne ne connaît son visage !",
+   "palette": "sunset"
+  },
+  {
+   "q": "De quelle banlieue vient-il ?",
+   "choices": [
+    "Lyon",
+    "Paris",
+    "Marseille",
+    "Lille"
+   ],
+   "answer": 0,
+   "explain": "Lyon ! De Rillieux-la-Pape !",
+   "palette": "royal"
+  },
+  {
+   "q": "Complète sa série : « Freestyle… » ?",
+   "choices": [
+    "Virus",
+    "Vaccin",
+    "Masque",
+    "Covid"
+   ],
+   "answer": 3,
+   "explain": "Freestyle Covid !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Quel projet a-t-il sorti en 2025 ?",
+   "choices": [
+    "Casper",
+    "Vilain",
+    "Noir",
+    "Skiboy"
+   ],
+   "answer": 1,
+   "explain": "Vilain !",
+   "palette": "gold"
+  },
+  {
+   "q": "Quel est le titre de son projet de 2021 ?",
+   "choices": [
+    "« ? »",
+    "« # »",
+    "« ! »",
+    "« & »"
+   ],
+   "answer": 2,
+   "explain": "Un simple point d'exclamation !",
+   "palette": "sky"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Quiz Menace Santana ! Seuls les vrais fans ont la cinq !",
+    "file": "voice_jan/menace_intro.mp3",
+    "dur": 3.115,
+    "words": [
+     [
+      0.015,
+      0.305,
+      "Quiz"
+     ],
+     [
+      0.385,
+      0.625,
+      "Menace"
+     ],
+     [
+      0.665,
+      1.185,
+      "Santana"
+     ],
+     [
+      1.585,
+      1.745,
+      "Seuls"
+     ],
+     [
+      1.825,
+      1.905,
+      "les"
+     ],
+     [
+      1.985,
+      2.225,
+      "vrais"
+     ],
+     [
+      2.305,
+      2.385,
+      "fans"
+     ],
+     [
+      2.425,
+      2.465,
+      "ont"
+     ],
+     [
+      2.545,
+      2.625,
+      "la"
+     ],
+     [
+      2.665,
+      2.945,
+      "cinq"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Que porte-t-il pour cacher son visage ?",
+    "file": "voice_jan/menace_q1.mp3",
+    "dur": 2.93,
+    "words": [
+     [
+      0.07,
+      0.39,
+      "Question"
+     ],
+     [
+      0.47,
+      0.71,
+      "une"
+     ],
+     [
+      1.083,
+      1.11,
+      "Que"
+     ],
+     [
+      1.19,
+      1.75,
+      "porte-t-il"
+     ],
+     [
+      1.83,
+      1.91,
+      "pour"
+     ],
+     [
+      1.99,
+      2.15,
+      "cacher"
+     ],
+     [
+      2.23,
+      2.31,
+      "son"
+     ],
+     [
+      2.43,
+      2.71,
+      "visage"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Un masque ! Personne ne connaît son visage !",
+    "file": "voice_jan/menace_r1.mp3",
+    "dur": 2.36,
+    "words": [
+     [
+      0.07,
+      0.2,
+      "Un"
+     ],
+     [
+      0.32,
+      0.6,
+      "masque"
+     ],
+     [
+      1.053,
+      1.24,
+      "Personne"
+     ],
+     [
+      1.32,
+      1.4,
+      "ne"
+     ],
+     [
+      1.44,
+      1.64,
+      "connaît"
+     ],
+     [
+      1.68,
+      1.72,
+      "son"
+     ],
+     [
+      1.8,
+      2.2,
+      "visage"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! De quelle banlieue vient-il ?",
+    "file": "voice_jan/menace_q2.mp3",
+    "dur": 2.37,
+    "words": [
+     [
+      0.07,
+      0.42,
+      "Question"
+     ],
+     [
+      0.5,
+      0.58,
+      "deux"
+     ],
+     [
+      1.087,
+      1.14,
+      "De"
+     ],
+     [
+      1.26,
+      1.38,
+      "quelle"
+     ],
+     [
+      1.46,
+      1.7,
+      "banlieue"
+     ],
+     [
+      1.78,
+      2.18,
+      "vient-il"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Lyon ! De Rillieux-la-Pape !",
+    "file": "voice_jan/menace_r2.mp3",
+    "dur": 1.75,
+    "words": [
+     [
+      0.07,
+      0.39,
+      "Lyon"
+     ],
+     [
+      0.683,
+      0.71,
+      "De"
+     ],
+     [
+      0.87,
+      1.59,
+      "Rillieux-la-Pape"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Complète sa série : Freestyle ?",
+    "file": "voice_jan/menace_q3.mp3",
+    "dur": 2.86,
+    "words": [
+     [
+      0.07,
+      0.35,
+      "Question"
+     ],
+     [
+      0.43,
+      0.59,
+      "trois"
+     ],
+     [
+      1.097,
+      1.31,
+      "Complète"
+     ],
+     [
+      1.39,
+      1.47,
+      "sa"
+     ],
+     [
+      1.55,
+      1.79,
+      "série"
+     ],
+     [
+      2.217,
+      2.67,
+      "Freestyle"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Freestyle Covid !",
+    "file": "voice_jan/menace_r3.mp3",
+    "dur": 1.14,
+    "words": [
+     [
+      0.07,
+      0.47,
+      "Freestyle"
+     ],
+     [
+      0.55,
+      0.95,
+      "Covid"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Quel projet a-t-il sorti en deux mille vingt-cinq ?",
+    "file": "voice_jan/menace_q4.mp3",
+    "dur": 3.26,
+    "words": [
+     [
+      0.07,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "quatre"
+     ],
+     [
+      1.073,
+      1.26,
+      "Quel"
+     ],
+     [
+      1.38,
+      1.58,
+      "projet"
+     ],
+     [
+      1.66,
+      1.9,
+      "a-t-il"
+     ],
+     [
+      2.02,
+      2.22,
+      "sorti"
+     ],
+     [
+      2.3,
+      2.38,
+      "en"
+     ],
+     [
+      2.4,
+      2.44,
+      "deux"
+     ],
+     [
+      2.46,
+      2.54,
+      "mille"
+     ],
+     [
+      2.62,
+      3.02,
+      "vingt-cinq"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Vilain !",
+    "file": "voice_jan/menace_r4.mp3",
+    "dur": 0.69,
+    "words": [
+     [
+      0.07,
+      0.51,
+      "Vilain"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quel est le titre de son projet de deux mille vingt et un ?",
+    "file": "voice_jan/menace_q5.mp3",
+    "dur": 4.37,
+    "words": [
+     [
+      0.07,
+      0.45,
+      "Dernière"
+     ],
+     [
+      0.65,
+      1.01,
+      "question,"
+     ],
+     [
+      1.09,
+      1.17,
+      "la"
+     ],
+     [
+      1.25,
+      1.41,
+      "plus"
+     ],
+     [
+      1.45,
+      1.73,
+      "dure"
+     ],
+     [
+      2.023,
+      2.13,
+      "Quel"
+     ],
+     [
+      2.17,
+      2.21,
+      "est"
+     ],
+     [
+      2.29,
+      2.37,
+      "le"
+     ],
+     [
+      2.45,
+      2.69,
+      "titre"
+     ],
+     [
+      2.77,
+      2.85,
+      "de"
+     ],
+     [
+      2.93,
+      3.01,
+      "son"
+     ],
+     [
+      3.13,
+      3.33,
+      "projet"
+     ],
+     [
+      3.41,
+      3.49,
+      "de"
+     ],
+     [
+      3.57,
+      3.623,
+      "deux"
+     ],
+     [
+      3.65,
+      3.73,
+      "mille"
+     ],
+     [
+      3.81,
+      3.997,
+      "vingt"
+     ],
+     [
+      4.023,
+      4.05,
+      "et"
+     ],
+     [
+      4.13,
+      4.33,
+      "un"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Un simple point d'exclamation !",
+    "file": "voice_jan/menace_r5.mp3",
+    "dur": 1.605,
+    "words": [
+     [
+      0.07,
+      0.25,
+      "Un"
+     ],
+     [
+      0.33,
+      0.65,
+      "simple"
+     ],
+     [
+      0.73,
+      0.81,
+      "point"
+     ],
+     [
+      0.863,
+      1.45,
+      "d'exclamation"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_desk/outro.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      -0.02,
+      0.54,
+      "Alors,"
+     ],
+     [
+      0.62,
+      0.78,
+      "combien"
+     ],
+     [
+      0.86,
+      0.94,
+      "sur"
+     ],
+     [
+      1.02,
+      1.26,
+      "cinq"
+     ],
+     [
+      1.58,
+      1.74,
+      "Dis-le"
+     ],
+     [
+      1.82,
+      1.9,
+      "en"
+     ],
+     [
+      2.02,
+      2.38,
+      "commentaire"
+     ],
+     [
+      2.807,
+      2.86,
+      "Et"
+     ],
+     [
+      2.9,
+      3.1,
+      "viens"
+     ],
+     [
+      3.153,
+      3.34,
+      "battre"
+     ],
+     [
+      3.42,
+      3.5,
+      "les"
+     ],
+     [
+      3.58,
+      3.82,
+      "autres"
+     ],
+     [
+      3.9,
+      4.14,
+      "joueurs"
+     ],
+     [
+      4.22,
+      4.3,
+      "sur"
+     ],
+     [
+      4.38,
+      4.62,
+      "notre"
+     ],
+     [
+      4.74,
+      4.86,
+      "site"
+     ],
+     [
+      5.26,
+      5.34,
+      "lien"
+     ],
+     [
+      5.38,
+      5.42,
+      "en"
+     ],
+     [
+      5.5,
+      5.66,
+      "bio"
+     ],
+     [
+      6.087,
+      6.46,
+      "Abonne-toi"
+     ],
+     [
+      6.54,
+      6.62,
+      "pour"
+     ],
+     [
+      6.66,
+      6.7,
+      "le"
+     ],
+     [
+      6.78,
+      7.02,
+      "prochain"
+     ],
+     [
+      7.18,
+      7.34,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ },
+ "format": "desk",
+ "decor": "menace"
+}

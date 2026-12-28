@@ -13,18 +13,18 @@ def halo(c, x, y, r, col, a):
 
 def d_hphard():
     """Cachots : voûtes de pierre, étagères de potions, torches vertes, chaudron qui bouillonne."""
-    s, c = surf(); grad(c, [(0, (.05, .09, .09)), (1, (.05, .07, .08))]); rn = random.Random(41)
+    s, c = surf(); grad(c, [(0, (.08, .15, .14)), (1, (.08, .12, .12))]); rn = random.Random(41)
     for j in range(H // 92 + 1):
         x = -rn.uniform(0, 120)
-        while x < W: w = rn.uniform(130, 240); k = rn.uniform(.75, 1.2); rr(c, x + 4, j * 92 + 4, w - 8, 84, 14); c.set_source_rgb(.17 * k, .23 * k, .22 * k); c.fill(); x += w
+        while x < W: w = rn.uniform(130, 240); k = rn.uniform(.75, 1.2); rr(c, x + 4, j * 92 + 4, w - 8, 84, 14); c.set_source_rgb(.25 * k, .34 * k, .32 * k); c.fill(); x += w
     ax, r = X(0), 1.02 * PX; y0 = Y(2.75)                                            # grande voûte centrale, couloir sombre
-    c.new_path(); c.move_to(ax - r, H); c.line_to(ax - r, y0); c.arc(ax, y0, r, math.pi, 0); c.line_to(ax + r, H); c.close_path(); g = cairo.RadialGradient(ax, Y(2.3), 60, ax, Y(2.3), 900); g.add_color_stop_rgb(0, .20, .46, .34); g.add_color_stop_rgb(.5, .06, .17, .14); g.add_color_stop_rgb(1, .02, .05, .05); c.set_source(g); c.fill()
+    c.new_path(); c.move_to(ax - r, H); c.line_to(ax - r, y0); c.arc(ax, y0, r, math.pi, 0); c.line_to(ax + r, H); c.close_path(); g = cairo.RadialGradient(ax, Y(2.3), 60, ax, Y(2.3), 900); g.add_color_stop_rgb(0, .30, .70, .50); g.add_color_stop_rgb(.5, .11, .32, .25); g.add_color_stop_rgb(1, .04, .10, .09); c.set_source(g); c.fill()
     for q, k in ((.74, .8), (.52, 1.05), (.34, 1.4)):
         c.set_line_width(46 * q); c.set_source_rgb(.10 * k, .20 * k, .17 * k); c.new_path(); c.move_to(ax - r * q, H); c.line_to(ax - r * q, y0 + (1 - q) * 160); c.arc(ax, y0 + (1 - q) * 160, r * q, math.pi, 0); c.line_to(ax + r * q, H); c.stroke()
     for i in range(17):
-        a = math.pi + math.pi * i / 16; c.save(); c.translate(ax + (r + 42) * math.cos(a), y0 + (r + 42) * math.sin(a)); c.rotate(a); rr(c, -46, -46, 92, 92, 12); k = rn.uniform(.85, 1.15); c.set_source_rgb(.27 * k, .34 * k, .32 * k); c.fill(); c.restore()
+        a = math.pi + math.pi * i / 16; c.save(); c.translate(ax + (r + 42) * math.cos(a), y0 + (r + 42) * math.sin(a)); c.rotate(a); rr(c, -46, -46, 92, 92, 12); k = rn.uniform(.85, 1.15); c.set_source_rgb(.40 * k, .50 * k, .46 * k); c.fill(); c.restore()
     for sx in (-1, 1):
-        for j in range(12): k = rn.uniform(.85, 1.15); rr(c, ax + sx * (r + 42) - 46, y0 + 52 + j * 100, 92, 92, 12); c.set_source_rgb(.27 * k, .34 * k, .32 * k); c.fill()
+        for j in range(12): k = rn.uniform(.85, 1.15); rr(c, ax + sx * (r + 42) - 46, y0 + 52 + j * 100, 92, 92, 12); c.set_source_rgb(.40 * k, .50 * k, .46 * k); c.fill()
     P, p = surf(); L, l = surf(); cols = [(.25, .95, .45), (.75, .30, .95), (1, .55, .20), (.25, .75, 1), (1, .28, .40), (.95, .90, .35)]
     for sx in (-1, 1):                                                               # étagères
         for q, y in enumerate((1.18, 1.72, 2.26, 2.80)):
@@ -55,12 +55,12 @@ def d_hphard():
 
 def d_geohard():
     """Salle d'explorateur : planisphère géant lumineux, lignes de vol, épingles, longitudes."""
-    s, c = surf(); grad(c, [(0, (.03, .13, .20)), (.6, (.04, .24, .34)), (1, (.03, .15, .22))]); rn = random.Random(8)
+    s, c = surf(); grad(c, [(0, (.10, .34, .50)), (.55, (.14, .52, .66)), (1, (.08, .34, .46))]); rn = random.Random(8)
     topo = json.load(open(ROOT_ + "/assets/monde/land-110m.json")); S, T = topo["transform"]["scale"], topo["transform"]["translate"]
     # carte cadrée sur Atlantique-Europe-Afrique-Asie, plus haute que large pour remplir l'écran vertical
     lon = lambda v: X((v - 28) / 56 * 1.0); lat = lambda v: Y(2.42 + (v - 14) / 56 * 1.12)
-    for v in range(-180, 181, 15): c.rectangle(lon(v) - 1.5, 0, 3, H); c.set_source_rgba(.6, .95, 1, .16); c.fill()
-    for v in range(-90, 91, 15): c.rectangle(0, lat(v) - 1.5, W, 3); c.set_source_rgba(.6, .95, 1, .30 if v == 0 else .16); c.fill()
+    for v in range(-180, 181, 15): c.rectangle(lon(v) - 1.5, 0, 3, H); c.set_source_rgba(.75, .97, 1, .26); c.fill()
+    for v in range(-90, 91, 15): c.rectangle(0, lat(v) - 1.5, W, 3); c.set_source_rgba(.6, .95, 1, .55 if v == 0 else .26); c.fill()
     def arc(i):
         a = topo["arcs"][~i if i < 0 else i]; x = y = 0; o = []
         for dx, dy in a: x += dx; y += dy; o.append((x * S[0] + T[0], y * S[1] + T[1]))
@@ -70,7 +70,11 @@ def d_geohard():
         for ge in topo["objects"]["land"]["geometries"]:
             for poly in (ge["arcs"] if ge["type"] == "MultiPolygon" else [ge["arcs"]]):
                 for ring in poly:
-                    pts = [p for i in ring for p in arc(i)]; k.move_to(lon(pts[0][0]) + dx, lat(pts[0][1]) + dy); [k.line_to(lon(a) + dx, lat(b) + dy) for a, b in pts[1:]]; k.close_path()
+                    pts = [p for i in ring for p in arc(i)]
+                    if max(b for _, b in pts) < -60: continue                        # sans l'Antarctique
+                    u = [pts[0]]
+                    for a, b in pts[1:]: a += 360 * round((u[-1][0] - a) / 360); u.append((a, b))          # déroule les tracés qui passent le 180e méridien
+                    for off in (-360, 0, 360): k.move_to(lon(u[0][0] + off) + dx, lat(u[0][1]) + dy); [k.line_to(lon(a + off) + dx, lat(b) + dy) for a, b in u[1:]]; k.close_path()
     c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
     land(c, 16, 26); c.set_source_rgba(0, .04, .08, .55); c.fill()
     land(c); g = cairo.LinearGradient(0, lat(75), 0, lat(-50)); g.add_color_stop_rgb(0, .92, .93, .82); g.add_color_stop_rgb(.25, .62, .80, .46); g.add_color_stop_rgb(.48, .95, .80, .46); g.add_color_stop_rgb(.68, .40, .70, .38); g.add_color_stop_rgb(1, .88, .72, .44); c.set_source(g); c.fill_preserve(); c.set_line_width(6); c.set_source_rgb(1, .97, .84); c.stroke()
@@ -109,9 +113,9 @@ def d_mchard():
         for i in range(nx):
             x, y = i * B, j * B; d = abs(i - cx) - half - edge[j][0 if i < cx else 1]; seed = i * 977 + j * 131
             if d > 0:                                                                # paroi proche
-                g = .34 + .05 * min(d, 2); block(c, x, y, (g * .86, g * .88, g), seed); u = rn.random(); vis = abs(i - cx) < 7.2
-                if vis and u < .24:
-                    col, k = ((.36, .95, 1), l1) if u < .10 else ((1, .20, .16), l2) if u < .15 else ((1, .82, .25), l2) if u < .20 else ((.25, 1, .45), l1); e = B / 8
+                g = .34 + .05 * min(d, 2); block(c, x, y, (g * .86, g * .88, g), seed); u = rn.random(); free = j < lava_y and not (int(X(-.98) // B) <= i < int(X(-.98) // B) + 2 or i == int(X(.86) // B))
+                if free and u < .17:
+                    col, k = ((.36, .95, 1), l1) if u < .07 else ((1, .20, .16), l2) if u < .10 else ((1, .82, .25), l2) if u < .14 else ((.25, 1, .45), l1); e = B / 8
                     for a, b in ((1, 2), (2, 2), (2, 1), (5, 1), (6, 2), (5, 2), (3, 4), (4, 4), (4, 5), (1, 5), (2, 6), (6, 5), (6, 6)): k.rectangle(x + a * e, y + b * e, e, e); k.set_source_rgb(*col); k.fill()
             else:                                                                    # fond de la grotte, plus lointain
                 f = max(0, 1 - abs(j - lava_y) / 13); block(c, x, y, (.13 + .30 * f, .11 + .10 * f, .17 + .02 * f), seed)
@@ -120,11 +124,11 @@ def d_mchard():
         for j in range(top, lava_y + 1):
             for i in range(i0, i0 + w):
                 for a in range(8):
-                    for b in range(8): h = random.Random(i * 7 + a).random() * .5 + rn.random() * .5; v.rectangle(i * B + a * 15, j * B + b * 15, 15.6, 15.6); v.set_source_rgb(1, .30 + .52 * h, .04 + .22 * h * h); v.fill()
+                    for b in range(8): h = random.Random(i * 7 + a).random() * .5 + rn.random() * .5; v.rectangle(i * B + a * 15, j * B + b * 15, 15.6, 15.6); v.set_source_rgb(.92, .13 + .34 * h, .01 + .06 * h * h); v.fill()
     for j in range(lava_y, ny):                                                      # lac
         for a in range(W // 30 + 1):
-            for b in range(4): h = rn.random(); v.rectangle(a * 30, j * B + b * 30 + (40 if j == lava_y else 0), 30.6, 30.6); v.set_source_rgb(1, .26 + .50 * h, .03 + .2 * h * h); v.fill()
-    out = [lay(finish(img(s), 1.6, .30, .86)), lay(lights(V, 90, .9), z=-3.12, tw=(1.2, 0)), lay(lights(L1, 26, 1.2), z=-3.08, anim=("tw", 1.1, 0)), lay(lights(L2, 26, 1.2), z=-3.08, anim=("tw", 1.4, 2))]
+            for b in range(4): yy = j * B + b * 30 + (40 if j == lava_y else 0); dep = max(.30, 1 - .75 * (yy - lava_y * B) / 620); h = rn.random() ** (1 + 1.6 * (1 - dep)); v.rectangle(a * 30, yy, 30.6, 30.6); v.set_source_rgb(.90 * dep, (.10 + .32 * h) * dep, (.01 + .06 * h * h) * dep); v.fill()
+    out = [lay(finish(img(s), 1.6, .34, 1.12)), lay(lights(V, 90, .7), z=-3.12, tw=(1.2, 0)), lay(lights(L1, 26, 1.2), z=-3.08, anim=("tw", 1.1, 0)), lay(lights(L2, 26, 1.2), z=-3.08, anim=("tw", 1.4, 2))]
     F, f = surf()                                                                    # stalactites en blocs au premier plan
     for i, n in ((4, 3), (5, 2), (6, 1), (nx - 5, 3), (nx - 6, 2), (nx - 7, 1), (3, 4), (nx - 4, 4)):
         for j in range(n + 2): block(f, i * B, j * B, (.17, .17, .22), i * 31 + j)
@@ -140,7 +144,7 @@ def d_menace():
     """Ruelle de film d'horreur : pleine lune, briques, escaliers de secours, brume rouge, réverbère qui grésille."""
     s, c = surf(); grad(c, [(0, (.04, .03, .10)), (.35, (.16, .04, .14)), (.62, (.42, .06, .10)), (1, (.10, .02, .05))]); rn = random.Random(66)
     mx, my = X(.02), Y(3.12); [halo(c, mx, my, r, (1, .30, .25), a) for r, a in ((900, .45), (560, .45))]
-    ell(c, mx, my, 300, 300); g = cairo.RadialGradient(mx - 60, my - 70, 30, mx, my, 310); g.add_color_stop_rgb(0, 1, .93, .84); g.add_color_stop_rgb(1, .95, .52, .40); c.set_source(g); c.fill()
+    ell(c, mx, my, 300, 300); g = cairo.RadialGradient(mx - 60, my - 70, 30, mx, my, 310); g.add_color_stop_rgb(0, 1, .72, .55); g.add_color_stop_rgb(1, .88, .22, .16); c.set_source(g); c.fill()
     for dx, dy, r in ((-110, -60, 48), (70, 40, 66), (120, -110, 34), (-50, 120, 40), (30, -150, 26)): ell(c, mx + dx, my + dy, r, r * .9); c.set_source_rgba(.70, .30, .26, .35); c.fill()
     for x, h, w in ((-.80, 2.55, 210), (-.42, 2.05, 180), (.12, 2.25, 190), (.50, 2.72, 200)): c.rectangle(X(x), Y(h), w, H); c.set_source_rgb(.10, .03, .08); c.fill(); c.rectangle(X(x) + w * .6, Y(h) - 70, 10, 70); c.fill()
     M, m = surf(); L, l = surf(); R, r_ = surf()
@@ -151,7 +155,7 @@ def d_menace():
             y0 = top(0) + (H - top(0)) * j / n * 1.0
             for q in range(22):
                 u0, u1 = (q + (j % 2) * .5) / 22, (q + 1 + (j % 2) * .5) / 22; yy = lambda u: hor + (y0 - hor) * (1 + 1.15 * u); d = (H - top(0)) / n * .80; dd = lambda u: d * (1 + 1.15 * u); k = rn.uniform(.7, 1.2) * (.75 + .5 * u0)
-                m.move_to(fx(u0) + sx * 4, yy(u0)); m.line_to(fx(u1), yy(u1)); m.line_to(fx(u1), yy(u1) + dd(u1)); m.line_to(fx(u0) + sx * 4, yy(u0) + dd(u0)); m.close_path(); m.set_source_rgb(.30 * k, .10 * k, .11 * k); m.fill()
+                m.move_to(fx(u0) + sx * 4, yy(u0)); m.line_to(fx(u1), yy(u1)); m.line_to(fx(u1), yy(u1) + dd(u1)); m.line_to(fx(u0) + sx * 4, yy(u0) + dd(u0)); m.close_path(); m.set_source_rgb(.21 * k, .065 * k, .08 * k); m.fill()
         m.restore()
         for u, y, on in ((.14, 2.95, 1), (.14, 2.05, 0), (.34, 3.25, 0), (.34, 2.15, 1)):
             x0, x1 = sorted((fx(u), fx(u + .115))); yt, yb = Y(y + .52), Y(y); m.rectangle(x0 - 12, yt - 12, x1 - x0 + 24, yb - yt + 24); m.set_source_rgb(.07, .03, .05); m.fill(); k = l if on else m; k.rectangle(x0, yt, x1 - x0, yb - yt); k.set_source_rgb(*((1, .62, .22) if on else (.16, .10, .18))); k.fill()
@@ -166,7 +170,7 @@ def d_menace():
     lx = X(-.66); m.rectangle(lx - 11, Y(2.72), 22, H); m.set_source_rgb(.05, .04, .06); m.fill(); m.set_line_width(16); m.move_to(lx, Y(2.70)); m.curve_to(lx, Y(2.98), lx + 130, Y(2.98), lx + 130, Y(2.80)); m.stroke(); rr(m, lx + 86, Y(2.82), 88, 30, 10); m.fill()
     rr(r_, lx + 96, Y(2.76), 68, 26, 10); r_.set_source_rgb(1, .90, .70); r_.fill()
     g = cairo.LinearGradient(0, Y(2.74), 0, Y(.9)); g.add_color_stop_rgba(0, 1, .80, .55, .42); g.add_color_stop_rgba(1, 1, .60, .40, 0); r_.move_to(lx + 100, Y(2.72)); r_.line_to(lx + 160, Y(2.72)); r_.line_to(lx + 420, Y(.9)); r_.line_to(lx - 170, Y(.9)); r_.close_path(); r_.set_source(g); r_.fill()
-    out = [lay(finish(img(s), 3.2, .30, .80)), lay(cut(M, 2.0), z=-3.1), lay(lights(L, 40, 1.2), z=-3.08, tw=(1.0, 0)), lay(cut(R, 3), z=-3.05, tw=(7.5, 1.3))]
+    out = [lay(finish(img(s), 3.2, .36, 1.15)), lay(cut(M, 2.0), z=-3.1), lay(lights(L, 40, 1.2), z=-3.08, tw=(1.0, 0)), lay(cut(R, 3), z=-3.05, tw=(7.5, 1.3))]
     B, b = surf()                                                                    # corbeaux au loin
     for x, y, k in ((-.30, 3.72, 1.0), (.36, 3.50, .8), (.10, 3.92, .7), (.62, 3.86, .9)):
         x, y = X(x), Y(y); b.move_to(x - 62 * k, y - 26 * k); b.curve_to(x - 30 * k, y - 36 * k, x - 12 * k, y - 10 * k, x, y); b.curve_to(x + 12 * k, y - 10 * k, x + 30 * k, y - 36 * k, x + 62 * k, y - 26 * k); b.curve_to(x + 30 * k, y - 16 * k, x + 14 * k, y + 14 * k, x, y + 16 * k); b.curve_to(x - 14 * k, y + 14 * k, x - 30 * k, y - 16 * k, x - 62 * k, y - 26 * k); b.close_path(); b.set_source_rgb(.05, .02, .05); b.fill()

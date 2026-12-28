@@ -1,0 +1,783 @@
+{
+ "title": "Minecraft HARDCORE : seuls les vrais ont 5/5 ⛏️",
+ "hook": [
+  "MINECRAFT HARDCORE",
+  "SEULS LES VRAIS ONT 5/5"
+ ],
+ "theme": "electrique",
+ "logo_sub": "HARDCORE",
+ "questions": [
+  {
+   "q": "Quel animal fait fuir les Creepers ?",
+   "choices": [
+    "Le loup",
+    "Le renard",
+    "La poule",
+    "Le chat"
+   ],
+   "answer": 3,
+   "explain": "Le chat ! Ils en ont une peur bleue !",
+   "palette": "pitch"
+  },
+  {
+   "q": "Combien de blocs forment le portail de l'End ?",
+   "choices": [
+    "8",
+    "12",
+    "10",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "12 blocs, et un œil dans chacun !",
+   "palette": "royal"
+  },
+  {
+   "q": "Combien de fragments pour un lingot de Netherite ?",
+   "choices": [
+    "4",
+    "1",
+    "2",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "4 fragments, et 4 lingots d'or !",
+   "palette": "gold"
+  },
+  {
+   "q": "Vers quelle couche miner le diamant depuis la 1.18 ?",
+   "choices": [
+    "11",
+    "0",
+    "-59",
+    "64"
+   ],
+   "answer": 2,
+   "explain": "-59 ! La couche 11, c'est fini !",
+   "palette": "sky"
+  },
+  {
+   "q": "Quel était le tout premier nom de Minecraft ?",
+   "choices": [
+    "Block World",
+    "Cave Game",
+    "Infiniminer",
+    "Mine Story"
+   ],
+   "answer": 1,
+   "explain": "Cave Game, le jeu de la grotte !",
+   "palette": "sunset"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Minecraft hardcore ! Seuls les vrais ont cinq sur cinq !",
+    "file": "voice_jan/mchard_intro.mp3",
+    "dur": 3.18,
+    "words": [
+     [
+      0.01,
+      0.63,
+      "Minecraft"
+     ],
+     [
+      0.79,
+      1.27,
+      "hardcore"
+     ],
+     [
+      1.617,
+      1.75,
+      "Seuls"
+     ],
+     [
+      1.83,
+      1.91,
+      "les"
+     ],
+     [
+      1.95,
+      2.15,
+      "vrais"
+     ],
+     [
+      2.23,
+      2.31,
+      "ont"
+     ],
+     [
+      2.35,
+      2.47,
+      "cinq"
+     ],
+     [
+      2.55,
+      2.71,
+      "sur"
+     ],
+     [
+      2.75,
+      2.95,
+      "cinq"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quel animal fait fuir les Creepers ?",
+    "file": "voice_jan/mchard_q1.mp3",
+    "dur": 2.88,
+    "words": [
+     [
+      0.07,
+      0.39,
+      "Question"
+     ],
+     [
+      0.47,
+      0.71,
+      "une"
+     ],
+     [
+      1.07,
+      1.11,
+      "Quel"
+     ],
+     [
+      1.19,
+      1.59,
+      "animal"
+     ],
+     [
+      1.67,
+      1.83,
+      "fait"
+     ],
+     [
+      1.91,
+      2.07,
+      "fuir"
+     ],
+     [
+      2.15,
+      2.23,
+      "les"
+     ],
+     [
+      2.27,
+      2.71,
+      "Creepers"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le chat ! Ils en ont une peur bleue !",
+    "file": "voice_jan/mchard_r1.mp3",
+    "dur": 2.13,
+    "words": [
+     [
+      0.07,
+      0.18,
+      "Le"
+     ],
+     [
+      0.26,
+      0.5,
+      "chat"
+     ],
+     [
+      0.793,
+      0.9,
+      "Ils"
+     ],
+     [
+      0.98,
+      1.06,
+      "en"
+     ],
+     [
+      1.1,
+      1.14,
+      "ont"
+     ],
+     [
+      1.22,
+      1.3,
+      "une"
+     ],
+     [
+      1.38,
+      1.62,
+      "peur"
+     ],
+     [
+      1.7,
+      1.86,
+      "bleue"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Combien de blocs forment le portail de l'End ?",
+    "file": "voice_jan/mchard_q2.mp3",
+    "dur": 3.01,
+    "words": [
+     [
+      0.07,
+      0.47,
+      "Question"
+     ],
+     [
+      0.51,
+      0.71,
+      "deux"
+     ],
+     [
+      0.977,
+      1.11,
+      "Combien"
+     ],
+     [
+      1.19,
+      1.27,
+      "de"
+     ],
+     [
+      1.377,
+      1.59,
+      "blocs"
+     ],
+     [
+      1.67,
+      1.91,
+      "forment"
+     ],
+     [
+      1.99,
+      2.07,
+      "le"
+     ],
+     [
+      2.19,
+      2.39,
+      "portail"
+     ],
+     [
+      2.47,
+      2.55,
+      "de"
+     ],
+     [
+      2.577,
+      2.87,
+      "l'End"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Douze blocs, et un œil dans chacun !",
+    "file": "voice_jan/mchard_r2.mp3",
+    "dur": 2.07,
+    "words": [
+     [
+      0.07,
+      0.31,
+      "Douze"
+     ],
+     [
+      0.39,
+      0.87,
+      "blocs,"
+     ],
+     [
+      0.95,
+      1.03,
+      "et"
+     ],
+     [
+      1.11,
+      1.19,
+      "un"
+     ],
+     [
+      1.23,
+      1.35,
+      "œil"
+     ],
+     [
+      1.39,
+      1.59,
+      "dans"
+     ],
+     [
+      1.63,
+      1.91,
+      "chacun"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! Combien de fragments pour un lingot de Netherite ?",
+    "file": "voice_jan/mchard_q3.mp3",
+    "dur": 3.255,
+    "words": [
+     [
+      0.07,
+      0.41,
+      "Question"
+     ],
+     [
+      0.49,
+      0.73,
+      "trois"
+     ],
+     [
+      0.997,
+      1.21,
+      "Combien"
+     ],
+     [
+      1.25,
+      1.29,
+      "de"
+     ],
+     [
+      1.37,
+      1.85,
+      "fragments"
+     ],
+     [
+      1.93,
+      2.01,
+      "pour"
+     ],
+     [
+      2.05,
+      2.09,
+      "un"
+     ],
+     [
+      2.21,
+      2.41,
+      "lingot"
+     ],
+     [
+      2.49,
+      2.53,
+      "de"
+     ],
+     [
+      2.57,
+      3.13,
+      "Netherite"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Quatre fragments, et quatre lingots d'or !",
+    "file": "voice_jan/mchard_r3.mp3",
+    "dur": 2.12,
+    "words": [
+     [
+      0.07,
+      0.31,
+      "Quatre"
+     ],
+     [
+      0.39,
+      0.95,
+      "fragments,"
+     ],
+     [
+      1.03,
+      1.11,
+      "et"
+     ],
+     [
+      1.15,
+      1.35,
+      "quatre"
+     ],
+     [
+      1.43,
+      1.67,
+      "lingots"
+     ],
+     [
+      1.697,
+      1.91,
+      "d'or"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! Vers quelle couche miner le diamant depuis la un point dix-huit ?",
+    "file": "voice_jan/mchard_q4.mp3",
+    "dur": 3.875,
+    "words": [
+     [
+      0.07,
+      0.34,
+      "Question"
+     ],
+     [
+      0.42,
+      0.66,
+      "quatre"
+     ],
+     [
+      1.14,
+      1.22,
+      "Vers"
+     ],
+     [
+      1.34,
+      1.46,
+      "quelle"
+     ],
+     [
+      1.5,
+      1.78,
+      "couche"
+     ],
+     [
+      1.9,
+      2.02,
+      "miner"
+     ],
+     [
+      2.06,
+      2.1,
+      "le"
+     ],
+     [
+      2.18,
+      2.5,
+      "diamant"
+     ],
+     [
+      2.58,
+      2.82,
+      "depuis"
+     ],
+     [
+      2.9,
+      2.98,
+      "la"
+     ],
+     [
+      3.02,
+      3.06,
+      "un"
+     ],
+     [
+      3.14,
+      3.3,
+      "point"
+     ],
+     [
+      3.34,
+      3.62,
+      "dix-huit"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "Moins cinquante-neuf ! La couche onze, c'est fini !",
+    "file": "voice_jan/mchard_r4.mp3",
+    "dur": 2.505,
+    "words": [
+     [
+      0.07,
+      0.35,
+      "Moins"
+     ],
+     [
+      0.43,
+      0.91,
+      "cinquante-neuf"
+     ],
+     [
+      1.203,
+      1.23,
+      "La"
+     ],
+     [
+      1.31,
+      1.47,
+      "couche"
+     ],
+     [
+      1.55,
+      1.91,
+      "onze,"
+     ],
+     [
+      1.95,
+      2.03,
+      "c'est"
+     ],
+     [
+      2.11,
+      2.47,
+      "fini"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Quel était le tout premier nom de Minecraft ?",
+    "file": "voice_jan/mchard_q5.mp3",
+    "dur": 4.1,
+    "words": [
+     [
+      0.07,
+      0.44,
+      "Dernière"
+     ],
+     [
+      0.52,
+      1.08,
+      "question,"
+     ],
+     [
+      1.16,
+      1.24,
+      "la"
+     ],
+     [
+      1.36,
+      1.48,
+      "plus"
+     ],
+     [
+      1.52,
+      1.8,
+      "dure"
+     ],
+     [
+      2.12,
+      2.2,
+      "Quel"
+     ],
+     [
+      2.32,
+      2.44,
+      "était"
+     ],
+     [
+      2.56,
+      2.68,
+      "le"
+     ],
+     [
+      2.76,
+      2.84,
+      "tout"
+     ],
+     [
+      2.92,
+      3.16,
+      "premier"
+     ],
+     [
+      3.24,
+      3.32,
+      "nom"
+     ],
+     [
+      3.36,
+      3.4,
+      "de"
+     ],
+     [
+      3.44,
+      3.96,
+      "Minecraft"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Cave Game, le jeu de la grotte !",
+    "file": "voice_jan/mchard_r5.mp3",
+    "dur": 1.82,
+    "words": [
+     [
+      0.07,
+      0.29,
+      "Cave"
+     ],
+     [
+      0.37,
+      0.85,
+      "Game,"
+     ],
+     [
+      0.89,
+      0.93,
+      "le"
+     ],
+     [
+      1.09,
+      1.17,
+      "jeu"
+     ],
+     [
+      1.21,
+      1.25,
+      "de"
+     ],
+     [
+      1.29,
+      1.33,
+      "la"
+     ],
+     [
+      1.41,
+      1.73,
+      "grotte"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_desk/outro.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      -0.02,
+      0.54,
+      "Alors,"
+     ],
+     [
+      0.62,
+      0.78,
+      "combien"
+     ],
+     [
+      0.86,
+      0.94,
+      "sur"
+     ],
+     [
+      1.02,
+      1.26,
+      "cinq"
+     ],
+     [
+      1.58,
+      1.74,
+      "Dis-le"
+     ],
+     [
+      1.82,
+      1.9,
+      "en"
+     ],
+     [
+      2.02,
+      2.38,
+      "commentaire"
+     ],
+     [
+      2.807,
+      2.86,
+      "Et"
+     ],
+     [
+      2.9,
+      3.1,
+      "viens"
+     ],
+     [
+      3.153,
+      3.34,
+      "battre"
+     ],
+     [
+      3.42,
+      3.5,
+      "les"
+     ],
+     [
+      3.58,
+      3.82,
+      "autres"
+     ],
+     [
+      3.9,
+      4.14,
+      "joueurs"
+     ],
+     [
+      4.22,
+      4.3,
+      "sur"
+     ],
+     [
+      4.38,
+      4.62,
+      "notre"
+     ],
+     [
+      4.74,
+      4.86,
+      "site"
+     ],
+     [
+      5.26,
+      5.34,
+      "lien"
+     ],
+     [
+      5.38,
+      5.42,
+      "en"
+     ],
+     [
+      5.5,
+      5.66,
+      "bio"
+     ],
+     [
+      6.087,
+      6.46,
+      "Abonne-toi"
+     ],
+     [
+      6.54,
+      6.62,
+      "pour"
+     ],
+     [
+      6.66,
+      6.7,
+      "le"
+     ],
+     [
+      6.78,
+      7.02,
+      "prochain"
+     ],
+     [
+      7.18,
+      7.34,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ },
+ "format": "desk",
+ "decor": "mchard"
+}
