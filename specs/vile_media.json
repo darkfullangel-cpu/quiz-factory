@@ -1,0 +1,663 @@
+{
+"vilebrequin": {
+"gid": "FZKSGHJQ6xqU5fwniuvI",
+"prompt": "[excited] Quiz Vilebrequin, spécial drama ! Personne n'a la cinq !\n\nQuestion une ! Quelle voiture ont-ils transformée en monstre ?\n\nLe Multipla, devenu le Mille-tipla !\n\nQuestion deux ! Combien de chevaux au banc pour le Mille-tipla ?\n\nMille deux cent quatre-vingt-quatorze chevaux ! Dans un Multipla !\n\nQuestion trois ! En quelle année la chaîne s'arrête-t-elle ?\n\nDeux mille vingt-trois ! En décembre !\n\nQuestion quatre ! En deux mille vingt-quatre, quel mois le drama éclate-t-il ?\n\nEn août, avec la vidéo de Pierre !\n\nDernière question, la plus dure ! Combien de temps dure la réponse de Sylvain ?\n\nCinquante-cinq minutes ! Presque un film !",
+"dur": 32.08,
+"words": [
+{
+"text": "[excited]",
+"type": "word",
+"start": 0.0,
+"end": 0.171
+},
+{
+"text": "Quiz",
+"type": "word",
+"start": 0.206,
+"end": 0.24
+},
+{
+"text": "Vilebrequin,",
+"type": "word",
+"start": 0.28,
+"end": 0.96
+},
+{
+"text": "spécial",
+"type": "word",
+"start": 1.08,
+"end": 1.44
+},
+{
+"text": "drama",
+"type": "word",
+"start": 1.52,
+"end": 1.84
+},
+{
+"text": "!",
+"type": "word",
+"start": 2.08,
+"end": 2.12
+},
+{
+"text": "Personne",
+"type": "word",
+"start": 2.16,
+"end": 2.56
+},
+{
+"text": "n'a",
+"type": "word",
+"start": 2.587,
+"end": 2.64
+},
+{
+"text": "la",
+"type": "word",
+"start": 2.72,
+"end": 2.8
+},
+{
+"text": "cinq",
+"type": "word",
+"start": 2.88,
+"end": 3.12
+},
+{
+"text": "!",
+"type": "word",
+"start": 3.36,
+"end": 3.467
+},
+{
+"text": "Question",
+"type": "word",
+"start": 3.573,
+"end": 3.68
+},
+{
+"text": "une",
+"type": "word",
+"start": 3.76,
+"end": 4.0
+},
+{
+"text": "!",
+"type": "word",
+"start": 4.32,
+"end": 4.36
+},
+{
+"text": "Quelle",
+"type": "word",
+"start": 4.4,
+"end": 4.48
+},
+{
+"text": "voiture",
+"type": "word",
+"start": 4.52,
+"end": 4.88
+},
+{
+"text": "ont-ils",
+"type": "word",
+"start": 4.96,
+"end": 5.28
+},
+{
+"text": "transformée",
+"type": "word",
+"start": 5.48,
+"end": 5.76
+},
+{
+"text": "en",
+"type": "word",
+"start": 5.84,
+"end": 5.92
+},
+{
+"text": "monstre",
+"type": "word",
+"start": 6.0,
+"end": 6.32
+},
+{
+"text": "?",
+"type": "word",
+"start": 6.64,
+"end": 6.667
+},
+{
+"text": "Le",
+"type": "word",
+"start": 6.693,
+"end": 6.72
+},
+{
+"text": "Multipla,",
+"type": "word",
+"start": 6.8,
+"end": 7.52
+},
+{
+"text": "devenu",
+"type": "word",
+"start": 7.6,
+"end": 7.92
+},
+{
+"text": "le",
+"type": "word",
+"start": 8.0,
+"end": 8.08
+},
+{
+"text": "Mille-tipla",
+"type": "word",
+"start": 8.24,
+"end": 8.8
+},
+{
+"text": "!",
+"type": "word",
+"start": 9.12,
+"end": 9.227
+},
+{
+"text": "Question",
+"type": "word",
+"start": 9.333,
+"end": 9.44
+},
+{
+"text": "deux",
+"type": "word",
+"start": 9.52,
+"end": 9.76
+},
+{
+"text": "!",
+"type": "word",
+"start": 9.92,
+"end": 9.973
+},
+{
+"text": "Combien",
+"type": "word",
+"start": 10.027,
+"end": 10.16
+},
+{
+"text": "de",
+"type": "word",
+"start": 10.24,
+"end": 10.32
+},
+{
+"text": "chevaux",
+"type": "word",
+"start": 10.4,
+"end": 10.72
+},
+{
+"text": "au",
+"type": "word",
+"start": 10.8,
+"end": 10.88
+},
+{
+"text": "banc",
+"type": "word",
+"start": 10.96,
+"end": 11.12
+},
+{
+"text": "pour",
+"type": "word",
+"start": 11.2,
+"end": 11.28
+},
+{
+"text": "le",
+"type": "word",
+"start": 11.36,
+"end": 11.4
+},
+{
+"text": "Mille-tipla",
+"type": "word",
+"start": 11.44,
+"end": 11.92
+},
+{
+"text": "?",
+"type": "word",
+"start": 12.24,
+"end": 12.28
+},
+{
+"text": "Mille",
+"type": "word",
+"start": 12.32,
+"end": 12.56
+},
+{
+"text": "deux",
+"type": "word",
+"start": 12.6,
+"end": 12.72
+},
+{
+"text": "cent",
+"type": "word",
+"start": 12.8,
+"end": 12.88
+},
+{
+"text": "quatre-vingt-quatorze",
+"type": "word",
+"start": 12.96,
+"end": 13.6
+},
+{
+"text": "chevaux",
+"type": "word",
+"start": 13.68,
+"end": 13.92
+},
+{
+"text": "!",
+"type": "word",
+"start": 14.16,
+"end": 14.213
+},
+{
+"text": "Dans",
+"type": "word",
+"start": 14.267,
+"end": 14.32
+},
+{
+"text": "un",
+"type": "word",
+"start": 14.4,
+"end": 14.48
+},
+{
+"text": "Multipla",
+"type": "word",
+"start": 14.56,
+"end": 15.04
+},
+{
+"text": "!",
+"type": "word",
+"start": 15.36,
+"end": 15.467
+},
+{
+"text": "Question",
+"type": "word",
+"start": 15.573,
+"end": 15.68
+},
+{
+"text": "trois",
+"type": "word",
+"start": 15.76,
+"end": 15.92
+},
+{
+"text": "!",
+"type": "word",
+"start": 16.16,
+"end": 16.213
+},
+{
+"text": "En",
+"type": "word",
+"start": 16.267,
+"end": 16.32
+},
+{
+"text": "quelle",
+"type": "word",
+"start": 16.4,
+"end": 16.48
+},
+{
+"text": "année",
+"type": "word",
+"start": 16.56,
+"end": 16.8
+},
+{
+"text": "la",
+"type": "word",
+"start": 16.88,
+"end": 16.96
+},
+{
+"text": "chaîne",
+"type": "word",
+"start": 17.04,
+"end": 17.2
+},
+{
+"text": "s'arrête-t-elle",
+"type": "word",
+"start": 17.28,
+"end": 17.84
+},
+{
+"text": "?",
+"type": "word",
+"start": 18.16,
+"end": 18.187
+},
+{
+"text": "Deux",
+"type": "word",
+"start": 18.213,
+"end": 18.28
+},
+{
+"text": "mille",
+"type": "word",
+"start": 18.32,
+"end": 18.4
+},
+{
+"text": "vingt-trois",
+"type": "word",
+"start": 18.48,
+"end": 18.96
+},
+{
+"text": "!",
+"type": "word",
+"start": 19.12,
+"end": 19.173
+},
+{
+"text": "En",
+"type": "word",
+"start": 19.227,
+"end": 19.28
+},
+{
+"text": "décembre",
+"type": "word",
+"start": 19.32,
+"end": 19.76
+},
+{
+"text": "!",
+"type": "word",
+"start": 20.0,
+"end": 20.107
+},
+{
+"text": "Question",
+"type": "word",
+"start": 20.213,
+"end": 20.32
+},
+{
+"text": "quatre",
+"type": "word",
+"start": 20.4,
+"end": 20.64
+},
+{
+"text": "!",
+"type": "word",
+"start": 20.88,
+"end": 20.933
+},
+{
+"text": "En",
+"type": "word",
+"start": 20.987,
+"end": 21.04
+},
+{
+"text": "deux",
+"type": "word",
+"start": 21.08,
+"end": 21.16
+},
+{
+"text": "mille",
+"type": "word",
+"start": 21.2,
+"end": 21.253
+},
+{
+"text": "vingt-quatre,",
+"type": "word",
+"start": 21.28,
+"end": 22.0
+},
+{
+"text": "quel",
+"type": "word",
+"start": 22.12,
+"end": 22.24
+},
+{
+"text": "mois",
+"type": "word",
+"start": 22.28,
+"end": 22.4
+},
+{
+"text": "le",
+"type": "word",
+"start": 22.48,
+"end": 22.56
+},
+{
+"text": "drama",
+"type": "word",
+"start": 22.6,
+"end": 22.88
+},
+{
+"text": "éclate-t-il",
+"type": "word",
+"start": 22.96,
+"end": 23.6
+},
+{
+"text": "?",
+"type": "word",
+"start": 23.84,
+"end": 23.893
+},
+{
+"text": "En",
+"type": "word",
+"start": 23.947,
+"end": 24.0
+},
+{
+"text": "août,",
+"type": "word",
+"start": 24.04,
+"end": 24.4
+},
+{
+"text": "avec",
+"type": "word",
+"start": 24.52,
+"end": 24.64
+},
+{
+"text": "la",
+"type": "word",
+"start": 24.68,
+"end": 24.72
+},
+{
+"text": "vidéo",
+"type": "word",
+"start": 24.8,
+"end": 25.04
+},
+{
+"text": "de",
+"type": "word",
+"start": 25.08,
+"end": 25.12
+},
+{
+"text": "Pierre",
+"type": "word",
+"start": 25.2,
+"end": 25.52
+},
+{
+"text": "!",
+"type": "word",
+"start": 25.76,
+"end": 25.8
+},
+{
+"text": "Dernière",
+"type": "word",
+"start": 25.84,
+"end": 26.16
+},
+{
+"text": "question,",
+"type": "word",
+"start": 26.36,
+"end": 26.72
+},
+{
+"text": "la",
+"type": "word",
+"start": 26.8,
+"end": 26.88
+},
+{
+"text": "plus",
+"type": "word",
+"start": 26.96,
+"end": 27.04
+},
+{
+"text": "dure",
+"type": "word",
+"start": 27.12,
+"end": 27.44
+},
+{
+"text": "!",
+"type": "word",
+"start": 27.68,
+"end": 27.733
+},
+{
+"text": "Combien",
+"type": "word",
+"start": 27.787,
+"end": 28.0
+},
+{
+"text": "de",
+"type": "word",
+"start": 28.08,
+"end": 28.16
+},
+{
+"text": "temps",
+"type": "word",
+"start": 28.28,
+"end": 28.4
+},
+{
+"text": "dure",
+"type": "word",
+"start": 28.44,
+"end": 28.64
+},
+{
+"text": "la",
+"type": "word",
+"start": 28.68,
+"end": 28.72
+},
+{
+"text": "réponse",
+"type": "word",
+"start": 28.8,
+"end": 29.04
+},
+{
+"text": "de",
+"type": "word",
+"start": 29.12,
+"end": 29.2
+},
+{
+"text": "Sylvain",
+"type": "word",
+"start": 29.28,
+"end": 29.52
+},
+{
+"text": "?",
+"type": "word",
+"start": 29.84,
+"end": 29.88
+},
+{
+"text": "Cinquante-cinq",
+"type": "word",
+"start": 29.92,
+"end": 30.48
+},
+{
+"text": "minutes",
+"type": "word",
+"start": 30.56,
+"end": 30.88
+},
+{
+"text": "!",
+"type": "word",
+"start": 31.04,
+"end": 31.12
+},
+{
+"text": "Presque",
+"type": "word",
+"start": 31.2,
+"end": 31.36
+},
+{
+"text": "un",
+"type": "word",
+"start": 31.44,
+"end": 31.52
+},
+{
+"text": "film",
+"type": "word",
+"start": 31.6,
+"end": 31.84
+},
+{
+"text": "!",
+"type": "word",
+"start": 32.0,
+"end": 32.16
+}
+]
+}
+}
