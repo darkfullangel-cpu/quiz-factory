@@ -182,5 +182,46 @@ def d_menace():
     return out
 
 
+def d_garage():
+    """Garage de préparateur : vraie photo du monospace (domaine public ou CC0) sur un pont élévateur, panneau d'outils, pneus, néons, fumée."""
+    from PIL import Image, ImageOps
+    s, c = surf(); rn = random.Random(29); grad(c, [(0, (.20, .22, .26)), (.62, (.30, .32, .36)), (1, (.12, .12, .14))])
+    for x in range(0, W, 96): c.rectangle(x, 0, 5, H); c.set_source_rgba(0, 0, 0, .22); c.fill(); c.rectangle(x + 5, 0, 3, H); c.set_source_rgba(1, 1, 1, .07); c.fill()
+    for x in (-1.5, 1.5): c.rectangle(X(x) - 40, 0, 80, H); c.set_source_rgb(.85, .36, .08); c.fill()
+    for y in (4.62,): c.rectangle(0, Y(y), W, 60); c.set_source_rgb(.14, .14, .17); c.fill()
+    # sol damier
+    for j in range(8):
+        for i in range(-14, 15):
+            y0, y1 = Y(.95) + j * 52, Y(.95) + (j + 1) * 52; k0, k1 = 1 + j * .16, 1 + (j + 1) * .16; x = lambda u, k: W / 2 + u * 150 * k
+            c.move_to(x(i, k0), y0); c.line_to(x(i + 1, k0), y0); c.line_to(x(i + 1, k1), y1); c.line_to(x(i, k1), y1); c.close_path(); c.set_source_rgb(*((.80, .80, .78) if (i + j) % 2 else (.13, .13, .15))); c.fill()
+    P, p = surf(); L, l = surf()
+    for sx in (-1, 1):                                                               # panneaux à outils, bas gauche et bas droite
+        x0, w, y0, h = X(sx * 1.12) - 200, 400, Y(1.98), 330; rr(p, x0, y0, w, h, 12); p.set_source_rgb(.72, .52, .30); p.fill()
+        for a in range(10):
+            for b in range(8): p.arc(x0 + 24 + a * 39, y0 + 24 + b * 40, 4, 0, 7); p.set_source_rgb(.38, .26, .14); p.fill()
+        for q in range(4):                                                           # clés plates
+            x, y, n = x0 + 62 + q * 92, y0 + 66, 190 - q * 22; p.set_source_rgb(.82, .85, .88); p.rectangle(x - 10, y, 20, n); p.fill(); ell(p, x, y, 27, 27); p.fill(); ell(p, x, y + n, 23, 23); p.fill(); p.set_source_rgb(.72, .52, .30); p.rectangle(x - 9, y - 34, 18, 34); p.fill(); ell(p, x, y + n, 10, 10); p.fill()
+        for q in range(3):                                                           # pile de pneus
+            x, y = X(sx * 1.13), Y(.98) - q * 86; rr(p, x - 150, y - 82, 300, 82, 34); p.set_source_rgb(.06, .06, .07); p.fill(); [(p.rectangle(x - 132 + a * 27, y - 74, 8, 66), p.set_source_rgb(.16, .16, .18), p.fill()) for a in range(10)]
+    for sx in (-1, 1):                                                               # pont élévateur : colonnes et bras
+        x = X(sx * 1.62); p.rectangle(x - 46, Y(4.3), 92, H); p.set_source_rgb(.12, .30, .55); p.fill(); p.rectangle(x - 46, Y(4.3), 16, H); p.set_source_rgb(.30, .52, .80); p.fill()
+    p.rectangle(X(-1.62), Y(1.40), X(1.62) - X(-1.62), 44); p.set_source_rgb(.95, .72, .10); p.fill()
+    for q in range(20): x = X(-1.62) + q * 80; p.move_to(x, Y(1.40)); p.line_to(x + 34, Y(1.40)); p.line_to(x + 10, Y(1.40) + 44); p.line_to(x - 24, Y(1.40) + 44); p.close_path(); p.set_source_rgb(.10, .10, .12); p.fill()
+    im = Image.open(ROOT_ + "/assets/garage/car.png").convert("RGBA"); w, h = im.size; bw = 1210; bh = int(bw * h / w); bx, by = int(X(-.03) - bw / 2), int(Y(1.37) - bh)
+    for x in (X(-1.25), X(1.25)): l.rectangle(x - 7, Y(4.1), 14, 1500); l.set_source_rgb(1, .55, .12); l.fill()                # néons orange derrière la voiture
+    lut = [int(255 * .86 * (v / 255) ** 1.75) for v in range(256)]; im = im.point(lut * 3 + list(range(256))); T = img(P); T.alpha_composite(im.resize((bw, bh), Image.LANCZOS), (bx, by))
+    N, n = surf()
+    for x in (-1.0, 0, 1.0): rr(n, X(x) - 190, Y(4.42), 380, 30, 14); n.set_source_rgb(.92, .97, 1); n.fill()
+    out = [lay(finish(img(s), 3, .32, 1.15)), lay(lights(L, 60, 1.2), z=-3.16, tw=(1.1, 0)), lay(T, z=-3.12), lay(lights(N, 60, 1.1), z=-3.05)]
+    for q in range(2):                                                               # fumée de burn
+        F, f = surf(); rn = random.Random(52 + q)
+        for _ in range(15): x, y, r = X(rn.uniform(-2.3, 2.3)), Y(rn.uniform(.6, 1.35)), rn.uniform(230, 420); f.save(); f.translate(x, y); f.scale(1, .42); halo(f, 0, 0, r, (.86, .87, .90), .26); f.restore()
+        out.append(lay(cut(F, 8), z=-2.8 + .1 * q, anim=("dx", .24 * (-1) ** q, 11 + 3 * q)))
+    t, k = surf(); rn = random.Random(5)                                             # étincelles
+    for _ in range(26): ell(k, X(rn.uniform(-1.45, 1.45)), Y(rn.uniform(.9, 3.4)), *([rn.uniform(4, 8)] * 2)); k.set_source_rgb(1, .70, .25); k.fill()
+    out.append(lay(lights(t, 18, 1.5), z=-2.7, anim=("dy", .20, 4.2, 0), tw=(2.4, 0)))
+    return out
+
+
 THEMES_JAN = {"hphard": (d_hphard, (.6, 1.5, .8), (1.3, 1.0, .6), (1.0, 1.0, .92)), "geohard": (d_geohard, (.7, 1.3, 1.4), (1.5, 1.2, .7), (1.08, 1.04, .98)),
-              "mchard": (d_mchard, (1.8, .9, .4), (1.7, .7, .3), (1.08, .97, .86)), "menace": (d_menace, (1.7, .6, .5), (1.6, .5, .5), (1.04, .95, .92))}
+              "mchard": (d_mchard, (1.8, .9, .4), (1.7, .7, .3), (1.08, .97, .86)), "vilebrequin": (d_garage, (1.5, 1.2, .9), (1.6, .9, .4), (1.05, 1.0, .95)), "menace": (d_menace, (1.7, .6, .5), (1.6, .5, .5), (1.04, .95, .92))}

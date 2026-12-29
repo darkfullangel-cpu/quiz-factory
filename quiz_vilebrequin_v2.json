@@ -1,0 +1,733 @@
+{
+ "title": "Vilebrequin : tu connais vraiment le drama ? 🔧🔥",
+ "hook": [
+  "VILEBREQUIN",
+  "T'AS SUIVI LE DRAMA ?"
+ ],
+ "theme": "electrique",
+ "logo_sub": "VILEBREQUIN",
+ "questions": [
+  {
+   "q": "Quelle voiture ont-ils transformée en monstre ?",
+   "choices": [
+    "Renault Twingo",
+    "Fiat Multipla",
+    "Fiat Panda",
+    "Renault Kangoo"
+   ],
+   "answer": 1,
+   "explain": "Le Multipla, devenu le 1000tipla !",
+   "palette": "sunset"
+  },
+  {
+   "q": "Combien de chevaux au banc pour le 1000tipla ?",
+   "choices": [
+    "1 000",
+    "1 108",
+    "1 500",
+    "1 294"
+   ],
+   "answer": 3,
+   "explain": "1 294 chevaux ! Dans un Multipla !",
+   "palette": "gold"
+  },
+  {
+   "q": "En quelle année la chaîne s'arrête-t-elle ?",
+   "choices": [
+    "2023",
+    "2021",
+    "2022",
+    "2024"
+   ],
+   "answer": 0,
+   "explain": "2023 ! En décembre !",
+   "palette": "royal"
+  },
+  {
+   "q": "En 2024, quel mois le drama éclate-t-il ?",
+   "choices": [
+    "Mars",
+    "Juin",
+    "Août",
+    "Octobre"
+   ],
+   "answer": 2,
+   "explain": "En août, avec la vidéo de Pierre !",
+   "palette": "sky"
+  },
+  {
+   "q": "Combien de temps dure la réponse de Sylvain ?",
+   "choices": [
+    "15 min",
+    "55 min",
+    "25 min",
+    "40 min"
+   ],
+   "answer": 1,
+   "explain": "55 minutes ! Presque un film !",
+   "palette": "pitch"
+  }
+ ],
+ "outro": [
+  "Alors, combien sur 5 ?",
+  "Ton score en commentaire !",
+  "Abonne-toi pour le prochain quiz"
+ ],
+ "hook2_word": 6,
+ "outro_site": "Rejoue sur notre site : lien en bio !",
+ "outro_site_t": 2.9,
+ "outro_sub_t": 6.087,
+ "voice": {
+  "engine": "ElevenLabs eleven_v4",
+  "voice_name": "Julien",
+  "voice_id": "30MA7zYVNHAmlXqFhk8P",
+  "lines": {
+   "intro": {
+    "text": "[excited] Quiz Vilebrequin, spécial drama ! Personne n'a la cinq !",
+    "file": "voice_jan/vilebrequin_intro.mp3",
+    "dur": 3.27,
+    "words": [
+     [
+      0.01,
+      0.23,
+      "Quiz"
+     ],
+     [
+      0.27,
+      0.95,
+      "Vilebrequin,"
+     ],
+     [
+      1.07,
+      1.43,
+      "spécial"
+     ],
+     [
+      1.51,
+      1.83,
+      "drama"
+     ],
+     [
+      2.15,
+      2.55,
+      "Personne"
+     ],
+     [
+      2.577,
+      2.63,
+      "n'a"
+     ],
+     [
+      2.71,
+      2.79,
+      "la"
+     ],
+     [
+      2.87,
+      3.11,
+      "cinq"
+     ]
+    ]
+   },
+   "q1": {
+    "text": "Question une ! Quelle voiture ont-ils transformée en monstre ?",
+    "file": "voice_jan/vilebrequin_q1.mp3",
+    "dur": 3.17,
+    "words": [
+     [
+      0.07,
+      0.38,
+      "Question"
+     ],
+     [
+      0.46,
+      0.7,
+      "une"
+     ],
+     [
+      1.1,
+      1.18,
+      "Quelle"
+     ],
+     [
+      1.22,
+      1.58,
+      "voiture"
+     ],
+     [
+      1.66,
+      1.98,
+      "ont-ils"
+     ],
+     [
+      2.18,
+      2.46,
+      "transformée"
+     ],
+     [
+      2.54,
+      2.62,
+      "en"
+     ],
+     [
+      2.7,
+      3.02,
+      "monstre"
+     ]
+    ]
+   },
+   "r1": {
+    "text": "Le Multipla, devenu le Mille-tipla !",
+    "file": "voice_jan/vilebrequin_r1.mp3",
+    "dur": 2.46,
+    "words": [
+     [
+      0.07,
+      0.18,
+      "Le"
+     ],
+     [
+      0.26,
+      0.98,
+      "Multipla,"
+     ],
+     [
+      1.06,
+      1.38,
+      "devenu"
+     ],
+     [
+      1.46,
+      1.54,
+      "le"
+     ],
+     [
+      1.7,
+      2.26,
+      "Mille-tipla"
+     ]
+    ]
+   },
+   "q2": {
+    "text": "Question deux ! Combien de chevaux au banc pour le Mille-tipla ?",
+    "file": "voice_jan/vilebrequin_q2.mp3",
+    "dur": 3.04,
+    "words": [
+     [
+      0.07,
+      0.39,
+      "Question"
+     ],
+     [
+      0.47,
+      0.71,
+      "deux"
+     ],
+     [
+      0.977,
+      1.11,
+      "Combien"
+     ],
+     [
+      1.19,
+      1.27,
+      "de"
+     ],
+     [
+      1.35,
+      1.67,
+      "chevaux"
+     ],
+     [
+      1.75,
+      1.83,
+      "au"
+     ],
+     [
+      1.91,
+      2.07,
+      "banc"
+     ],
+     [
+      2.15,
+      2.23,
+      "pour"
+     ],
+     [
+      2.31,
+      2.35,
+      "le"
+     ],
+     [
+      2.39,
+      2.87,
+      "Mille-tipla"
+     ]
+    ]
+   },
+   "r2": {
+    "text": "Mille deux cent quatre-vingt-quatorze chevaux ! Dans un Multipla !",
+    "file": "voice_jan/vilebrequin_r2.mp3",
+    "dur": 3.115,
+    "words": [
+     [
+      0.07,
+      0.42,
+      "Mille"
+     ],
+     [
+      0.46,
+      0.58,
+      "deux"
+     ],
+     [
+      0.66,
+      0.74,
+      "cent"
+     ],
+     [
+      0.82,
+      1.46,
+      "quatre-vingt-quatorze"
+     ],
+     [
+      1.54,
+      1.78,
+      "chevaux"
+     ],
+     [
+      2.127,
+      2.18,
+      "Dans"
+     ],
+     [
+      2.26,
+      2.34,
+      "un"
+     ],
+     [
+      2.42,
+      2.9,
+      "Multipla"
+     ]
+    ]
+   },
+   "q3": {
+    "text": "Question trois ! En quelle année la chaîne s'arrête-t-elle ?",
+    "file": "voice_jan/vilebrequin_q3.mp3",
+    "dur": 2.705,
+    "words": [
+     [
+      0.07,
+      0.39,
+      "Question"
+     ],
+     [
+      0.47,
+      0.63,
+      "trois"
+     ],
+     [
+      0.977,
+      1.03,
+      "En"
+     ],
+     [
+      1.11,
+      1.19,
+      "quelle"
+     ],
+     [
+      1.27,
+      1.51,
+      "année"
+     ],
+     [
+      1.59,
+      1.67,
+      "la"
+     ],
+     [
+      1.75,
+      1.91,
+      "chaîne"
+     ],
+     [
+      1.99,
+      2.55,
+      "s'arrête-t-elle"
+     ]
+    ]
+   },
+   "r3": {
+    "text": "Deux mille vingt-trois ! En décembre !",
+    "file": "voice_jan/vilebrequin_r3.mp3",
+    "dur": 1.915,
+    "words": [
+     [
+      0.07,
+      0.27,
+      "Deux"
+     ],
+     [
+      0.31,
+      0.39,
+      "mille"
+     ],
+     [
+      0.47,
+      0.95,
+      "vingt-trois"
+     ],
+     [
+      1.217,
+      1.27,
+      "En"
+     ],
+     [
+      1.31,
+      1.75,
+      "décembre"
+     ]
+    ]
+   },
+   "q4": {
+    "text": "Question quatre ! En deux mille vingt-quatre, quel mois le drama éclate-t-il ?",
+    "file": "voice_jan/vilebrequin_q4.mp3",
+    "dur": 3.78,
+    "words": [
+     [
+      0.07,
+      0.36,
+      "Question"
+     ],
+     [
+      0.44,
+      0.68,
+      "quatre"
+     ],
+     [
+      1.027,
+      1.08,
+      "En"
+     ],
+     [
+      1.12,
+      1.2,
+      "deux"
+     ],
+     [
+      1.24,
+      1.293,
+      "mille"
+     ],
+     [
+      1.32,
+      2.04,
+      "vingt-quatre,"
+     ],
+     [
+      2.16,
+      2.28,
+      "quel"
+     ],
+     [
+      2.32,
+      2.44,
+      "mois"
+     ],
+     [
+      2.52,
+      2.6,
+      "le"
+     ],
+     [
+      2.64,
+      2.92,
+      "drama"
+     ],
+     [
+      3.0,
+      3.64,
+      "éclate-t-il"
+     ]
+    ]
+   },
+   "r4": {
+    "text": "En août, avec la vidéo de Pierre !",
+    "file": "voice_jan/vilebrequin_r4.mp3",
+    "dur": 1.87,
+    "words": [
+     [
+      0.07,
+      0.23,
+      "En"
+     ],
+     [
+      0.27,
+      0.63,
+      "août,"
+     ],
+     [
+      0.75,
+      0.87,
+      "avec"
+     ],
+     [
+      0.91,
+      0.95,
+      "la"
+     ],
+     [
+      1.03,
+      1.27,
+      "vidéo"
+     ],
+     [
+      1.31,
+      1.35,
+      "de"
+     ],
+     [
+      1.43,
+      1.75,
+      "Pierre"
+     ]
+    ]
+   },
+   "q5": {
+    "text": "Dernière question, la plus dure ! Combien de temps dure la réponse de Sylvain ?",
+    "file": "voice_jan/vilebrequin_q5.mp3",
+    "dur": 4.01,
+    "words": [
+     [
+      0.07,
+      0.5,
+      "Dernière"
+     ],
+     [
+      0.7,
+      1.06,
+      "question,"
+     ],
+     [
+      1.14,
+      1.22,
+      "la"
+     ],
+     [
+      1.3,
+      1.38,
+      "plus"
+     ],
+     [
+      1.46,
+      1.78,
+      "dure"
+     ],
+     [
+      2.127,
+      2.34,
+      "Combien"
+     ],
+     [
+      2.42,
+      2.5,
+      "de"
+     ],
+     [
+      2.62,
+      2.74,
+      "temps"
+     ],
+     [
+      2.78,
+      2.98,
+      "dure"
+     ],
+     [
+      3.02,
+      3.06,
+      "la"
+     ],
+     [
+      3.14,
+      3.38,
+      "réponse"
+     ],
+     [
+      3.46,
+      3.54,
+      "de"
+     ],
+     [
+      3.62,
+      3.86,
+      "Sylvain"
+     ]
+    ]
+   },
+   "r5": {
+    "text": "Cinquante-cinq minutes ! Presque un film !",
+    "file": "voice_jan/vilebrequin_r5.mp3",
+    "dur": 2.315,
+    "words": [
+     [
+      0.07,
+      0.79,
+      "Cinquante-cinq"
+     ],
+     [
+      0.87,
+      1.19,
+      "minutes"
+     ],
+     [
+      1.51,
+      1.67,
+      "Presque"
+     ],
+     [
+      1.75,
+      1.83,
+      "un"
+     ],
+     [
+      1.91,
+      2.15,
+      "film"
+     ]
+    ]
+   },
+   "outro": {
+    "text": "Alors, combien sur cinq ? Dis-le en commentaire ! Et viens battre les autres joueurs sur notre site : lien en bio ! Abonne-toi pour le prochain quiz !",
+    "file": "voice_desk/outro.mp3",
+    "dur": 7.51,
+    "words": [
+     [
+      -0.02,
+      0.54,
+      "Alors,"
+     ],
+     [
+      0.62,
+      0.78,
+      "combien"
+     ],
+     [
+      0.86,
+      0.94,
+      "sur"
+     ],
+     [
+      1.02,
+      1.26,
+      "cinq"
+     ],
+     [
+      1.58,
+      1.74,
+      "Dis-le"
+     ],
+     [
+      1.82,
+      1.9,
+      "en"
+     ],
+     [
+      2.02,
+      2.38,
+      "commentaire"
+     ],
+     [
+      2.807,
+      2.86,
+      "Et"
+     ],
+     [
+      2.9,
+      3.1,
+      "viens"
+     ],
+     [
+      3.153,
+      3.34,
+      "battre"
+     ],
+     [
+      3.42,
+      3.5,
+      "les"
+     ],
+     [
+      3.58,
+      3.82,
+      "autres"
+     ],
+     [
+      3.9,
+      4.14,
+      "joueurs"
+     ],
+     [
+      4.22,
+      4.3,
+      "sur"
+     ],
+     [
+      4.38,
+      4.62,
+      "notre"
+     ],
+     [
+      4.74,
+      4.86,
+      "site"
+     ],
+     [
+      5.26,
+      5.34,
+      "lien"
+     ],
+     [
+      5.38,
+      5.42,
+      "en"
+     ],
+     [
+      5.5,
+      5.66,
+      "bio"
+     ],
+     [
+      6.087,
+      6.46,
+      "Abonne-toi"
+     ],
+     [
+      6.54,
+      6.62,
+      "pour"
+     ],
+     [
+      6.66,
+      6.7,
+      "le"
+     ],
+     [
+      6.78,
+      7.02,
+      "prochain"
+     ],
+     [
+      7.18,
+      7.34,
+      "quiz"
+     ]
+    ]
+   }
+  }
+ },
+ "format": "desk",
+ "decor": "vilebrequin"
+}
