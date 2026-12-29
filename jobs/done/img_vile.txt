@@ -1,0 +1,4 @@
+job img_vile.json — 2026-12-29T07:55:27.913591Z
+OK   mult_silver.jpg  659748 octets  image/jpeg
+OK   mult_sporting.jpg  805309 octets  image/jpeg
+OK   mult_cc0.jpg  640445 octets  image/jpeg
