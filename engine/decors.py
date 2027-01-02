@@ -1,5 +1,5 @@
 """Fonds de plateau peints (texture placée derrière le présentateur au pupitre). Chaque fonction renvoie une image 2400x2200 (5 m x 4,58 m)."""
-import math, random
+import math, os, random
 import numpy as np
 import cairocffi as cairo
 from PIL import Image, ImageFilter, ImageChops
@@ -464,6 +464,10 @@ THEMES9.update(THEMES_JAN)
 
 def setup(r, name):
     fn = THEMES9[name][0]; L = fn(); bw = W / PX
+    if os.environ.get("QF_NET") == "tiktok":                                           # TikTok recompresse fort : fond adouci, sans petites particules
+        from PIL import ImageFilter
+        L = [y for y in L if not (y.get("anim") and y["anim"][0] == "dy")]
+        for y in L: y["img"] = y["img"].filter(ImageFilter.GaussianBlur(2.2))
     for i, y in enumerate(L):
         im = y.pop("img"); y["tex"] = f"dk_{name}_{i}"; r.texture(y["tex"], im)
     return L

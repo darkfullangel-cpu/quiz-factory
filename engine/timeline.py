@@ -1,3 +1,4 @@
+import os
 """QUIZ FACTORY - realisation automatique : decoupage, camera, jeu du presentateur,
 synchro labiale (sur les timings de mots de la voix), interface animee, effets."""
 import math
@@ -581,6 +582,7 @@ class Timeline:
     def particles(self, t, pal):
         tris = []
         bursts = [(b["R"], 260) for b in self.blocks] + [(self.outro_start + 0.2, 320), (0.0, 160)]
+        if os.environ.get("QF_NET") == "tiktok": bursts = [(t0, n // 3) for t0, n in bursts]          # TikTok : 3 fois moins de confettis, plus faciles à compresser
         palc = [np.array(c) * 1.6 for c in pal["beams"]] + [np.array((1.6, 1.4, 0.4)), np.array((1.5, 1.5, 1.5))]
         for bi, (t0, n) in enumerate(bursts):
             d = t - t0
